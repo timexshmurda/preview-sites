@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Allure Studio Hair &amp; Beauty — Apopka, FL</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#4a2c35;background:#fff;line-height:1.6}
+.preview{background:#7a4a56;color:#fff;text-align:center;font-size:.85rem;padding:.55rem 1rem}
+header{background:linear-gradient(135deg,#f7d9de,#fbeef0 55%,#fff);padding:3.5rem 1.25rem 3rem;text-align:center;border-bottom:3px solid #c9a24b}
+header h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(2.1rem,6vw,3.4rem);line-height:1.1;color:#6b2f3d;margin-bottom:.75rem}
+header p{font-size:clamp(1rem,3vw,1.25rem);max-width:640px;margin:0 auto 1.5rem;color:#6b4a54}
+.btns{display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:.85rem 1.6rem;border-radius:999px;font-weight:700;text-decoration:none}
+.btn-call{background:#6b2f3d;color:#fff}
+.btn-email{background:#c9a24b;color:#fff}
+section{max-width:960px;margin:0 auto;padding:2.5rem 1.25rem}
+h2{font-family:Georgia,'Times New Roman',serif;text-align:center;color:#6b2f3d;font-size:1.8rem;margin-bottom:1.5rem}
+h2:after{content:"";display:block;width:60px;height:3px;background:#c9a24b;margin:.6rem auto 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.card{background:#fdf6f7;border:1px solid #eccfd6;border-radius:14px;padding:1.25rem}
+.card h3{font-family:Georgia,'Times New Roman',serif;color:#6b2f3d;margin-bottom:.4rem}
+.contact{background:#fdf6f7;border:1px solid #eccfd6;border-radius:14px;padding:1.5rem}
+.contact p{margin:.35rem 0}
+.contact a{color:#6b2f3d;font-weight:700}
+form{max-width:560px;margin:1.5rem auto 0;display:grid;gap:.75rem}
+label{font-weight:700;font-size:.95rem}
+input,select,textarea{width:100%;padding:.75rem;border:1px solid #d9b3bd;border-radius:10px;font:inherit;background:#fff}
+input:focus,select:focus,textarea:focus{outline:2px solid #c9a24b}
+button{padding:.9rem;background:#6b2f3d;color:#fff;border:0;border-radius:999px;font-weight:700;font-size:1rem;cursor:pointer}
+button:hover{background:#542430}
+.error{color:#b00020;font-size:.9rem;min-height:1.1em}
+.success{display:none;background:#f3e8d8;border:1px solid #c9a24b;color:#6b2f3d;border-radius:12px;padding:1rem;text-align:center;font-weight:700;margin-top:1rem}
+footer{background:#6b2f3d;color:#fff;text-align:center;padding:1.5rem 1rem;font-size:.9rem}
+footer a{color:#ffe9ee}
+@media(max-width:520px){header{padding:2.5rem 1rem}}
+</style>
+</head>
+<body>
+<div class="preview">Preview concept — not the business's official site</div>
+<header>
+<h1>Allure Studio<br>Hair &amp; Beauty</h1>
+<p>Beautiful hair, beautiful you — in the heart of Apopka, FL. Book your appointment today.</p>
+<div class="btns">
+<a class="btn btn-call" href="tel:+13215076751">Call (321) 507-6751</a>
+<a class="btn btn-email" href="mailto:Allurestudio19@gmail.com">Email Us</a>
+</div>
+</header>
+
+<section>
+<h2>Salon Services</h2>
+<div class="cards">
+<div class="card"><h3>Haircuts &amp; Styling</h3><p>Cuts and styling for a fresh look that suits you.</p></div>
+<div class="card"><h3>Hair Colour</h3><p>Colour services to refresh or transform your hair.</p></div>
+<div class="card"><h3>Blowouts &amp; Finishing</h3><p>Smooth, polished finishing for any occasion.</p></div>
+<div class="card"><h3>Beauty Services</h3><p>Beauty treatments to complete your look.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Book an Appointment</h2>
+<div class="contact">
+<p><strong>Address:</strong> 214 S Lake Ave, Apopka, FL 32703</p>
+<p><strong>Phone:</strong> <a href="tel:+13215076751">(321) 507-6751</a></p>
+<p><strong>Email:</strong> <a href="mailto:Allurestudio19@gmail.com">Allurestudio19@gmail.com</a></p>
+</div>
+<form id="quoteForm" novalidate>
+<label for="name">Your name</label>
+<input id="name" name="name" type="text" autocomplete="name">
+<div class="error" id="nameError"></div>
+<label for="phone">Phone or email</label>
+<input id="phone" name="phone" type="text" autocomplete="tel">
+<div class="error" id="phoneError"></div>
+<label for="service">Service needed</label>
+<select id="service" name="service">
+<option value="">Choose a service…</option>
+<option>Haircut &amp; Styling</option>
+<option>Hair Colour</option>
+<option>Blowout &amp; Finishing</option>
+<option>Beauty Services</option>
+<option>Other</option>
+</select>
+<div class="error" id="serviceError"></div>
+<label for="message">Tell us what you'd like</label>
+<textarea id="message" name="message" rows="4" placeholder="e.g. haircut and colour…"></textarea>
+<button type="submit">Request an Appointment</button>
+</form>
+<div class="success" id="success">Request received — thank you! We will be in touch soon.</div>
+<p style="text-align:center;margin-top:1rem;color:#7a5a64;font-size:.9rem">Reviews section coming soon.</p>
+</section>
+
+<footer>
+<p>Allure Studio Hair &amp; Beauty — 214 S Lake Ave, Apopka, FL 32703<br>
+<a href="tel:+13215076751">(321) 507-6751</a> · <a href="mailto:Allurestudio19@gmail.com">Allurestudio19@gmail.com</a></p>
+<p style="margin-top:.75rem">Preview concept — not the business's official site</p>
+</footer>
+<script>
+document.getElementById('quoteForm').addEventListener('submit',function(e){
+e.preventDefault();
+var ok=true;
+var name=document.getElementById('name').value.trim();
+var contact=document.getElementById('phone').value.trim();
+var service=document.getElementById('service').value;
+document.getElementById('nameError').textContent=name?'':'Please enter your name.';
+document.getElementById('phoneError').textContent=contact?'':'Please enter a phone number or email.';
+document.getElementById('serviceError').textContent=service?'':'Please choose a service.';
+if(!name||!contact||!service){ok=false;}
+if(ok){document.getElementById('success').style.display='block';this.reset();document.getElementById('success').scrollIntoView({behavior:'smooth',block:'center'});}
+else{document.getElementById('success').style.display='none';}
+});
+</script>
+</body>
+</html>

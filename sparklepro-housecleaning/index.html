@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SparklePro Housecleaning — Sanford, FL</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#12333a;background:#fff;line-height:1.6}
+.preview{background:#0b6b6b;color:#fff;text-align:center;font-size:.85rem;padding:.55rem 1rem}
+header{background:linear-gradient(135deg,#00b8a9,#7fe3d8);color:#fff;padding:3.5rem 1.25rem 3rem;text-align:center}
+header h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;margin-bottom:.75rem}
+header p{font-size:clamp(1rem,3vw,1.25rem);max-width:640px;margin:0 auto 1.5rem;opacity:.97}
+.btns{display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:.85rem 1.6rem;border-radius:999px;font-weight:700;text-decoration:none}
+.btn-call{background:#fff;color:#00857a}
+.btn-email{background:#0b6b6b;color:#fff}
+section{max-width:960px;margin:0 auto;padding:2.5rem 1.25rem}
+h2{text-align:center;color:#00857a;font-size:1.7rem;margin-bottom:1.5rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.card{background:#eefcfb;border:1px solid #b8ece7;border-radius:14px;padding:1.25rem}
+.card h3{color:#00857a;margin-bottom:.4rem}
+.contact{background:#f2fbfb;border-radius:14px;padding:1.5rem}
+.contact p{margin:.35rem 0}
+.contact a{color:#00857a;font-weight:700}
+form{max-width:560px;margin:1.5rem auto 0;display:grid;gap:.75rem}
+label{font-weight:700;font-size:.95rem}
+input,select,textarea{width:100%;padding:.75rem;border:1px solid #9ad6d0;border-radius:10px;font:inherit}
+input:focus,select,textarea:focus{outline:2px solid #00b8a9}
+button{padding:.9rem;background:#00b8a9;color:#fff;border:0;border-radius:999px;font-weight:700;font-size:1rem;cursor:pointer}
+button:hover{background:#00857a}
+.error{color:#b00020;font-size:.9rem;min-height:1.1em}
+.success{display:none;background:#d9f7ee;border:1px solid #00b8a9;color:#065f57;border-radius:12px;padding:1rem;text-align:center;font-weight:700;margin-top:1rem}
+footer{background:#0b6b6b;color:#fff;text-align:center;padding:1.5rem 1rem;font-size:.9rem}
+footer a{color:#fff}
+@media(max-width:520px){header{padding:2.5rem 1rem}}
+</style>
+</head>
+<body>
+<div class="preview">Preview concept — not the business's official site</div>
+<header>
+<h1>A Fresh, Clean Home — Without the Hassle</h1>
+<p>SparklePro Housecleaning in Sanford, FL. Professional cleaning services for your home, on your schedule.</p>
+<div class="btns">
+<a class="btn btn-call" href="tel:+13212468781">Call (321) 246-8781</a>
+<a class="btn btn-email" href="mailto:sparkleproclean26@gmail.com">Email Us</a>
+</div>
+</header>
+
+<section>
+<h2>Cleaning Services</h2>
+<div class="cards">
+<div class="card"><h3>Regular House Cleaning</h3><p>Routine cleaning to keep your home fresh week after week.</p></div>
+<div class="card"><h3>Deep Cleaning</h3><p>A thorough top-to-bottom clean for kitchens, bathrooms, and living spaces.</p></div>
+<div class="card"><h3>Move-In / Move-Out Cleaning</h3><p>Cleaning to help you settle in — or leave a place spotless.</p></div>
+<div class="card"><h3>Kitchen &amp; Bathroom Cleaning</h3><p>Focused cleaning for the rooms that need it most.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Get a Quote</h2>
+<div class="contact">
+<p><strong>Address:</strong> 2400 S Holly Ave, Sanford, FL 32771</p>
+<p><strong>Phone:</strong> <a href="tel:+13212468781">(321) 246-8781</a></p>
+<p><strong>Email:</strong> <a href="mailto:sparkleproclean26@gmail.com">sparkleproclean26@gmail.com</a></p>
+</div>
+<form id="quoteForm" novalidate>
+<label for="name">Your name</label>
+<input id="name" name="name" type="text" autocomplete="name">
+<div class="error" id="nameError"></div>
+<label for="phone">Phone or email</label>
+<input id="phone" name="phone" type="text" autocomplete="tel">
+<div class="error" id="phoneError"></div>
+<label for="service">Service needed</label>
+<select id="service" name="service">
+<option value="">Choose a service…</option>
+<option>Regular House Cleaning</option>
+<option>Deep Cleaning</option>
+<option>Move-In / Move-Out Cleaning</option>
+<option>Kitchen &amp; Bathroom Cleaning</option>
+<option>Other</option>
+</select>
+<div class="error" id="serviceError"></div>
+<label for="message">Tell us about your home</label>
+<textarea id="message" name="message" rows="4" placeholder="e.g. 3 bedrooms, 2 bathrooms…"></textarea>
+<button type="submit">Request a Quote</button>
+</form>
+<div class="success" id="success">Request received — thank you! We will be in touch soon.</div>
+<p style="text-align:center;margin-top:1rem;color:#555;font-size:.9rem">Reviews section coming soon.</p>
+</section>
+
+<footer>
+<p>SparklePro Housecleaning — 2400 S Holly Ave, Sanford, FL 32771<br>
+<a href="tel:+13212468781">(321) 246-8781</a> · <a href="mailto:sparkleproclean26@gmail.com">sparkleproclean26@gmail.com</a></p>
+<p style="margin-top:.75rem">Preview concept — not the business's official site</p>
+</footer>
+<script>
+document.getElementById('quoteForm').addEventListener('submit',function(e){
+e.preventDefault();
+var ok=true;
+var name=document.getElementById('name').value.trim();
+var contact=document.getElementById('phone').value.trim();
+var service=document.getElementById('service').value;
+document.getElementById('nameError').textContent=name?'':'Please enter your name.';
+document.getElementById('phoneError').textContent=contact?'':'Please enter a phone number or email.';
+document.getElementById('serviceError').textContent=service?'':'Please choose a service.';
+if(!name||!contact||!service){ok=false;}
+if(ok){document.getElementById('success').style.display='block';this.reset();document.getElementById('success').scrollIntoView({behavior:'smooth',block:'center'});}
+else{document.getElementById('success').style.display='none';}
+});
+</script>
+</body>
+</html>
