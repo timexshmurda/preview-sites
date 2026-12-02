@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terence Hinson — Tallahassee, FL | Preview concept</title>
+<meta name="description" content="Preview concept website for Terence Hinson in Tallahassee, FL. Not the business's official site.">
+<style>
+*{box-sizing:border-box} body{margin:0;font-family:Georgia, 'Times New Roman', serif;background:#0f2a1d;color:#f4efe6;line-height:1.6}
+.banner{background:#111;color:#fff;text-align:center;padding:10px 14px;font-size:14px}
+.banner a{color:#ffd166}
+header{padding:48px 20px;text-align:center;max-width:1000px;margin:0 auto}
+header h1{margin:0 0 8px;font-size:clamp(28px,6vw,48px);line-height:1.1}
+header p.tag{font-size:clamp(17px,3vw,22px);margin:0 0 18px}
+.btn{display:inline-block;background:#c9a86a;color:#fff;text-decoration:none;padding:12px 22px;border-radius:4px;font-weight:700;margin:6px 6px 6px 0}
+.btn.alt{background:transparent;color:#f4efe6;border:2px solid #c9a86a}
+main{max-width:1000px;margin:0 auto;padding:0 20px 40px}
+section{background:#ffffff;color:#1a1a1a;border-radius:4px;padding:24px;margin:20px 0}
+h2{margin-top:0;color:#c9a86a}
+ul{columns:2;column-gap:32px} @media(max-width:600px){ul{columns:1}}
+.hero-card{background:#ffffff;color:#1a1a1a;padding:20px;border-radius:4px;max-width:340px}
+.badge{display:inline-block;background:#c9a86a;color:#fff;padding:6px 12px;border-radius:999px;font-weight:700}
+label{display:block;margin:12px 0 4px;font-weight:700} input,textarea,select{width:100%;padding:12px;border:1px solid #999;border-radius:4px;font:inherit}
+button{background:#c9a86a;color:#fff;border:0;padding:14px 24px;border-radius:4px;font-weight:700;cursor:pointer;font-size:16px;margin-top:14px}
+.success{display:none;background:#dcfce7;color:#14532d;padding:16px;border-radius:8px;margin-top:16px;font-weight:700}
+footer{text-align:center;padding:24px 16px;font-size:14px}
+.contact p{margin:6px 0} a{color:inherit}
+</style>
+</head>
+<body>
+<div class="banner">Preview concept — not the business&rsquo;s official site</div>
+<header>
+<h1>Terence Hinson</h1>
+<p class="tag">Real Estate — Tallahassee</p>
+<p>Realtor &bull; Tallahassee, FL</p>
+<a class="btn" href="tel:+18505287653">Call (850) 528-7653</a>
+</header>
+<main>
+<section>
+<h2>Services</h2>
+<ul><li>Buying a home</li><li>Selling a home</li><li>Home search guidance</li><li>Property viewings</li><li>Local market guidance</li></ul>
+<p><em>Service list shown as a preview only — confirm details directly with the business.</em></p>
+</section>
+<section class="contact">
+<h2>Contact</h2>
+<p><strong>Address:</strong> 1600 S Monroe St, Tallahassee, FL 32301</p>
+<p><strong>Phone:</strong> <a href="tel:+18505287653">(850) 528-7653</a></p>
+<p><strong>Town:</strong> Tallahassee, FL</p>
+<p><a class="btn" href="tel:+18505287653">Call now</a></p>
+</section>
+<section>
+<h2>Reviews</h2>
+<p>Reviews placeholder — no reviews shown in this preview.</p>
+</section>
+<section>
+<h2>Request a quote / get in touch</h2>
+<form id="qform">
+<label for="n">Your name</label><input id="n" name="name" required>
+<label for="p">Phone or email</label><input id="p" name="contact" required>
+<label for="m">Message</label><textarea id="m" name="message" rows="4" required></textarea>
+<button type="submit">Send request</button>
+</form>
+<div class="success" id="ok">Thank you — your request has been noted on this page only. This preview form does not send data anywhere. Please call the business to confirm.</div>
+<p><small>This form is a preview only. Nothing is sent or stored.</small></p>
+</section>
+</main>
+<footer>
+<p>Terence Hinson — 1600 S Monroe St, Tallahassee, FL 32301 — <a href="tel:+18505287653">(850) 528-7653</a></p>
+<p>Preview concept — not the business&rsquo;s official site</p>
+</footer>
+<script>
+document.getElementById('qform').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block';this.reset();});
+</script>
+</body>
+</html>

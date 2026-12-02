@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Dog Life — Pet Groomer in Jacksonville, FL</title>
+<meta name="description" content="Dog Life is a pet groomer in Jacksonville, FL offering baths, haircuts, nail trims and de-shedding. Rated 4.9 stars from 96 reviews." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FFF6E9;
+    --bg-2:#FFEDD3;
+    --card:#FFFFFF;
+    --card-warm:#FFF1DC;
+    --ink:#3D2314;
+    --ink-soft:#7A5540;
+    --orange:#E85D04;
+    --orange-bright:#F97316;
+    --orange-deep:#C2410C;
+    --orange-soft:#FFE3C2;
+    --cream-line:#F3D9B8;
+    --green:#2F7D4F;
+    --shadow:0 18px 40px rgba(194,65,12,.14);
+    --shadow-sm:0 8px 22px rgba(194,65,12,.12);
+    --radius:28px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#21140B;
+      --bg-2:#2C1A0E;
+      --card:#2E1C10;
+      --card-warm:#362213;
+      --ink:#FFF3E2;
+      --ink-soft:#E8C6A6;
+      --orange:#F97316;
+      --orange-bright:#FB923C;
+      --orange-deep:#FDBA74;
+      --orange-soft:#4A2A12;
+      --cream-line:#4D3018;
+      --green:#7ED6A0;
+      --shadow:0 18px 40px rgba(0,0,0,.45);
+      --shadow-sm:0 8px 22px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Nunito",system-ui,-apple-system,Segoe UI,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.display{font-family:"Baloo 2","Nunito",system-ui,sans-serif; line-height:1.05; margin:0}
+  p{margin:0}
+  a{color:inherit}
+  img{display:block; max-width:100%}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.75rem}
+  :focus-visible{outline:3px solid var(--orange-bright); outline-offset:3px; border-radius:8px}
+
+  .wrap{width:min(1120px,100% - 2.5rem); margin-inline:auto}
+  @media(max-width:560px){ .wrap{width:calc(100% - 2rem)} }
+
+  /* Preview banner */
+  .preview-bar{
+    background:var(--ink); color:var(--bg);
+    text-align:center; font-weight:800; font-size:.86rem; letter-spacing:.02em;
+    padding:.65rem 1rem;
+  }
+  @media (prefers-color-scheme: dark){ .preview-bar{background:#000; color:#FFE3C2} }
+
+  /* Header */
+  header.site{
+    position:sticky; top:0; z-index:20;
+    background:color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter:blur(10px);
+    border-bottom:2px solid var(--cream-line);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between; gap:1rem;
+    padding:.8rem 0;
+  }
+  .brand{display:flex; align-items:center; gap:.65rem; text-decoration:none; font-family:"Baloo 2",sans-serif; font-weight:800; font-size:1.45rem}
+  .brand .paw-badge{
+    width:44px; height:44px; border-radius:14px; background:var(--orange); color:#fff;
+    display:grid; place-items:center; flex:none; transform:rotate(-6deg);
+  }
+  .brand small{display:block; font-family:"Nunito",sans-serif; font-size:.68rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color:var(--orange); line-height:1}
+  .nav-links{display:flex; gap:.25rem; align-items:center}
+  .nav-links a{
+    text-decoration:none; font-weight:800; font-size:.95rem; padding:.6rem .85rem; border-radius:999px; min-height:44px; display:inline-flex; align-items:center;
+  }
+  .nav-links a:hover{background:var(--orange-soft)}
+  .nav-links a.nav-call{background:var(--orange); color:#fff; white-space:nowrap}
+  .nav-links a.nav-call:hover{background:var(--orange-deep); color:#fff}
+  @media(max-width:720px){ .nav-links a:not(.nav-call){display:none} .nav-links a.nav-call{font-size:.88rem; padding:.6rem .8rem} .brand{font-size:1.25rem} }
+
+  /* Paw svg helper */
+  .paw{width:1em; height:1em; display:inline-block; vertical-align:-.12em; fill:currentColor}
+
+  /* Hero */
+  .hero{position:relative; overflow:hidden; padding:3.2rem 0 3.6rem; background:
+    radial-gradient(700px 340px at 110% -10%, var(--orange-soft), transparent 60%),
+    radial-gradient(600px 300px at -10% 110%, var(--bg-2), transparent 60%), var(--bg)}
+  .hero-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:2.5rem; align-items:center}
+  @media(max-width:860px){ .hero-grid{grid-template-columns:1fr} }
+  .hero-paws{position:absolute; inset:0; pointer-events:none; color:var(--orange); opacity:.10}
+  .hero-paws svg{position:absolute; fill:currentColor}
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:.5rem;
+    background:var(--card); border:2px solid var(--cream-line); color:var(--orange-deep);
+    font-weight:800; font-size:.85rem; padding:.45rem .9rem; border-radius:999px; box-shadow:var(--shadow-sm);
+  }
+  .hero h1{font-size:clamp(2.9rem,7vw,4.9rem); font-weight:800; letter-spacing:-.01em; margin:1.1rem 0 .4rem}
+  .hero h1 .life{color:var(--orange)}
+  .hero .tagline{font-family:"Baloo 2",sans-serif; font-size:clamp(1.35rem,3vw,1.8rem); font-weight:700; color:var(--ink); max-width:22ch}
+  .hero .sub{margin-top:.9rem; color:var(--ink-soft); font-size:1.08rem; max-width:52ch; font-weight:600}
+  .rating{
+    display:flex; flex-wrap:wrap; align-items:center; gap:.7rem; margin-top:1.4rem;
+  }
+  .stars{color:#F59E0B; font-size:1.35rem; letter-spacing:.08em; line-height:1}
+  .rating strong{font-family:"Baloo 2",sans-serif; font-size:1.5rem}
+  .rating span{color:var(--ink-soft); font-weight:700}
+  .cta-row{display:flex; flex-wrap:wrap; gap:.75rem; margin-top:1.6rem}
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:.55rem;
+    min-height:52px; padding:.8rem 1.4rem; border-radius:999px;
+    font-weight:800; font-size:1rem; text-decoration:none; border:2px solid transparent; cursor:pointer;
+  }
+  .btn-primary{background:var(--orange); color:#fff; box-shadow:var(--shadow-sm)}
+  .btn-primary:hover{background:var(--orange-deep)}
+  .btn-secondary{background:var(--card); color:var(--ink); border-color:var(--cream-line)}
+  .btn-secondary:hover{border-color:var(--orange-bright); color:var(--orange-deep)}
+  .hero-meta{margin-top:1.3rem; display:flex; flex-wrap:wrap; gap:.5rem 1.2rem; color:var(--ink-soft); font-weight:700; font-size:.95rem}
+  .hero-meta a{text-decoration:none} .hero-meta a:hover{color:var(--orange-deep); text-decoration:underline}
+
+  .hero-photo{position:relative}
+  .hero-photo .blob{
+    border-radius:48% 52% 55% 45% / 46% 44% 56% 54%;
+    overflow:hidden; border:6px solid var(--card); box-shadow:var(--shadow);
+    aspect-ratio:4/3.1; background:var(--orange-soft);
+  }
+  .hero-photo .blob img{width:100%; height:100%; object-fit:cover}
+  .hero-card{
+    position:absolute; left:-.6rem; bottom:1.1rem;
+    background:var(--card); border:2px solid var(--cream-line); border-radius:22px; box-shadow:var(--shadow);
+    padding:.85rem 1.05rem; display:flex; gap:.75rem; align-items:center; max-width:290px;
+  }
+  .hero-card .ic{width:46px;height:46px;border-radius:14px;background:var(--orange-soft);color:var(--orange-deep);display:grid;place-items:center;flex:none;font-size:1.3rem}
+  .hero-card b{font-family:"Baloo 2",sans-serif; display:block; line-height:1.1; font-size:1.05rem}
+  .hero-card span{font-size:.86rem; color:var(--ink-soft); font-weight:700}
+  @media(max-width:560px){ .hero-card{left:.4rem; bottom:.6rem} }
+
+  /* Sections */
+  section{padding:3.6rem 0}
+  .section-head{max-width:640px; margin-bottom:2rem}
+  .kicker{display:inline-flex; align-items:center; gap:.45rem; color:var(--orange); font-weight:800; font-size:.85rem; letter-spacing:.12em; text-transform:uppercase; margin-bottom:.6rem}
+  .section-head h2{font-size:clamp(2rem,4.5vw,2.9rem); font-weight:800}
+  .section-head p{margin-top:.7rem; color:var(--ink-soft); font-weight:600; font-size:1.05rem}
+
+  /* Services */
+  .services{background:var(--bg-2); border-block:2px solid var(--cream-line)}
+  .service-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:1.15rem}
+  @media(max-width:980px){ .service-grid{grid-template-columns:repeat(2,1fr)} }
+  @media(max-width:540px){ .service-grid{grid-template-columns:1fr} }
+  .service{
+    background:var(--card); border:2px solid var(--cream-line); border-radius:var(--radius);
+    overflow:hidden; box-shadow:var(--shadow-sm); display:flex; flex-direction:column;
+  }
+  .service img{width:100%; height:170px; object-fit:cover}
+  .service-body{padding:1.25rem 1.3rem 1.45rem; display:flex; flex-direction:column; gap:.5rem; flex:1}
+  .service-body h3{font-size:1.45rem; font-weight:800; display:flex; align-items:center; gap:.5rem}
+  .service-body h3 .paw{color:var(--orange); font-size:.95em}
+  .service-body p{color:var(--ink-soft); font-weight:600; font-size:.97rem}
+  .service-body a{margin-top:auto; padding-top:.6rem; font-weight:800; color:var(--orange-deep); text-decoration:none; display:inline-flex; min-height:36px; align-items:center}
+  .service-body a:hover{text-decoration:underline}
+
+  /* Area + About split */
+  .split{display:grid; grid-template-columns:1fr 1fr; gap:1.15rem; align-items:stretch}
+  @media(max-width:820px){ .split{grid-template-columns:1fr} }
+  .panel{border-radius:var(--radius); padding:2rem; border:2px solid var(--cream-line)}
+  .panel-orange{background:var(--orange); color:#fff; border-color:transparent; position:relative; overflow:hidden}
+  .panel-orange h2{font-size:clamp(1.9rem,4vw,2.6rem); font-weight:800}
+  .panel-orange p{margin-top:.8rem; font-weight:600; color:#FFEEDD; max-width:44ch}
+  .panel-orange .addr{
+    margin-top:1.4rem; background:rgba(255,255,255,.16); border:2px solid rgba(255,255,255,.35);
+    border-radius:20px; padding:1rem 1.15rem; font-weight:800; line-height:1.45;
+  }
+  .panel-orange .addr small{display:block; font-weight:700; color:#FFE3C2; letter-spacing:.1em; text-transform:uppercase; font-size:.72rem; margin-bottom:.25rem}
+  .panel-orange .paw-bg{position:absolute; right:-18px; bottom:-22px; width:170px; height:170px; fill:rgba(255,255,255,.14); transform:rotate(18deg)}
+  .panel-cream{background:var(--card); box-shadow:var(--shadow-sm)}
+  .panel-cream h2{font-size:clamp(1.9rem,4vw,2.6rem); font-weight:800}
+  .panel-cream p{margin-top:.8rem; color:var(--ink-soft); font-weight:600}
+  .panel-cream p + p{margin-top:.7rem}
+  .fact-row{display:flex; flex-wrap:wrap; gap:.6rem; margin-top:1.3rem}
+  .fact{
+    background:var(--card-warm); border:2px solid var(--cream-line); border-radius:999px;
+    padding:.5rem .95rem; font-weight:800; font-size:.92rem; display:inline-flex; gap:.45rem; align-items:center;
+  }
+  .fact .paw{color:var(--orange)}
+
+  /* Booking */
+  .booking{background:var(--bg-2); border-top:2px solid var(--cream-line)}
+  .booking-grid{display:grid; grid-template-columns:.9fr 1.1fr; gap:2rem; align-items:start}
+  @media(max-width:860px){ .booking-grid{grid-template-columns:1fr} }
+  .contact-card{background:var(--card); border:2px solid var(--cream-line); border-radius:var(--radius); padding:1.6rem; box-shadow:var(--shadow-sm)}
+  .contact-card h3{font-size:1.5rem; font-weight:800; margin-bottom:1rem}
+  .contact-line{display:flex; gap:.85rem; padding:.85rem 0; border-top:2px dashed var(--cream-line); align-items:flex-start}
+  .contact-line:first-of-type{border-top:0; padding-top:0}
+  .contact-line .ic{width:44px;height:44px;border-radius:13px;background:var(--orange-soft);color:var(--orange-deep);display:grid;place-items:center;flex:none;font-size:1.15rem}
+  .contact-line b{display:block; font-size:.78rem; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-soft)}
+  .contact-line a, .contact-line span.val{font-weight:800; font-size:1.05rem; text-decoration:none; word-break:break-word}
+  .contact-line a:hover{color:var(--orange-deep); text-decoration:underline}
+  form.book{
+    background:var(--card); border:2px solid var(--cream-line); border-radius:var(--radius);
+    padding:1.7rem; box-shadow:var(--shadow);
+  }
+  form.book h3{font-size:1.6rem; font-weight:800}
+  form.book > p{color:var(--ink-soft); font-weight:600; margin:.45rem 0 1.3rem}
+  .fields{display:grid; grid-template-columns:1fr 1fr; gap:1rem}
+  @media(max-width:560px){ .fields{grid-template-columns:1fr} }
+  .field{display:flex; flex-direction:column; gap:.4rem}
+  .field.full{grid-column:1/-1}
+  label{font-weight:800; font-size:.92rem}
+  input,select,textarea{
+    font:inherit; font-weight:600; color:var(--ink);
+    background:var(--bg); border:2px solid var(--cream-line); border-radius:16px;
+    padding:.75rem .95rem; width:100%;
+  }
+  textarea{min-height:96px; resize:vertical}
+  input:focus,select:focus,textarea:focus{outline:none; border-color:var(--orange-bright); box-shadow:0 0 0 4px var(--orange-soft)}
+  .submit{width:100%; margin-top:1.2rem; font-size:1.05rem}
+  .success{
+    display:none; margin-top:1.2rem; background:#EAF7EE; border:2px solid #BFE6CC; color:#14532D;
+    border-radius:18px; padding:1rem 1.15rem; font-weight:700;
+  }
+  @media (prefers-color-scheme: dark){ .success{background:#123524; border-color:#1F5C3A; color:#BBF7D0} }
+  .success.show{display:block}
+  .success b{font-family:"Baloo 2",sans-serif; font-size:1.1rem; display:block; margin-bottom:.2rem}
+
+  /* Footer */
+  footer{padding:2.6rem 0 0}
+  .footer-card{
+    background:var(--ink); color:var(--bg); border-radius:36px 36px 0 0; padding:2.2rem 2rem 1.6rem;
+  }
+  @media (prefers-color-scheme: dark){ .footer-card{background:#120A05} }
+  .footer-grid{display:flex; flex-wrap:wrap; gap:1.5rem 3rem; justify-content:space-between}
+  .footer-grid h3{font-size:1.7rem; font-weight:800}
+  .footer-grid p, .footer-grid a{color:color-mix(in srgb, var(--bg) 78%, transparent); font-weight:600}
+  .footer-grid a{text-decoration:none} .footer-grid a:hover{text-decoration:underline; color:var(--bg)}
+  .footer-col b{display:block; font-size:.78rem; letter-spacing:.12em; text-transform:uppercase; margin-bottom:.5rem; color:var(--orange-bright)}
+  .footer-col div + div{margin-top:.3rem}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,.18); margin-top:1.8rem; padding-top:1.1rem; text-align:center; font-weight:800; font-size:.9rem}
+  .footer-bottom span{display:block; margin-top:.35rem; font-weight:600; font-size:.85rem; color:color-mix(in srgb, var(--bg) 70%, transparent)}
+</style>
+</head>
+<body>
+
+<!-- Paw symbol -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="paw" viewBox="0 0 100 100">
+    <ellipse cx="50" cy="68" rx="24" ry="19"/>
+    <ellipse cx="18" cy="46" rx="10" ry="13" transform="rotate(-18 18 46)"/>
+    <ellipse cx="38" cy="30" rx="10" ry="14" transform="rotate(-6 38 30)"/>
+    <ellipse cx="62" cy="30" rx="10" ry="14" transform="rotate(6 62 30)"/>
+    <ellipse cx="82" cy="46" rx="10" ry="13" transform="rotate(18 82 46)"/>
+  </symbol>
+</svg>
+
+<div class="preview-bar">🐾 Preview concept — not the business's official site</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Dog Life home">
+      <span class="paw-badge"><svg class="paw" style="width:26px;height:26px" aria-hidden="true"><use href="#paw"/></svg></span>
+      <span>Dog Life<small>Jacksonville · Pet Grooming</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#visit">Visit Us</a>
+      <a href="#about">About</a>
+      <a class="nav-call" href="tel:+19047242255">📞 (904) 724-2255</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" style="padding-top:3.2rem">
+    <div class="hero-paws" aria-hidden="true">
+      <svg style="width:90px;height:90px;top:6%;left:44%;transform:rotate(-16deg)"><use href="#paw"/></svg>
+      <svg style="width:56px;height:56px;bottom:10%;left:3%;transform:rotate(22deg)"><use href="#paw"/></svg>
+      <svg style="width:70px;height:70px;top:12%;right:4%;transform:rotate(14deg)"><use href="#paw"/></svg>
+    </div>
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Pet Groomer · Jacksonville, FL</span>
+        <h1>Dog <span class="life">Life</span></h1>
+        <p class="tagline">Happy, clean, fresh-smelling dogs — that's the Dog Life.</p>
+        <p class="sub">Baths, haircuts, nail trims and de-shedding for Jacksonville pups, right on Grove Park Blvd. Give us a call or send a booking request and we'll get your dog looking their best.</p>
+
+        <div class="rating" aria-label="Rated 4.9 out of 5 stars from 96 reviews">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <strong>4.9</strong>
+          <span>from 96 reviews</span>
+        </div>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="tel:+19047242255">📞 Call (904) 724-2255</a>
+          <a class="btn btn-secondary" href="mailto:doglifejax@gmail.com">✉️ Email Us</a>
+          <a class="btn btn-secondary" href="#book">Book a Groom</a>
+        </div>
+
+        <div class="hero-meta">
+          <span>📍 1562 Grove Park Blvd, Jacksonville, FL 32216</span>
+        </div>
+      </div>
+
+      <div class="hero-photo">
+        <div class="blob">
+          <img src="img0.jpg" alt="Happy wet dog sitting in a grooming tub with bubbles floating around during bath time" />
+        </div>
+        <div class="hero-card">
+          <span class="ic" aria-hidden="true">🛁</span>
+          <div>
+            <b>Bath day, made fun</b>
+            <span>Baths, haircuts, nail trims &amp; de-shedding</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Grooming Services</span>
+        <h2>Everything your pup needs to look &amp; feel great</h2>
+        <p>Pick a single service or treat your dog to the full works — just let us know what they need when you book.</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service">
+          <img src="img1.jpg" alt="Dog being rinsed with a sprayer during a bath at a grooming station" />
+          <div class="service-body">
+            <h3><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Bath &amp; Wash</h3>
+            <p>A thorough wash and rinse that leaves coats clean, soft and fresh-smelling — bath time without the mess at home.</p>
+            <a href="#book">Book a bath →</a>
+          </div>
+        </article>
+
+        <article class="service">
+          <img src="img2.jpg" alt="Small white dog with a fresh, neat haircut standing on a grooming table" />
+          <div class="service-body">
+            <h3><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Haircut &amp; Style</h3>
+            <p>Full haircuts and tidy trims shaped to your dog's coat, so they leave looking sharp and feeling comfortable.</p>
+            <a href="#book">Book a haircut →</a>
+          </div>
+        </article>
+
+        <article class="service">
+          <img src="img3.jpg" alt="Groomer carefully trimming a dog's nails during a grooming appointment" />
+          <div class="service-body">
+            <h3><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Nail Trim</h3>
+            <p>Careful nail trims to keep paws comfortable and floors scratch-free — a quick visit that makes a big difference.</p>
+            <a href="#book">Book a nail trim →</a>
+          </div>
+        </article>
+
+        <article class="service">
+          <img src="img4.jpg" alt="Dog being brushed with a grooming brush collecting loose fur" />
+          <div class="service-body">
+            <h3><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> De-Shedding</h3>
+            <p>Brushing and coat care that lifts out loose fur and undercoat — less hair on your couch, more shine on your dog.</p>
+            <a href="#book">Book de-shedding →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT + ABOUT -->
+  <section id="visit">
+    <div class="wrap">
+      <div class="split">
+        <div class="panel panel-orange">
+          <svg class="paw-bg" aria-hidden="true"><use href="#paw"/></svg>
+          <span class="kicker" style="color:#FFE3C2"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Service Area</span>
+          <h2>Proudly grooming Jacksonville dogs</h2>
+          <p>Dog Life serves dog owners across Jacksonville, Florida. You'll find us on Grove Park Blvd — stop by or call ahead to book your pup in.</p>
+          <div class="addr">
+            <small>Find Us</small>
+            Dog Life<br>
+            1562 Grove Park Blvd<br>
+            Jacksonville, FL 32216
+          </div>
+          <div class="cta-row" style="margin-top:1.4rem">
+            <a class="btn" style="background:#fff;color:var(--orange-deep)" href="https://www.google.com/maps/search/?api=1&query=Dog+Life+1562+Grove+Park+Blvd+Jacksonville+FL+32216" target="_blank" rel="noopener">Get Directions</a>
+            <a class="btn" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.6)" href="tel:+19047242255">Call the Shop</a>
+          </div>
+        </div>
+
+        <div class="panel panel-cream" id="about">
+          <span class="kicker"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> About Dog Life</span>
+          <h2>A friendly neighbourhood groomer</h2>
+          <p>Dog Life is a pet grooming shop in Jacksonville, Florida, offering the everyday essentials every dog needs — baths, haircuts, nail trims and de-shedding — all under one roof on Grove Park Blvd.</p>
+          <p>Local dog owners rate Dog Life <strong>4.9 stars from 96 reviews</strong>, and the team would love to meet your pup next. Call or email to ask about a service or to book an appointment.</p>
+          <div class="fact-row">
+            <span class="fact"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> ★ 4.9 · 96 reviews</span>
+            <span class="fact"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Jacksonville, FL</span>
+            <span class="fact"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Baths · Cuts · Nails · De-Shedding</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="booking" id="book">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Book a Groom</span>
+        <h2>Ready to book your pup in?</h2>
+        <p>Call, email, or send a request below — tell us about your dog and the service you'd like.</p>
+      </div>
+
+      <div class="booking-grid">
+        <aside class="contact-card" aria-label="Contact details">
+          <h3>Get in touch</h3>
+          <div class="contact-line">
+            <span class="ic" aria-hidden="true">📞</span>
+            <div><b>Phone</b><a href="tel:+19047242255">(904) 724-2255</a></div>
+          </div>
+          <div class="contact-line">
+            <span class="ic" aria-hidden="true">✉️</span>
+            <div><b>Email</b><a href="mailto:doglifejax@gmail.com">doglifejax@gmail.com</a></div>
+          </div>
+          <div class="contact-line">
+            <span class="ic" aria-hidden="true">📍</span>
+            <div><b>Address</b><span class="val">1562 Grove Park Blvd,<br>Jacksonville, FL 32216</span></div>
+          </div>
+          <div class="contact-line">
+            <span class="ic" aria-hidden="true">⭐</span>
+            <div><b>Rated</b><span class="val">4.9 stars · 96 reviews</span></div>
+          </div>
+        </aside>
+
+        <form class="book" id="bookForm" novalidate>
+          <h3>Booking request</h3>
+          <p>Tell us a little about your dog and we'll take it from there.</p>
+          <div class="fields">
+            <div class="field">
+              <label for="owner">Your name</label>
+              <input id="owner" name="owner" type="text" autocomplete="name" placeholder="e.g. Alex Smith" required>
+            </div>
+            <div class="field">
+              <label for="phone">Phone number</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(904) 000-0000" required>
+            </div>
+            <div class="field">
+              <label for="dog">Dog's name &amp; breed</label>
+              <input id="dog" name="dog" type="text" placeholder="e.g. Biscuit, Golden Retriever">
+            </div>
+            <div class="field">
+              <label for="service">Service</label>
+              <select id="service" name="service">
+                <option>Bath &amp; Wash</option>
+                <option>Haircut &amp; Style</option>
+                <option>Nail Trim</option>
+                <option>De-Shedding</option>
+                <option>Full Groom — a bit of everything</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="date">Preferred date</label>
+              <input id="date" name="date" type="date">
+            </div>
+            <div class="field">
+              <label for="email">Email (optional)</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
+            </div>
+            <div class="field full">
+              <label for="notes">Anything we should know?</label>
+              <textarea id="notes" name="notes" placeholder="Coat condition, temperament, special requests…"></textarea>
+            </div>
+          </div>
+          <button class="btn btn-primary submit" type="submit">🐾 Send Booking Request</button>
+          <div class="success" id="formSuccess" role="status" aria-live="polite">
+            <b>Thanks — request received! 🎉</b>
+            We've noted your booking request on this page. To confirm your appointment, please call Dog Life at <a href="tel:+19047242255">(904) 724-2255</a> or email <a href="mailto:doglifejax@gmail.com">doglifejax@gmail.com</a>.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-card">
+      <div class="footer-grid">
+        <div class="footer-col" style="max-width:340px">
+          <h3>Dog Life <span style="color:var(--orange-bright)">🐾</span></h3>
+          <p style="margin-top:.5rem">Pet groomer in Jacksonville, Florida — baths, haircuts, nail trims and de-shedding.</p>
+          <p style="margin-top:.6rem">⭐ 4.9 stars from 96 reviews</p>
+        </div>
+        <div class="footer-col">
+          <b>Contact</b>
+          <div><a href="tel:+19047242255">(904) 724-2255</a></div>
+          <div><a href="mailto:doglifejax@gmail.com">doglifejax@gmail.com</a></div>
+        </div>
+        <div class="footer-col">
+          <b>Visit</b>
+          <div><p>1562 Grove Park Blvd<br>Jacksonville, FL 32216</p></div>
+        </div>
+        <div class="footer-col">
+          <b>Services</b>
+          <div><p>Bath &amp; Wash · Haircut &amp; Style<br>Nail Trim · De-Shedding</p></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        Preview concept — not the business's official site
+        <span>Dog Life · 1562 Grove Park Blvd, Jacksonville, FL 32216 · (904) 724-2255</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var form = document.getElementById('bookForm');
+    var success = document.getElementById('formSuccess');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var owner = document.getElementById('owner');
+      var phone = document.getElementById('phone');
+      if(!owner.value.trim()){ owner.focus(); owner.reportValidity && owner.reportValidity(); return; }
+      if(!phone.value.trim()){ phone.focus(); phone.reportValidity && phone.reportValidity(); return; }
+      success.classList.add('show');
+      success.scrollIntoView({behavior:'smooth', block:'nearest'});
+    });
+  })();
+</script>
+</body>
+</html>

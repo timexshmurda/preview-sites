@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark light" />
+<link rel="icon" href="data:," />
+<title>Right Price Marine Construction — Docks, Seawalls & Boat Lifts | St Augustine, FL</title>
+<meta name="description" content="Right Price Marine Construction in St Augustine, FL. Docks, seawalls, boat lifts and marine construction. Licence CBC1259731. Call (904) 315-3954." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --slate-950:#0b1118; --slate-900:#121a24; --slate-800:#1c2836; --slate-700:#2a3a4d; --slate-600:#3d526b;
+  --orange:#f97316; --orange-dark:#ea580c; --orange-soft:#fff1e6;
+  --text:#f1f5f9; --muted:#b8c5d3; --line:#2e4156;
+  --bg:#0f1720; --card:#182433; --card2:#1e2d40;
+  --radius:14px;
+}
+@media (prefers-color-scheme: light){
+  :root{ --bg:#eef1f4; --card:#ffffff; --card2:#f7f8f9; --text:#13202e; --muted:#4b5e71; --line:#d6dde5; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Barlow",system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 2rem);margin-inline:auto}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.02em;line-height:.95;margin:0}
+.preview-bar{background:var(--orange);color:#111827;text-align:center;font-weight:700;font-size:.86rem;letter-spacing:.02em;padding:.55rem 1rem}
+.preview-bar.bottom{background:var(--slate-900);color:#fff;border-top:3px solid var(--orange)}
+/* Header */
+header.site{position:sticky;top:0;z-index:20;background:rgba(11,17,24,.96);backdrop-filter:blur(8px);border-bottom:3px solid var(--orange)}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:#fff;min-height:44px}
+.logo-mark{width:44px;height:44px;background:var(--orange);color:#0b1118;display:grid;place-items:center;font-family:"Barlow Condensed";font-weight:800;font-size:1.35rem;line-height:1;border-radius:6px;flex:none}
+.logo b{font-family:"Barlow Condensed";font-size:1.35rem;letter-spacing:.04em;line-height:.9;display:block;text-transform:uppercase}
+.logo span{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:#fdbA74;color:#fdba74;font-weight:700}
+nav.main{display:none;gap:1.4rem}
+nav.main a{color:#e2e8f0;text-decoration:none;font-weight:600;font-size:.95rem;padding:.5rem 0}
+nav.main a:hover{color:var(--orange)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:.75rem 1.25rem;border-radius:8px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:1rem;text-align:center}
+.btn-orange{background:var(--orange);color:#111827}
+.btn-orange:hover{background:var(--orange-dark);color:#fff}
+.btn-outline{border-color:#cbd5e1;color:#fff;background:transparent}
+.btn-outline:hover{border-color:var(--orange);color:var(--orange)}
+.btn-dark{background:var(--slate-900);color:#fff}
+.header-call{white-space:nowrap}
+/* Hero */
+.hero{position:relative;background:var(--slate-950);color:#fff;overflow:hidden}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.52}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,17,24,.96) 0%,rgba(11,17,24,.82) 52%,rgba(11,17,24,.28) 100%)}
+.hero-in{position:relative;z-index:1;padding:3.8rem 0 3.2rem;max-width:860px}
+.kicker{display:inline-flex;align-items:center;gap:.5rem;background:rgba(249,115,22,.16);border:1px solid rgba(249,115,22,.55);color:#fdba74;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;padding:.45rem .7rem;border-radius:999px}
+.hero h1{font-size:clamp(2.2rem,7.5vw,4.4rem);font-weight:800;margin:1rem 0 .6rem;overflow-wrap:normal;word-break:keep-all;max-width:100%}
+.hero h1 span{display:block}
+@media(max-width:480px){.hero-in{padding:2.6rem 0 2.4rem}.logo b{font-size:1.1rem}.header-call{font-size:.9rem;padding:.65rem .8rem}}
+.about-box a,footer a{overflow-wrap:anywhere;word-break:break-word}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero p.lead{font-size:1.18rem;color:#dbe6f0;max-width:34rem;margin:0 0 1.4rem}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.75rem}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;margin-top:1.5rem;color:#e2e8f0;font-size:.95rem;font-weight:600}
+.hero-meta span{display:inline-flex;gap:.4rem;align-items:center}
+/* Strip */
+.strip{background:var(--orange);color:#111827}
+.strip-in{display:grid;grid-template-columns:1fr;gap:.2rem;padding:.9rem 0;text-align:center;font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-family:"Barlow Condensed";font-size:1.15rem}
+@media(min-width:700px){.strip-in{grid-template-columns:repeat(3,1fr)} nav.main{display:flex} }
+section{padding:3.2rem 0}
+.eyebrow{color:var(--orange-dark);font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.8rem;margin-bottom:.5rem}
+@media(prefers-color-scheme: dark){.eyebrow{color:var(--orange)}}
+h2{font-size:clamp(2rem,5vw,3rem);font-weight:800;color:var(--text)}
+.sub{color:var(--muted);max-width:42rem;margin:.7rem 0 0}
+/* Services */
+.grid{display:grid;grid-template-columns:1fr;gap:1rem;margin-top:1.6rem}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+@media(min-width:960px){.grid.services{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.card img{height:180px;width:100%;object-fit:cover}
+.card-body{padding:1.1rem}
+.card h3{font-size:1.55rem;margin-bottom:.4rem}
+.card p{color:var(--muted);margin:0;font-size:.97rem}
+.num{font-family:"Barlow Condensed";color:var(--orange);font-weight:800;font-size:.95rem;letter-spacing:.12em}
+/* Split */
+.split{display:grid;grid-template-columns:1fr;gap:1.6rem;align-items:center}
+@media(min-width:860px){.split{grid-template-columns:1.05fr .95fr}}
+.split img{border-radius:var(--radius);height:100%;min-height:280px;object-fit:cover;width:100%}
+.facts{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.65rem}
+.facts li{display:flex;gap:.7rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.8rem .9rem}
+.facts b{min-width:118px}
+.check{width:26px;height:26px;flex:none;background:var(--orange);color:#111827;border-radius:50%;display:grid;place-items:center;font-weight:900}
+/* About + reviews */
+.about-box{background:var(--slate-900);color:#e6eef6;border-radius:var(--radius);padding:1.6rem;border-left:6px solid var(--orange)}
+@media(prefers-color-scheme: light){.about-box{background:#162231}}
+.about-box h2{color:#fff}
+.about-box p{color:#cbd8e4}
+.reviews-placeholder{margin-top:1.6rem;border:2px dashed var(--slate-600);border-radius:var(--radius);padding:2rem 1.2rem;text-align:center;background:var(--card2)}
+.reviews-placeholder strong{font-family:"Barlow Condensed";font-size:1.5rem;text-transform:uppercase;letter-spacing:.04em;display:block}
+.reviews-placeholder p{color:var(--muted);margin:.4rem auto 0;max-width:30rem}
+.stars{color:var(--orange);font-size:1.4rem;letter-spacing:.3rem}
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr;gap:1.2rem;margin-top:1.6rem}
+@media(min-width:860px){.contact-grid{grid-template-columns:.9fr 1.1fr}}
+.contact-card{background:var(--slate-900);color:#fff;border-radius:var(--radius);padding:1.5rem}
+@media(prefers-color-scheme: light){.contact-card{background:#162231}}
+.contact-card h3{font-size:1.7rem}
+.contact-row{display:block;padding:.9rem 0;border-bottom:1px solid #2e4156;text-decoration:none;min-height:48px}
+.contact-row small{display:block;color:#9fb0c1;text-transform:uppercase;letter-spacing:.12em;font-weight:700;font-size:.72rem}
+.contact-row strong{font-size:1.12rem;word-break:break-word}
+.contact-row:hover strong{color:var(--orange)}
+form{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+label{font-weight:700;font-size:.92rem;display:block;margin-bottom:.35rem}
+input,select,textarea{width:100%;padding:.75rem .8rem;border:1.5px solid var(--line);border-radius:8px;background:var(--card2);color:var(--text);font:inherit;min-height:48px}
+textarea{min-height:110px;resize:vertical}
+.field{margin-bottom:1rem}
+.two{display:grid;gap:1rem}
+@media(min-width:560px){.two{grid-template-columns:1fr 1fr}}
+.success{display:none;background:#dcfce7;color:#14532d;border:1px solid #86efac;border-radius:10px;padding:1rem;font-weight:600;margin-top:1rem}
+.success.show{display:block}
+footer{background:var(--slate-950);color:#94a8bb;padding:2rem 0 0;font-size:.93rem}
+footer .cols{display:grid;gap:1.2rem;padding-bottom:1.6rem}
+@media(min-width:760px){footer .cols{grid-template-columns:1.3fr 1fr 1fr}}
+footer h3{color:#fff;font-size:1.3rem;margin-bottom:.5rem}
+footer a{color:#e2e8f0}
+.licence-badge{display:inline-block;background:var(--orange);color:#111827;font-weight:800;padding:.4rem .65rem;border-radius:6px;letter-spacing:.04em}
+</style>
+</head>
+<body>
+<div class="preview-bar">Preview concept — not the business's official site</div>
+
+<header class="site">
+  <div class="wrap header-in">
+    <a class="logo" href="#top" aria-label="Right Price Marine Construction home">
+      <span class="logo-mark">RP</span>
+      <span><b>Right Price</b><span>Marine Construction</span></span>
+    </a>
+    <nav class="main" aria-label="Main navigation">
+      <a href="#services">Services</a><a href="#area">Service Area</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-orange header-call" href="tel:+19043153954">☎ (904) 315-3954</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" style="padding:0">
+    <img class="hero-img" src="img0.jpg" alt="Aerial view of a new wooden dock under construction over blue water in Florida" />
+    <div class="wrap hero-in">
+      <span class="kicker">● St Augustine, Florida</span>
+      <h1><span>Right Price</span><span><em>Marine</em></span><span>Construction</span></h1>
+      <p class="lead">Docks, seawalls, boat lifts and marine construction — built for Florida waterfronts. Get a quote direct from a licensed local contractor.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-orange" href="tel:+19043153954">☎ Call (904) 315-3954</a>
+        <a class="btn btn-outline" href="mailto:rightpricemarineconstruction@yahoo.com">✉ Email Us</a>
+        <a class="btn btn-outline" href="#contact">Get a Quote →</a>
+      </div>
+      <div class="hero-meta">
+        <span>Licence: <strong>CBC1259731</strong></span>
+        <span>📍 570 Lena St, St Augustine, FL 32084</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip"><div class="wrap strip-in"><span>Licensed — CBC1259731</span><span>Docks • Seawalls • Boat Lifts</span><span>St Augustine, FL</span></div></div>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <p class="eyebrow">What we build</p>
+      <h2>Marine construction services</h2>
+      <p class="sub">Waterfront work from the shoreline out — tell us about your property and the project you have in mind, and we'll talk through the next step.</p>
+      <div class="grid services">
+        <article class="card">
+          <img src="img0.jpg" alt="Wooden dock framing on pilings extending into a canal" />
+          <div class="card-body"><span class="num">01</span><h3>Docks</h3><p>Dock construction for waterfront properties — a solid, usable way to get on the water from your own shoreline.</p></div>
+        </article>
+        <article class="card">
+          <img src="img1.jpg" alt="Waterfront home protected by a concrete seawall along the water's edge" />
+          <div class="card-body"><span class="num">02</span><h3>Seawalls</h3><p>Seawall work to protect your shoreline and property line where land meets water.</p></div>
+        </article>
+        <article class="card">
+          <img src="img2.jpg" alt="Dock with a boat lift installed over calm water" />
+          <div class="card-body"><span class="num">03</span><h3>Boat Lifts</h3><p>Boat lift installation at your dock, so your boat is stored out of the water and ready to launch.</p></div>
+        </article>
+        <article class="card">
+          <img src="img3.jpg" alt="Boats in a marina in St Augustine, Florida with the Bridge of Lions in view" />
+          <div class="card-body"><span class="num">04</span><h3>Marine Construction</h3><p>General marine construction for residential waterfront projects in the St Augustine area.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE AREA -->
+  <section id="area" style="background:var(--card2);border-block:1px solid var(--line)">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">Service area</p>
+        <h2>Based in St Augustine, built for its waterfronts</h2>
+        <p class="sub">Right Price Marine Construction is based at 570 Lena St in St Augustine, Florida — serving waterfront property owners in the St Augustine area with docks, seawalls, boat lifts and marine construction.</p>
+        <ul class="facts">
+          <li><span class="check">✓</span><span><b>Base</b> 570 Lena St, St Augustine, FL 32084</span></li>
+          <li><span class="check">✓</span><span><b>Licence</b> CBC1259731</span></li>
+          <li><span class="check">✓</span><span><b>Call</b> <a href="tel:+19043153954">(904) 315-3954</a></span></li>
+        </ul>
+        <p style="margin-top:1.2rem"><a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&query=570+Lena+St+St+Augustine+FL+32084" target="_blank" rel="noopener">View on Google Maps →</a></p>
+      </div>
+      <img src="img3.jpg" alt="St Augustine marina filled with boats on a bright day" />
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="about-box">
+        <p class="eyebrow" style="color:var(--orange)">About</p>
+        <h2>Right Price Marine Construction</h2>
+        <p>Right Price Marine Construction is a marine construction contractor based in St Augustine, Florida, specialising in docks, seawalls, boat lifts and general marine construction for waterfront properties.</p>
+        <p>Licensed under <strong style="color:#fff">CBC1259731</strong>, the business can be reached directly by phone at <a href="tel:+19043153954" style="color:#fdba74;font-weight:700">(904) 315-3954</a> or by email at <a href="mailto:rightpricemarineconstruction@yahoo.com" style="color:#fdba74;font-weight:700">rightpricemarineconstruction@yahoo.com</a> to discuss a project and request a quote.</p>
+        <p style="margin-bottom:0"><span class="licence-badge">FL Licence CBC1259731</span></p>
+      </div>
+
+      <div id="reviews" class="reviews-placeholder">
+        <div class="stars" aria-hidden="true">☆ ☆ ☆ ☆ ☆</div>
+        <strong>Customer reviews</strong>
+        <p>Reviews will appear here. No reviews have been added to this preview yet — contact the business directly for references.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" style="padding-top:0">
+    <div class="wrap">
+      <p class="eyebrow">Get a quote</p>
+      <h2>Request a quote</h2>
+      <p class="sub">Call or email for the fastest reply, or send the form below and the details will be ready to follow up.</p>
+      <div class="contact-grid">
+        <aside class="contact-card">
+          <h3>Contact direct</h3>
+          <a class="contact-row" href="tel:+19043153954"><small>Phone — tap to call</small><strong>(904) 315-3954</strong></a>
+          <a class="contact-row" href="mailto:rightpricemarineconstruction@yahoo.com"><small>Email</small><strong>rightpricemarineconstruction@yahoo.com</strong></a>
+          <a class="contact-row" href="https://www.google.com/maps/search/?api=1&query=570+Lena+St+St+Augustine+FL+32084" target="_blank" rel="noopener"><small>Address</small><strong>570 Lena St, St Augustine, FL 32084</strong></a>
+          <div class="contact-row" style="border-bottom:0"><small>Licence</small><strong>CBC1259731</strong></div>
+        </aside>
+
+        <form id="quoteForm" novalidate>
+          <div class="two">
+            <div class="field"><label for="name">Your name *</label><input id="name" name="name" type="text" autocomplete="name" required placeholder="Full name"></div>
+            <div class="field"><label for="phone">Phone *</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="(904) 000-0000"></div>
+          </div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+          <div class="field"><label for="service">Service needed</label>
+            <select id="service" name="service">
+              <option>Docks</option><option>Seawalls</option><option>Boat Lifts</option><option>Marine Construction</option><option>Other / Not sure yet</option>
+            </select>
+          </div>
+          <div class="field"><label for="msg">Tell us about your project *</label><textarea id="msg" name="msg" required placeholder="Where is the property, and what would you like built or repaired?"></textarea></div>
+          <button class="btn btn-orange" type="submit" style="width:100%">Request My Quote →</button>
+          <div class="success" id="formSuccess" role="status">✓ Request received — thanks! For the fastest reply, call <a href="tel:+19043153954">(904) 315-3954</a> or email rightpricemarineconstruction@yahoo.com and mention your project.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap cols">
+    <div><h3>Right Price Marine Construction</h3><p>Docks, seawalls, boat lifts &amp; marine construction in St Augustine, FL.</p><span class="licence-badge">Licence CBC1259731</span></div>
+    <div><h3>Contact</h3><p><a href="tel:+19043153954">(904) 315-3954</a><br><a href="mailto:rightpricemarineconstruction@yahoo.com">rightpricemarineconstruction@yahoo.com</a><br>570 Lena St, St Augustine, FL 32084</p></div>
+    <div><h3>Services</h3><p>Docks<br>Seawalls<br>Boat Lifts<br>Marine Construction</p></div>
+  </div>
+  <div class="preview-bar bottom">Preview concept — not the business's official site</div>
+</footer>
+
+<script>
+document.getElementById('quoteForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var name=document.getElementById('name').value.trim();
+  var phone=document.getElementById('phone').value.trim();
+  var msg=document.getElementById('msg').value.trim();
+  if(!name||!phone||!msg){ document.getElementById('formSuccess').classList.remove('show'); document.getElementById('formSuccess').textContent='Please add your name, phone and a few details about your project, then submit again.'; document.getElementById('formSuccess').classList.add('show'); return; }
+  document.getElementById('formSuccess').innerHTML='✓ Request received — thanks, '+name.split(' ')[0]+'! For the fastest reply, call <a href="tel:+19043153954">(904) 315-3954</a> or email rightpricemarineconstruction@yahoo.com and mention your project.';
+  document.getElementById('formSuccess').classList.add('show');
+  this.reset();
+  document.getElementById('formSuccess').scrollIntoView({behavior:'smooth',block:'center'});
+});
+</script>
+</body>
+</html>

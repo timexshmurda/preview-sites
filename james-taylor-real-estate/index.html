@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>James Taylor — Iron Valley Real Estate | Fleming Island, FL</title>
+    <meta name="description" content="James Taylor with Iron Valley Real Estate helps buyers and sellers in Fleming Island, Orange Park, and Jacksonville, Florida. Call (904) 505-3301." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: light;
+        --cream: #faf4e8;
+        --cream-deep: #f3e8d3;
+        --paper: #fffdf8;
+        --terra: #b0512a;
+        --terra-dark: #8f3e1f;
+        --terra-soft: #f0d9c8;
+        --ink: #3b2a1e;
+        --ink-soft: #6d5744;
+        --line: #e0cdb2;
+        --olive: #6b6a45;
+        --shadow: 0 18px 40px rgba(90, 52, 25, 0.16);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          color-scheme: dark;
+          --cream: #241a12;
+          --cream-deep: #2e2015;
+          --paper: #31241a;
+          --terra: #d97e4f;
+          --terra-dark: #e89a6d;
+          --terra-soft: #4a2e1d;
+          --ink: #f3e7d3;
+          --ink-soft: #cdb59b;
+          --line: #57402c;
+          --olive: #b3b183;
+          --shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+        }
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--cream);
+        color: var(--ink);
+        font-family: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 1.0625rem;
+        line-height: 1.6;
+      }
+      h1, h2, h3, .serif {
+        font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+        line-height: 1.15;
+        margin: 0;
+      }
+      p { margin: 0; }
+      a { color: var(--terra-dark); }
+      img { display: block; max-width: 100%; }
+
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- Preview banner ---------- */
+      .preview-banner {
+        background: var(--terra-dark);
+        color: #fdf3e3;
+        text-align: center;
+        font-size: 0.85rem;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        padding: 9px 16px;
+      }
+
+      /* ---------- Top bar ---------- */
+      .topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 18px 0 6px;
+        flex-wrap: wrap;
+      }
+      .brand { display: flex; align-items: center; gap: 14px; text-decoration: none; color: var(--ink); min-height: 44px; }
+      .brand-mark {
+        width: 46px; height: 46px; flex: none;
+        border: 2px solid var(--terra);
+        border-radius: 50%;
+        display: grid; place-items: center;
+        font-family: "Playfair Display", Georgia, serif;
+        font-weight: 700; font-size: 1.15rem; color: var(--terra-dark);
+      }
+      .brand-name { font-family: "Playfair Display", Georgia, serif; font-weight: 700; font-size: 1.3rem; line-height: 1.1; }
+      .brand-sub { font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft); font-weight: 600; }
+      .topbar-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+      .btn {
+        display: inline-flex; align-items: center; gap: 8px;
+        min-height: 44px; padding: 10px 20px;
+        border-radius: 999px;
+        font-weight: 700; font-size: 0.98rem;
+        text-decoration: none;
+        border: 2px solid var(--terra);
+        transition: background 0.15s ease, color 0.15s ease;
+      }
+      .btn svg { width: 17px; height: 17px; flex: none; }
+      .btn-solid { background: var(--terra); color: #fff8ec; }
+      .btn-solid:hover { background: var(--terra-dark); border-color: var(--terra-dark); }
+      .btn-outline { color: var(--terra-dark); background: transparent; }
+      .btn-outline:hover { background: var(--terra-soft); }
+
+      /* ---------- Hero ---------- */
+      .hero { padding: 26px 0 54px; }
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1fr 1.05fr;
+        gap: 40px;
+        align-items: center;
+      }
+      .hero-kicker {
+        display: inline-block;
+        font-size: 0.82rem; font-weight: 700;
+        letter-spacing: 0.18em; text-transform: uppercase;
+        color: var(--terra-dark);
+        border-bottom: 2px solid var(--terra);
+        padding-bottom: 4px;
+        margin-bottom: 18px;
+      }
+      .hero h1 { font-size: clamp(2.5rem, 6vw, 4rem); font-weight: 800; }
+      .hero h1 em { font-style: italic; color: var(--terra); font-weight: 600; }
+      .hero-lede { margin-top: 18px; font-size: 1.16rem; color: var(--ink-soft); max-width: 34rem; }
+      .hero-contact {
+        margin-top: 26px;
+        display: flex; flex-wrap: wrap; gap: 10px;
+      }
+      .hero-meta {
+        margin-top: 28px;
+        display: flex; flex-wrap: wrap; gap: 8px 26px;
+        color: var(--ink-soft); font-size: 0.98rem;
+      }
+      .hero-meta span { display: inline-flex; align-items: center; gap: 7px; }
+      .hero-meta svg { width: 16px; height: 16px; color: var(--terra); flex: none; }
+      .hero-meta a { color: inherit; text-decoration: none; font-weight: 600; padding: 6px 0; }
+      .hero-meta a:hover { color: var(--terra-dark); text-decoration: underline; }
+      .hero-photo { position: relative; }
+      .hero-photo img {
+        width: 100%; height: 100%; min-height: 340px;
+        object-fit: cover;
+        border-radius: 6px 60px 6px 60px;
+        box-shadow: var(--shadow);
+      }
+      .hero-photo::after {
+        content: "";
+        position: absolute; inset: 14px -14px -14px 14px;
+        border: 2px solid var(--terra);
+        border-radius: 6px 60px 6px 60px;
+        z-index: -1;
+      }
+      .hero-card {
+        position: absolute; left: 18px; bottom: 18px;
+        background: var(--paper);
+        border-radius: 8px;
+        box-shadow: var(--shadow);
+        padding: 14px 18px;
+        max-width: calc(100% - 36px);
+      }
+      .hero-card .hc-name { font-family: "Playfair Display", Georgia, serif; font-weight: 700; font-size: 1.12rem; }
+      .hero-card .hc-sub { font-size: 0.88rem; color: var(--ink-soft); }
+
+      /* ---------- Sections ---------- */
+      section { padding: 54px 0; }
+      .section-head { max-width: 42rem; margin-bottom: 32px; }
+      .section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+      .section-head h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); font-weight: 700; margin-top: 10px; }
+      .section-head p { margin-top: 12px; color: var(--ink-soft); font-size: 1.08rem; }
+      .rule-label {
+        font-size: 0.8rem; font-weight: 700;
+        letter-spacing: 0.18em; text-transform: uppercase; color: var(--terra-dark);
+        display: inline-flex; align-items: center; gap: 10px;
+      }
+      .rule-label::before { content: ""; width: 28px; height: 2px; background: var(--terra); }
+      .section-head.center .rule-label::after { content: ""; width: 28px; height: 2px; background: var(--terra); }
+
+      .band { background: var(--cream-deep); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .band-paper { background: var(--paper); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+
+      /* ---------- Services ---------- */
+      .services-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+      .service-card {
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 8px 24px rgba(90, 52, 25, 0.07);
+      }
+      .service-card img { width: 100%; height: 210px; object-fit: cover; }
+      .service-body { padding: 26px 28px 30px; }
+      .service-body h3 { font-size: 1.55rem; font-weight: 700; display: flex; align-items: center; gap: 12px; }
+      .service-icon {
+        width: 42px; height: 42px; flex: none;
+        background: var(--terra-soft); color: var(--terra-dark);
+        border-radius: 50%; display: grid; place-items: center;
+      }
+      .service-icon svg { width: 20px; height: 20px; }
+      .service-body > p { margin-top: 12px; color: var(--ink-soft); }
+      .service-list { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 10px; }
+      .service-list li { display: flex; gap: 10px; align-items: flex-start; }
+      .service-list svg { width: 18px; height: 18px; flex: none; margin-top: 4px; color: var(--terra); }
+      .service-cta { margin-top: 22px; }
+
+      /* ---------- Service area ---------- */
+      .area-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 40px; align-items: center; }
+      .area-photo img { width: 100%; height: 100%; min-height: 320px; object-fit: cover; border-radius: 60px 6px 60px 6px; box-shadow: var(--shadow); }
+      .area-list { display: grid; gap: 0; margin-top: 6px; }
+      .area-item { padding: 18px 0; border-bottom: 1px solid var(--line); }
+      .area-item:last-child { border-bottom: none; }
+      .area-item h3 { font-size: 1.35rem; font-weight: 700; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+      .area-tag {
+        font-family: "Source Sans 3", sans-serif;
+        font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+        color: var(--terra-dark); background: var(--terra-soft);
+        padding: 3px 10px; border-radius: 999px;
+      }
+      .area-item p { margin-top: 6px; color: var(--ink-soft); }
+
+      /* ---------- About ---------- */
+      .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: start; }
+      .about-copy h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); font-weight: 700; margin-top: 10px; }
+      .about-copy p { margin-top: 16px; color: var(--ink-soft); font-size: 1.08rem; }
+      .about-copy p strong { color: var(--ink); }
+      .fact-list { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 14px; }
+      .fact-list li { display: flex; gap: 12px; align-items: flex-start; background: var(--cream); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
+      .fact-list svg { width: 20px; height: 20px; flex: none; color: var(--terra); margin-top: 2px; }
+      .fact-list .fl-label { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-soft); }
+      .fact-list .fl-value { font-weight: 600; }
+      .fact-list a { color: var(--ink); text-decoration: none; }
+      .fact-list a:hover { color: var(--terra-dark); text-decoration: underline; }
+
+      .reviews-box {
+        border: 2px dashed var(--terra);
+        border-radius: 10px;
+        background: var(--cream);
+        padding: 30px 28px;
+        text-align: center;
+      }
+      .reviews-box .stars { color: var(--terra); display: flex; justify-content: center; gap: 4px; margin-bottom: 12px; }
+      .reviews-box .stars svg { width: 22px; height: 22px; }
+      .reviews-box h3 { font-size: 1.4rem; font-weight: 700; }
+      .reviews-box p { margin-top: 10px; color: var(--ink-soft); }
+
+      /* ---------- Contact ---------- */
+      .contact-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 44px; align-items: start; }
+      .contact-info h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); font-weight: 700; margin-top: 10px; }
+      .contact-info > p { margin-top: 14px; color: var(--ink-soft); font-size: 1.08rem; }
+      .contact-rows { margin-top: 26px; display: grid; gap: 12px; }
+      .contact-row {
+        display: flex; align-items: center; gap: 14px;
+        background: var(--paper); border: 1px solid var(--line); border-radius: 8px;
+        padding: 14px 16px; text-decoration: none; color: var(--ink);
+        min-height: 56px;
+      }
+      .contact-row:hover { border-color: var(--terra); }
+      .contact-row .cr-icon { width: 40px; height: 40px; flex: none; background: var(--terra-soft); color: var(--terra-dark); border-radius: 50%; display: grid; place-items: center; }
+      .contact-row .cr-icon svg { width: 19px; height: 19px; }
+      .contact-row .cr-label { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-soft); }
+      .contact-row .cr-value { font-weight: 700; overflow-wrap: anywhere; }
+      div.contact-row { cursor: default; }
+      div.contact-row:hover { border-color: var(--line); }
+
+      form.quote {
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        box-shadow: var(--shadow);
+        padding: 30px 30px 34px;
+      }
+      form.quote h3 { font-size: 1.5rem; font-weight: 700; }
+      form.quote > p { margin-top: 8px; color: var(--ink-soft); font-size: 0.98rem; }
+      .field { margin-top: 18px; }
+      .field label { display: block; font-weight: 700; font-size: 0.92rem; margin-bottom: 6px; }
+      .field input, .field select, .field textarea {
+        width: 100%;
+        min-height: 48px;
+        padding: 11px 14px;
+        border: 1.5px solid var(--line);
+        border-radius: 6px;
+        background: var(--cream);
+        color: var(--ink);
+        font: inherit; font-size: 1rem;
+      }
+      .field textarea { min-height: 110px; resize: vertical; }
+      .field input:focus, .field select:focus, .field textarea:focus {
+        outline: 2px solid var(--terra); outline-offset: 1px; border-color: var(--terra);
+      }
+      .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+      .radio-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 6px; }
+      .radio-pill {
+        display: inline-flex; align-items: center; gap: 8px;
+        border: 1.5px solid var(--line); border-radius: 999px;
+        padding: 10px 18px; min-height: 44px;
+        font-weight: 600; cursor: pointer; background: var(--cream);
+      }
+      .radio-pill input { accent-color: var(--terra); width: 17px; height: 17px; margin: 0; }
+      .radio-pill:has(input:checked) { border-color: var(--terra); background: var(--terra-soft); }
+      .submit-btn {
+        margin-top: 24px; width: 100%;
+        min-height: 52px;
+        background: var(--terra); color: #fff8ec;
+        border: none; border-radius: 6px;
+        font: inherit; font-weight: 700; font-size: 1.05rem;
+        cursor: pointer;
+      }
+      .submit-btn:hover { background: var(--terra-dark); }
+      .form-success {
+        display: none;
+        margin-top: 22px;
+        background: var(--terra-soft);
+        border: 1px solid var(--terra);
+        border-radius: 8px;
+        padding: 18px 20px;
+      }
+      .form-success.show { display: block; }
+      .form-success h4 { margin: 0; font-family: "Playfair Display", Georgia, serif; font-size: 1.2rem; }
+      .form-success p { margin-top: 6px; color: var(--ink-soft); }
+      .form-success a { font-weight: 700; }
+
+      /* ---------- Footer ---------- */
+      footer { background: #2c1d12; color: #efdfc8; padding: 44px 0 0; }
+      @media (prefers-color-scheme: dark) { footer { background: #1a110a; } }
+      .footer-grid { display: flex; justify-content: space-between; gap: 30px; flex-wrap: wrap; padding-bottom: 34px; }
+      .footer-brand { font-family: "Playfair Display", Georgia, serif; font-size: 1.5rem; font-weight: 700; color: #fdf3e3; }
+      .footer-sub { font-size: 0.82rem; letter-spacing: 0.14em; text-transform: uppercase; color: #cfa87e; font-weight: 600; margin-top: 4px; }
+      .footer-links { display: grid; gap: 8px; font-size: 1rem; }
+      .footer-links a { color: #efdfc8; text-decoration: none; padding: 4px 0; display: inline-block; min-height: 32px; }
+      .footer-links a:hover { color: #fff; text-decoration: underline; }
+      .footer-links .fl-head { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #cfa87e; margin-bottom: 2px; }
+      .footer-preview {
+        border-top: 1px solid rgba(239, 223, 200, 0.25);
+        text-align: center;
+        font-size: 0.85rem; font-weight: 600;
+        letter-spacing: 0.06em; text-transform: uppercase;
+        padding: 16px;
+        color: #e8d3b5;
+      }
+
+      /* ---------- Responsive ---------- */
+      @media (max-width: 860px) {
+        .hero-grid, .services-grid, .area-grid, .about-grid, .contact-grid { grid-template-columns: 1fr; }
+        .hero { padding-top: 18px; }
+        .hero-photo img { min-height: 260px; }
+        .hero-photo::after { display: none; }
+        .field-row { grid-template-columns: 1fr; }
+        section { padding: 42px 0; }
+        form.quote { padding: 24px 20px 28px; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="preview-banner">Preview concept — not the business&rsquo;s official site</div>
+
+    <header class="wrap">
+      <div class="topbar">
+        <a class="brand" href="#top" aria-label="James Taylor, Iron Valley Real Estate — home">
+          <span class="brand-mark">JT</span>
+          <span>
+            <span class="brand-name">James Taylor</span><br />
+            <span class="brand-sub">Iron Valley Real Estate</span>
+          </span>
+        </a>
+        <div class="topbar-actions">
+          <a class="btn btn-outline" href="mailto:jamessellsrealestate@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            Email James
+          </a>
+          <a class="btn btn-solid" href="tel:+19045053301">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            (904) 505-3301
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ============ HERO ============ -->
+      <div class="hero wrap">
+        <div class="hero-grid">
+          <div>
+            <span class="hero-kicker">Fleming Island &middot; Orange Park &middot; Jacksonville</span>
+            <h1>James Taylor<br /><em>Iron Valley Real Estate</em></h1>
+            <p class="hero-lede">
+              Buying or selling a home in Northeast Florida? James Taylor helps clients
+              across Fleming Island, Orange Park, and Jacksonville — from the first
+              conversation to closing day.
+            </p>
+            <div class="hero-contact">
+              <a class="btn btn-solid" href="tel:+19045053301">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Call (904) 505-3301
+              </a>
+              <a class="btn btn-outline" href="#contact">Request a Quote</a>
+            </div>
+            <div class="hero-meta">
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                1617 Hampton Pl, Fleming Island, FL 32003
+              </span>
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                <a href="mailto:jamessellsrealestate@gmail.com">jamessellsrealestate@gmail.com</a>
+              </span>
+            </div>
+          </div>
+          <div class="hero-photo">
+            <img src="img0.jpg" alt="A classic Florida home with a wide front porch, rocking chairs, and moss-draped oak trees" />
+            <div class="hero-card">
+              <div class="hc-name">James Taylor</div>
+              <div class="hc-sub">Iron Valley Real Estate &middot; Fleming Island, Florida</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============ SERVICES ============ -->
+      <section class="band" id="services">
+        <div class="wrap">
+          <div class="section-head">
+            <span class="rule-label">How James Can Help</span>
+            <h2>Buying &amp; Selling, Handled with Care</h2>
+            <p>Whether you are moving into the area or moving on to your next chapter, you get a clear plan and a local guide at every step.</p>
+          </div>
+          <div class="services-grid">
+            <article class="service-card">
+              <img src="img1.jpg" alt="A white Florida home with palm trees and a picket fence on a sunny day" />
+              <div class="service-body">
+                <h3>
+                  <span class="service-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 2-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0 3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+                  </span>
+                  Buying a Home
+                </h3>
+                <p>Find the right home in the right neighborhood — and get to the closing table with confidence.</p>
+                <ul class="service-list">
+                  <li>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                    <span><strong>Home search &amp; tours</strong> — listings matched to your budget and must-haves, with showings scheduled for you.</span>
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                    <span><strong>Offers &amp; negotiation</strong> — a competitive offer, written clearly and negotiated on your behalf.</span>
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                    <span><strong>Guidance to closing</strong> — inspections, paperwork, and deadlines explained in plain language.</span>
+                  </li>
+                </ul>
+                <div class="service-cta">
+                  <a class="btn btn-outline" href="#contact">Start Your Home Search</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <img src="img0.jpg" alt="A welcoming Florida bungalow with a brick walkway and terracotta planters" />
+              <div class="service-body">
+                <h3>
+                  <span class="service-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r="1" fill="currentColor"/></svg>
+                  </span>
+                  Selling a Home
+                </h3>
+                <p>Price it right, present it well, and sell with a plan built around your home and your timeline.</p>
+                <ul class="service-list">
+                  <li>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                    <span><strong>Pricing &amp; market guidance</strong> — a pricing strategy based on your home and the local market.</span>
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                    <span><strong>Preparation &amp; presentation</strong> — straightforward advice on getting your home ready to list.</span>
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                    <span><strong>Marketing &amp; offers</strong> — your home put in front of buyers, with every offer reviewed together.</span>
+                  </li>
+                </ul>
+                <div class="service-cta">
+                  <a class="btn btn-outline" href="#contact">Ask About Selling</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SERVICE AREA ============ -->
+      <section id="areas">
+        <div class="wrap">
+          <div class="area-grid">
+            <div class="area-photo">
+              <img src="img2.jpg" alt="Golden-hour view over the water in Clay County, Florida, with moss-draped oaks and a dock" />
+            </div>
+            <div>
+              <span class="rule-label">Service Area</span>
+              <h2 class="serif" style="font-size: clamp(1.8rem, 4vw, 2.5rem); font-weight: 700; margin-top: 10px;">Proudly Serving the St. Johns River Communities</h2>
+              <div class="area-list">
+                <div class="area-item">
+                  <h3>Fleming Island <span class="area-tag">Home Base</span></h3>
+                  <p>James is based right here in Fleming Island, at 1617 Hampton Pl — a community of oak-lined streets and river access in the heart of Clay County.</p>
+                </div>
+                <div class="area-item">
+                  <h3>Orange Park</h3>
+                  <p>Just up the road from Fleming Island, Orange Park offers established neighborhoods along the St. Johns River and Doctors Lake.</p>
+                </div>
+                <div class="area-item">
+                  <h3>Jacksonville</h3>
+                  <p>Across the river in Duval County, Jacksonville brings a wide range of neighborhoods — from historic districts to new construction.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ABOUT + REVIEWS ============ -->
+      <section class="band-paper" id="about">
+        <div class="wrap">
+          <div class="about-grid">
+            <div class="about-copy">
+              <span class="rule-label">About</span>
+              <h2>Meet James Taylor</h2>
+              <p>
+                <strong>James Taylor</strong> is a real estate agent with
+                <strong>Iron Valley Real Estate</strong>, based in Fleming Island, Florida.
+                He works with buyers and sellers across Fleming Island, Orange Park,
+                and Jacksonville.
+              </p>
+              <p>
+                Thinking about a move? Call or email James to talk through your plans —
+                where you are now, where you would like to be, and what it will take to get there.
+              </p>
+              <ul class="fact-list">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                  <span>
+                    <span class="fl-label">Office</span><br />
+                    <span class="fl-value">1617 Hampton Pl, Fleming Island, FL 32003</span>
+                  </span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  <span>
+                    <span class="fl-label">Phone</span><br />
+                    <span class="fl-value"><a href="tel:+19045053301">(904) 505-3301</a></span>
+                  </span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                  <span>
+                    <span class="fl-label">Email</span><br />
+                    <span class="fl-value"><a href="mailto:jamessellsrealestate@gmail.com">jamessellsrealestate@gmail.com</a></span>
+                  </span>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <div class="reviews-box" id="reviews">
+                <div class="stars" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 17.57l-5.9 3.1 1.13-6.57L2.45 9.44l6.6-.96z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 17.57l-5.9 3.1 1.13-6.57L2.45 9.44l6.6-.96z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 17.57l-5.9 3.1 1.13-6.57L2.45 9.44l6.6-.96z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 17.57l-5.9 3.1 1.13-6.57L2.45 9.44l6.6-.96z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 17.57l-5.9 3.1 1.13-6.57L2.45 9.44l6.6-.96z"/></svg>
+                </div>
+                <h3>Client Reviews</h3>
+                <p>
+                  Client reviews will appear here. Worked with James recently?
+                  Call <a href="tel:+19045053301">(904) 505-3301</a> or email
+                  <a href="mailto:jamessellsrealestate@gmail.com">jamessellsrealestate@gmail.com</a>
+                  to share your experience.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section id="contact">
+        <div class="wrap">
+          <div class="contact-grid">
+            <div class="contact-info">
+              <span class="rule-label">Get in Touch</span>
+              <h2>Request a Quote</h2>
+              <p>
+                Tell James a little about your plans — buying, selling, or just curious
+                what your home could be worth — and he will take it from there.
+              </p>
+              <div class="contact-rows">
+                <a class="contact-row" href="tel:+19045053301">
+                  <span class="cr-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  </span>
+                  <span>
+                    <span class="cr-label">Call or Text</span><br />
+                    <span class="cr-value">(904) 505-3301</span>
+                  </span>
+                </a>
+                <a class="contact-row" href="mailto:jamessellsrealestate@gmail.com">
+                  <span class="cr-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                  </span>
+                  <span>
+                    <span class="cr-label">Email</span><br />
+                    <span class="cr-value">jamessellsrealestate@gmail.com</span>
+                  </span>
+                </a>
+                <div class="contact-row">
+                  <span class="cr-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                  </span>
+                  <span>
+                    <span class="cr-label">Office</span><br />
+                    <span class="cr-value">1617 Hampton Pl, Fleming Island, FL 32003</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <form class="quote" id="quoteForm" novalidate>
+              <h3>Tell James About Your Move</h3>
+              <p>Fill out the form below and your request will be confirmed right here on this page.</p>
+
+              <div class="field">
+                <label>Are you buying or selling?</label>
+                <div class="radio-row">
+                  <label class="radio-pill"><input type="radio" name="intent" value="Buying" checked /> Buying</label>
+                  <label class="radio-pill"><input type="radio" name="intent" value="Selling" /> Selling</label>
+                  <label class="radio-pill"><input type="radio" name="intent" value="Both" /> Both</label>
+                </div>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="q-name">Your Name</label>
+                  <input id="q-name" name="name" type="text" autocomplete="name" placeholder="e.g. Alex Morgan" required />
+                </div>
+                <div class="field">
+                  <label for="q-phone">Phone</label>
+                  <input id="q-phone" name="phone" type="tel" autocomplete="tel" placeholder="(904) 555-0100" required />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="q-email">Email</label>
+                <input id="q-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" />
+              </div>
+
+              <div class="field">
+                <label for="q-area">Area You&rsquo;re Interested In</label>
+                <select id="q-area" name="area">
+                  <option>Fleming Island</option>
+                  <option>Orange Park</option>
+                  <option>Jacksonville</option>
+                  <option>Somewhere else nearby</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="q-message">How Can James Help?</label>
+                <textarea id="q-message" name="message" placeholder="Tell James about your home, your timeline, or the home you are looking for&hellip;"></textarea>
+              </div>
+
+              <button class="submit-btn" type="submit">Send My Request</button>
+
+              <div class="form-success" id="formSuccess" role="status">
+                <h4>Request received — thank you!</h4>
+                <p>
+                  Your details are noted. For the fastest response, call James directly at
+                  <a href="tel:+19045053301">(904) 505-3301</a> or email
+                  <a href="mailto:jamessellsrealestate@gmail.com">jamessellsrealestate@gmail.com</a>.
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">James Taylor</div>
+            <div class="footer-sub">Iron Valley Real Estate</div>
+          </div>
+          <nav class="footer-links" aria-label="Contact">
+            <span class="fl-head">Contact</span>
+            <a href="tel:+19045053301">(904) 505-3301</a>
+            <a href="mailto:jamessellsrealestate@gmail.com">jamessellsrealestate@gmail.com</a>
+            <span>1617 Hampton Pl, Fleming Island, FL 32003</span>
+          </nav>
+          <nav class="footer-links" aria-label="On this page">
+            <span class="fl-head">Explore</span>
+            <a href="#services">Buying &amp; Selling</a>
+            <a href="#areas">Service Area</a>
+            <a href="#about">About James</a>
+            <a href="#contact">Request a Quote</a>
+          </nav>
+        </div>
+      </div>
+      <div class="footer-preview">Preview concept — not the business&rsquo;s official site</div>
+    </footer>
+
+    <script>
+      (function () {
+        var form = document.getElementById("quoteForm");
+        var success = document.getElementById("formSuccess");
+        form.addEventListener("submit", function (event) {
+          event.preventDefault();
+          var name = document.getElementById("q-name");
+          var phone = document.getElementById("q-phone");
+          if (!name.value.trim()) {
+            name.focus();
+            name.reportValidity();
+            return;
+          }
+          if (!phone.value.trim()) {
+            phone.focus();
+            phone.reportValidity();
+            return;
+          }
+          success.classList.add("show");
+          success.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          form.querySelector(".submit-btn").textContent = "Request Sent";
+        });
+      })();
+    </script>
+  </body>
+</html>

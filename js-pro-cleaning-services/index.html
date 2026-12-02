@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>J&amp;S Pro Cleaning Services LLC — Middleburg, FL</title>
+    <meta name="description" content="J&S Pro Cleaning Services LLC — home cleaning, deep cleaning, move-in/out and regular cleaning in Middleburg, Fleming Island and Jacksonville, FL. Call (904) 586-7556 for a free quote." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,600&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --mint: #12b981;
+        --mint-bright: #2fe0a8;
+        --mint-deep: #0a8a5f;
+        --mint-ink: #07382a;
+        --mint-soft: #e7fbf2;
+        --mint-softer: #f3fdf8;
+        --bg: #ffffff;
+        --surface: #ffffff;
+        --text: #123528;
+        --muted: #4c6a5e;
+        --line: #cdeee0;
+        --shadow: 0 14px 34px rgba(10, 110, 76, 0.13);
+        --shadow-sm: 0 6px 18px rgba(10, 110, 76, 0.10);
+        --radius: 22px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --mint: #2fe0a8;
+          --mint-bright: #4cebb8;
+          --mint-deep: #7df0c6;
+          --mint-ink: #d9fff0;
+          --mint-soft: #0e2e23;
+          --mint-softer: #0a241b;
+          --bg: #071a13;
+          --surface: #0d2a1f;
+          --text: #eafff5;
+          --muted: #a9cfbe;
+          --line: #1d4a38;
+          --shadow: 0 14px 34px rgba(0, 0, 0, 0.45);
+          --shadow-sm: 0 6px 18px rgba(0, 0, 0, 0.35);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.55;
+        font-size: 17px;
+      }
+      img { max-width: 100%; display: block; }
+      a { color: var(--mint-deep); }
+      .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+      /* Preview banner */
+      .preview-bar {
+        background: var(--mint-ink);
+        color: #d9fff0;
+        text-align: center;
+        font-weight: 800;
+        font-size: 0.85rem;
+        letter-spacing: 0.04em;
+        padding: 9px 16px;
+      }
+      @media (prefers-color-scheme: dark) {
+        .preview-bar { background: #04120c; color: var(--mint-bright); }
+      }
+
+      /* Header */
+      header.site {
+        position: sticky; top: 0; z-index: 20;
+        background: color-mix(in srgb, var(--bg) 88%, transparent);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .header-in {
+        display: flex; align-items: center; justify-content: space-between; gap: 14px;
+        padding: 12px 0;
+      }
+      .brand { display: flex; align-items: center; gap: 11px; text-decoration: none; color: var(--text); min-height: 44px; }
+      .brand-mark {
+        width: 44px; height: 44px; flex: none;
+        border-radius: 14px;
+        background: linear-gradient(135deg, var(--mint-bright), var(--mint));
+        display: grid; place-items: center;
+        color: #ffffff;
+        box-shadow: var(--shadow-sm);
+      }
+      .brand-name { font-weight: 900; font-size: 1.06rem; line-height: 1.15; }
+      .brand-sub { font-size: 0.78rem; font-weight: 700; color: var(--muted); }
+      nav.main { display: flex; gap: 4px; align-items: center; }
+      nav.main a {
+        text-decoration: none; color: var(--text); font-weight: 800; font-size: 0.95rem;
+        padding: 10px 13px; border-radius: 999px; min-height: 40px; display: inline-flex; align-items: center;
+      }
+      nav.main a:hover { background: var(--mint-soft); }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+        font-weight: 900; text-decoration: none; border: none; cursor: pointer;
+        border-radius: 999px; padding: 13px 24px; min-height: 50px; font-size: 1rem;
+        font-family: inherit; transition: transform 0.15s ease, box-shadow 0.15s ease;
+      }
+      .btn:active { transform: scale(0.98); }
+      .btn-call { background: var(--mint); color: #ffffff; box-shadow: var(--shadow-sm); }
+      .btn-call:hover { background: var(--mint-deep); }
+      @media (prefers-color-scheme: dark) { .btn-call { color: #05281b; } .btn-call:hover { color: #05281b; } }
+      .btn-ghost {
+        background: var(--surface); color: var(--mint-deep);
+        border: 2px solid var(--line);
+      }
+      .btn-ghost:hover { border-color: var(--mint); }
+      .btn-sm { padding: 10px 18px; min-height: 44px; font-size: 0.95rem; }
+      @media (max-width: 720px) { nav.main a:not(.btn) { display: none; } }
+
+      /* Hero */
+      .hero { background: var(--mint-softer); overflow: hidden; }
+      .hero-in {
+        display: grid; grid-template-columns: 1.05fr 1fr; gap: 42px; align-items: center;
+        padding: 52px 0 60px;
+      }
+      .hero h1 {
+        font-size: clamp(2.1rem, 5.2vw, 3.3rem);
+        line-height: 1.08; font-weight: 900; margin: 0 0 6px; letter-spacing: -0.01em;
+      }
+      .hero h1 .amp { color: var(--mint); }
+      .hero .llc { font-size: 0.45em; font-weight: 800; color: var(--muted); letter-spacing: 0.08em; vertical-align: middle; }
+      .hero-tag {
+        font-size: clamp(1.15rem, 2.4vw, 1.45rem); font-weight: 800; color: var(--mint-deep);
+        margin: 10px 0 14px; display: flex; align-items: center; gap: 10px;
+      }
+      .hero p.lede { color: var(--muted); font-size: 1.08rem; margin: 0 0 26px; max-width: 34rem; }
+      .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; }
+      .hero-meta { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 8px 20px; font-weight: 700; font-size: 0.95rem; color: var(--muted); }
+      .hero-meta span { display: inline-flex; align-items: center; gap: 7px; }
+      .hero-photo { position: relative; }
+      .hero-photo img {
+        border-radius: 28px; box-shadow: var(--shadow); width: 100%; height: 100%;
+        object-fit: cover; aspect-ratio: 4 / 3.1;
+      }
+      .hero-badge {
+        position: absolute; left: 16px; bottom: 16px;
+        background: var(--surface); border-radius: 16px; box-shadow: var(--shadow);
+        padding: 12px 16px; font-weight: 800; font-size: 0.92rem; line-height: 1.3;
+      }
+      .hero-badge small { display: block; color: var(--muted); font-weight: 700; }
+      .sparkle { color: var(--mint); flex: none; }
+      @media (max-width: 820px) {
+        .hero-in { grid-template-columns: 1fr; gap: 28px; padding: 36px 0 44px; }
+        .hero-photo img { aspect-ratio: 16 / 10; }
+      }
+
+      /* Sections */
+      section { padding: 64px 0; }
+      section.tint { background: var(--mint-softer); }
+      h2 { font-size: clamp(1.6rem, 3.6vw, 2.2rem); font-weight: 900; margin: 0 0 10px; line-height: 1.15; }
+      .sec-lede { color: var(--muted); max-width: 42rem; margin: 0 0 32px; font-size: 1.05rem; }
+      .sec-head { display: flex; align-items: center; gap: 12px; }
+
+      /* Services */
+      .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+      @media (max-width: 680px) { .cards { grid-template-columns: 1fr; } }
+      .card {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 26px; box-shadow: var(--shadow-sm);
+      }
+      .card .icon {
+        width: 54px; height: 54px; border-radius: 17px; background: var(--mint-soft);
+        display: grid; place-items: center; color: var(--mint-deep); margin-bottom: 16px;
+      }
+      .card h3 { margin: 0 0 8px; font-size: 1.22rem; font-weight: 900; }
+      .card p { margin: 0 0 14px; color: var(--muted); }
+      .card ul { margin: 0; padding: 0; list-style: none; }
+      .card ul li { padding: 5px 0 5px 28px; position: relative; font-weight: 600; }
+      .card ul li::before {
+        content: ""; position: absolute; left: 2px; top: 11px; width: 15px; height: 15px;
+        background: var(--mint); border-radius: 50%;
+        -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center / 10px no-repeat;
+        mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center / 10px no-repeat;
+      }
+
+      /* Photo band */
+      .photos { display: grid; grid-template-columns: 1.35fr 1fr 1fr; gap: 16px; margin-top: 36px; }
+      .photos figure { margin: 0; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-sm); }
+      .photos img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 4 / 3; }
+      .photos figure:first-child img { aspect-ratio: auto; height: 100%; }
+      @media (max-width: 680px) { .photos { grid-template-columns: 1fr 1fr; } .photos figure:first-child { grid-column: 1 / -1; } .photos figure:first-child img { aspect-ratio: 16 / 9; } }
+
+      /* Pricing */
+      .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+      @media (max-width: 760px) { .steps { grid-template-columns: 1fr; } }
+      .step {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 26px; box-shadow: var(--shadow-sm);
+      }
+      .step .num {
+        width: 40px; height: 40px; border-radius: 50%; background: var(--mint); color: #fff;
+        font-weight: 900; display: grid; place-items: center; font-size: 1.1rem; margin-bottom: 14px;
+      }
+      @media (prefers-color-scheme: dark) { .step .num { color: #05281b; } }
+      .step h3 { margin: 0 0 7px; font-size: 1.12rem; font-weight: 900; }
+      .step p { margin: 0; color: var(--muted); }
+      .price-note {
+        margin-top: 24px; background: var(--mint-soft); border-radius: var(--radius);
+        padding: 22px 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px;
+        justify-content: space-between;
+      }
+      .price-note p { margin: 0; font-weight: 800; font-size: 1.05rem; max-width: 34rem; }
+
+      /* Service area */
+      .areas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+      @media (max-width: 760px) { .areas { grid-template-columns: 1fr; } }
+      .area {
+        border-radius: var(--radius); padding: 26px; text-align: center;
+        background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow-sm);
+      }
+      .area .pin {
+        width: 52px; height: 52px; margin: 0 auto 12px; border-radius: 50%;
+        background: var(--mint-soft); display: grid; place-items: center; color: var(--mint-deep);
+      }
+      .area h3 { margin: 0 0 4px; font-size: 1.2rem; font-weight: 900; }
+      .area p { margin: 0; color: var(--muted); font-weight: 600; }
+      .area.home-base { background: var(--mint); border-color: var(--mint); color: #ffffff; }
+      .area.home-base .pin { background: rgba(255,255,255,0.22); color: #ffffff; }
+      .area.home-base p { color: rgba(255,255,255,0.88); }
+      @media (prefers-color-scheme: dark) { .area.home-base { color: #05281b; } .area.home-base p { color: rgba(5,40,27,0.8); } .area.home-base .pin { color: #05281b; } }
+
+      /* Reviews placeholder */
+      .reviews-box {
+        border: 2px dashed var(--line); border-radius: var(--radius); padding: 38px 26px;
+        text-align: center; background: var(--surface);
+      }
+      .reviews-box h3 { margin: 0 0 6px; font-size: 1.2rem; font-weight: 900; }
+      .reviews-box p { margin: 0 auto; color: var(--muted); max-width: 30rem; }
+
+      /* Booking */
+      .book-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 28px; align-items: start; }
+      @media (max-width: 820px) { .book-grid { grid-template-columns: 1fr; } }
+      .contact-card {
+        background: var(--mint); color: #ffffff; border-radius: 26px; padding: 30px;
+        box-shadow: var(--shadow);
+      }
+      @media (prefers-color-scheme: dark) { .contact-card { color: #05281b; } .contact-card .cc-row span { color: rgba(5,40,27,0.75); } .contact-card a { color: #05281b; } }
+      .contact-card h3 { margin: 0 0 6px; font-size: 1.35rem; font-weight: 900; }
+      .contact-card > p { margin: 0 0 22px; color: rgba(255,255,255,0.9); font-weight: 600; }
+      @media (prefers-color-scheme: dark) { .contact-card > p { color: rgba(5,40,27,0.8); } }
+      .cc-row { display: flex; gap: 13px; align-items: flex-start; padding: 11px 0; border-top: 1px solid rgba(255,255,255,0.25); }
+      .cc-row svg { flex: none; margin-top: 3px; }
+      .cc-row span { display: block; font-size: 0.82rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: rgba(255,255,255,0.75); }
+      .cc-row a, .cc-row strong { color: #ffffff; font-weight: 900; font-size: 1.05rem; text-decoration: none; word-break: break-word; }
+      .cc-row a:hover { text-decoration: underline; }
+
+      form.book {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 26px;
+        padding: 30px; box-shadow: var(--shadow-sm);
+      }
+      form.book h3 { margin: 0 0 4px; font-size: 1.3rem; font-weight: 900; }
+      form.book > p { margin: 0 0 20px; color: var(--muted); }
+      .field { margin-bottom: 16px; }
+      .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+      @media (max-width: 520px) { .field-row { grid-template-columns: 1fr; } }
+      label { display: block; font-weight: 800; font-size: 0.92rem; margin-bottom: 6px; }
+      input, select, textarea {
+        width: 100%; font: inherit; color: var(--text);
+        background: var(--bg); border: 2px solid var(--line); border-radius: 14px;
+        padding: 11px 14px; min-height: 48px;
+      }
+      textarea { min-height: 96px; resize: vertical; }
+      input:focus, select:focus, textarea:focus { outline: none; border-color: var(--mint); box-shadow: 0 0 0 3px var(--mint-soft); }
+      form.book .btn { width: 100%; margin-top: 4px; }
+      .success {
+        display: none; margin-top: 18px; background: var(--mint-soft); border: 1px solid var(--mint);
+        border-radius: 16px; padding: 18px 20px; font-weight: 700;
+      }
+      .success strong { display: block; font-size: 1.05rem; margin-bottom: 3px; }
+      .success.show { display: block; }
+
+      /* Footer */
+      footer { background: var(--mint-softer); border-top: 1px solid var(--line); padding: 44px 0 0; }
+      .foot-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 28px; padding-bottom: 34px; }
+      @media (max-width: 720px) { .foot-grid { grid-template-columns: 1fr; } }
+      footer h4 { margin: 0 0 12px; font-size: 1rem; font-weight: 900; }
+      footer p, footer li { color: var(--muted); font-weight: 600; }
+      footer ul { list-style: none; margin: 0; padding: 0; }
+      footer li { padding: 3px 0; }
+      footer a { text-decoration: none; font-weight: 800; }
+      footer a:hover { text-decoration: underline; }
+      .foot-brand p { margin: 10px 0 0; max-width: 22rem; }
+
+      /* Floating call button (mobile) */
+      .fab-call {
+        display: none; position: fixed; right: 16px; bottom: 16px; z-index: 30;
+        width: 60px; height: 60px; border-radius: 50%; background: var(--mint); color: #fff;
+        place-items: center; box-shadow: var(--shadow); text-decoration: none;
+      }
+      @media (max-width: 720px) { .fab-call { display: grid; } }
+      @media (prefers-color-scheme: dark) { .fab-call { color: #05281b; } }
+    </style>
+  </head>
+  <body>
+    <div class="preview-bar">Preview concept — not the business&rsquo;s official site</div>
+
+    <header class="site">
+      <div class="wrap header-in">
+        <a class="brand" href="#top" aria-label="J and S Pro Cleaning Services — home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5 13.6 8 19 9.6 13.6 11.2 12 16.7 10.4 11.2 5 9.6 10.4 8Z"/><path d="M18.6 14.5l.8 2.7 2.7.8-2.7.8-.8 2.7-.8-2.7-2.7-.8 2.7-.8Z"/><path d="M5.2 15.2l.6 2 2 .6-2 .6-.6 2-.6-2-2-.6 2-.6Z"/></svg>
+          </span>
+          <span>
+            <span class="brand-name">J&amp;S Pro Cleaning</span><br />
+            <span class="brand-sub">Middleburg, Florida</span>
+          </span>
+        </a>
+        <nav class="main" aria-label="Main">
+          <a href="#services">Services</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#area">Service area</a>
+          <a href="#book">Book</a>
+          <a class="btn btn-call btn-sm" href="tel:+19045867556">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            (904) 586-7556
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero -->
+      <div class="hero">
+        <div class="wrap hero-in">
+          <div>
+            <h1>J<span class="amp">&amp;</span>S Pro Cleaning Services <span class="llc">LLC</span></h1>
+            <p class="hero-tag">
+              <svg class="sparkle" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5 13.6 8 19 9.6 13.6 11.2 12 16.7 10.4 11.2 5 9.6 10.4 8Z"/><path d="M18.6 14.5l.8 2.7 2.7.8-2.7.8-.8 2.7-.8-2.7-2.7-.8 2.7-.8Z"/></svg>
+              A sparkling clean home, done for you
+            </p>
+            <p class="lede">Friendly, thorough house cleaning from a local Middleburg business owned by Joceane — from everyday tidying to full deep cleans and move-in / move-out resets.</p>
+            <div class="hero-cta">
+              <a class="btn btn-call" href="tel:+19045867556">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Call (904) 586-7556
+              </a>
+              <a class="btn btn-ghost" href="mailto:servicesjoce@gmail.com">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                Email us
+              </a>
+            </div>
+            <div class="hero-meta">
+              <span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                72 Peppermint Ave, Middleburg, FL 32068
+              </span>
+              <span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
+                Owner: Joceane
+              </span>
+            </div>
+          </div>
+          <div class="hero-photo">
+            <img src="img0.jpg" alt="A professional cleaner wiping down a kitchen island in a bright, sunlit home" />
+            <div class="hero-badge">
+              Free quotes
+              <small>Priced by the job — no surprises</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Services -->
+      <section id="services">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Cleaning services</h2>
+            <svg class="sparkle" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5 13.6 8 19 9.6 13.6 11.2 12 16.7 10.4 11.2 5 9.6 10.4 8Z"/></svg>
+          </div>
+          <p class="sec-lede">Pick the clean that fits your home and your schedule. Every job is quoted up front, free.</p>
+
+          <div class="cards">
+            <article class="card">
+              <div class="icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="M9 22V12h6v10"/></svg>
+              </div>
+              <h3>Home Cleaning</h3>
+              <p>A full once-over for the whole house — the reset that makes home feel fresh again.</p>
+              <ul>
+                <li>Kitchens &amp; bathrooms scrubbed</li>
+                <li>Dusting, floors &amp; surfaces</li>
+                <li>Bedrooms &amp; living areas tidied</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <div class="icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7Z"/><path d="M19 15.5l.9 2.6 2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9Z"/></svg>
+              </div>
+              <h3>Deep Cleaning</h3>
+              <p>The top-to-bottom clean for when a regular tidy-up isn&rsquo;t enough — first visits, spring cleaning, or before guests arrive.</p>
+              <ul>
+                <li>Built-up grime in kitchens &amp; baths</li>
+                <li>Baseboards, corners &amp; hard-to-reach spots</li>
+                <li>Inside appliances on request</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <div class="icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+              </div>
+              <h3>Move-In / Move-Out Cleaning</h3>
+              <p>Start fresh in your new place, or leave the old one spotless behind you.</p>
+              <ul>
+                <li>Empty-home, wall-to-wall clean</li>
+                <li>Cabinets, drawers &amp; closets wiped out</li>
+                <li>Ready for keys, photos or new tenants</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <div class="icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+              </div>
+              <h3>Regular Cleaning</h3>
+              <p>Recurring visits that keep your home consistently clean, week after week.</p>
+              <ul>
+                <li>Weekly, bi-weekly or monthly visits</li>
+                <li>Same care, every time</li>
+                <li>Flexible scheduling around your life</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="photos">
+            <figure>
+              <img src="img1.jpg" alt="A bright, freshly cleaned living room with sunlight streaming through the windows" loading="lazy" />
+            </figure>
+            <figure>
+              <img src="img2.jpg" alt="Deep cleaning in progress — scrubbing along the base of white kitchen cabinets" loading="lazy" />
+            </figure>
+            <figure>
+              <img src="img3.jpg" alt="Mopping a light tile floor in a bright modern home" loading="lazy" />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing -->
+      <section id="pricing" class="tint">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Simple pricing, by the job</h2>
+            <svg class="sparkle" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5 13.6 8 19 9.6 13.6 11.2 12 16.7 10.4 11.2 5 9.6 10.4 8Z"/></svg>
+          </div>
+          <p class="sec-lede">No hourly meters running and no guesswork. Your price is based on your home and the clean you choose — and your quote is always free.</p>
+
+          <div class="steps">
+            <div class="step">
+              <div class="num" aria-hidden="true">1</div>
+              <h3>Tell us about your home</h3>
+              <p>Call or send the form below with your home&rsquo;s size and the type of clean you need.</p>
+            </div>
+            <div class="step">
+              <div class="num" aria-hidden="true">2</div>
+              <h3>Get your free quote</h3>
+              <p>Joceane prices the job itself — one clear price for the whole clean, agreed before any work starts.</p>
+            </div>
+            <div class="step">
+              <div class="num" aria-hidden="true">3</div>
+              <h3>Book your clean</h3>
+              <p>Pick a day that suits you, and come home to a house that sparkles.</p>
+            </div>
+          </div>
+
+          <div class="price-note">
+            <p>Every home is different, so every quote is personal. Yours costs nothing to ask for.</p>
+            <a class="btn btn-call" href="tel:+19045867556">Get my free quote</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Service area -->
+      <section id="area">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Where we clean</h2>
+            <svg class="sparkle" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5 13.6 8 19 9.6 13.6 11.2 12 16.7 10.4 11.2 5 9.6 10.4 8Z"/></svg>
+          </div>
+          <p class="sec-lede">Based in Middleburg and cleaning homes across the southwest Jacksonville area.</p>
+
+          <div class="areas">
+            <div class="area home-base">
+              <div class="pin" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <h3>Middleburg</h3>
+              <p>Home base — 72 Peppermint Ave</p>
+            </div>
+            <div class="area">
+              <div class="pin" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <h3>Fleming Island</h3>
+              <p>Regular service area</p>
+            </div>
+            <div class="area">
+              <div class="pin" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <h3>Jacksonville</h3>
+              <p>Regular service area</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reviews placeholder -->
+      <section class="tint" style="padding-top:0; background:var(--bg);">
+        <div class="wrap">
+          <div class="reviews-box">
+            <h3>Customer reviews</h3>
+            <p>Reviews from local customers will appear here once they&rsquo;re collected. Had a clean you loved? Call <a href="tel:+19045867556">(904) 586-7556</a> and tell Joceane.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Booking -->
+      <section id="book" class="tint">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Book a clean</h2>
+            <svg class="sparkle" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5 13.6 8 19 9.6 13.6 11.2 12 16.7 10.4 11.2 5 9.6 10.4 8Z"/></svg>
+          </div>
+          <p class="sec-lede">Send a booking request, or reach Joceane directly — whichever is easier.</p>
+
+          <div class="book-grid">
+            <aside class="contact-card">
+              <h3>Talk to Joceane</h3>
+              <p>J&amp;S Pro Cleaning Services LLC is owner-run, so you always deal with the person who cares about your clean.</p>
+              <div class="cc-row">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <div><span>Call or text</span><a href="tel:+19045867556">(904) 586-7556</a></div>
+              </div>
+              <div class="cc-row">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                <div><span>Email</span><a href="mailto:servicesjoce@gmail.com">servicesjoce@gmail.com</a></div>
+              </div>
+              <div class="cc-row">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <div><span>Based at</span><strong>72 Peppermint Ave, Middleburg, FL 32068</strong></div>
+              </div>
+              <div class="cc-row">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
+                <div><span>Owner</span><strong>Joceane</strong></div>
+              </div>
+            </aside>
+
+            <form class="book" id="bookForm" novalidate>
+              <h3>Request a free quote</h3>
+              <p>Tell us a little about your home and we&rsquo;ll price the job.</p>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="f-name">Your name</label>
+                  <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="e.g. Alex Smith" />
+                </div>
+                <div class="field">
+                  <label for="f-phone">Phone</label>
+                  <input id="f-phone" name="phone" type="tel" autocomplete="tel" required placeholder="(904) 000-0000" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="f-email">Email</label>
+                <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" />
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="f-service">Type of clean</label>
+                  <select id="f-service" name="service" required>
+                    <option value="">Choose a service…</option>
+                    <option>Home cleaning</option>
+                    <option>Deep cleaning</option>
+                    <option>Move-in / move-out cleaning</option>
+                    <option>Regular cleaning</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="f-date">Preferred date</label>
+                  <input id="f-date" name="date" type="date" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="f-msg">Anything we should know?</label>
+                <textarea id="f-msg" name="message" placeholder="Home size, pets, areas that need extra attention…"></textarea>
+              </div>
+              <button class="btn btn-call" type="submit">Request my free quote</button>
+              <div class="success" id="formSuccess" role="status" tabindex="-1">
+                <strong>Thank you — request received!</strong>
+                Your cleaning request has been noted. For the fastest booking, call Joceane at <a href="tel:+19045867556">(904) 586-7556</a> or email <a href="mailto:servicesjoce@gmail.com">servicesjoce@gmail.com</a>.
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="foot-grid">
+          <div class="foot-brand">
+            <span class="brand" style="pointer-events:none;">
+              <span class="brand-mark" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5 13.6 8 19 9.6 13.6 11.2 12 16.7 10.4 11.2 5 9.6 10.4 8Z"/><path d="M18.6 14.5l.8 2.7 2.7.8-2.7.8-.8 2.7-.8-2.7-2.7-.8 2.7-.8Z"/><path d="M5.2 15.2l.6 2 2 .6-2 .6-.6 2-.6-2-2-.6 2-.6Z"/></svg>
+              </span>
+              <span>
+                <span class="brand-name">J&amp;S Pro Cleaning Services LLC</span><br />
+                <span class="brand-sub">Owner: Joceane</span>
+              </span>
+            </span>
+            <p>Home cleaning, deep cleaning, move-in / move-out and regular cleaning — priced by the job, with free quotes.</p>
+          </div>
+          <div>
+            <h4>Contact</h4>
+            <ul>
+              <li><a href="tel:+19045867556">(904) 586-7556</a></li>
+              <li><a href="mailto:servicesjoce@gmail.com">servicesjoce@gmail.com</a></li>
+              <li>72 Peppermint Ave<br />Middleburg, FL 32068</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Service area</h4>
+            <ul>
+              <li>Middleburg</li>
+              <li>Fleming Island</li>
+              <li>Jacksonville</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="preview-bar">Preview concept — not the business&rsquo;s official site</div>
+    </footer>
+
+    <a class="fab-call" href="tel:+19045867556" aria-label="Call J and S Pro Cleaning Services at (904) 586-7556">
+      <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    </a>
+
+    <script>
+      (function () {
+        var form = document.getElementById('bookForm');
+        var success = document.getElementById('formSuccess');
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          if (!form.checkValidity()) {
+            form.reportValidity();
+            return;
+          }
+          success.classList.add('show');
+          success.focus({ preventScroll: false });
+          success.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+      })();
+    </script>
+  </body>
+</html>

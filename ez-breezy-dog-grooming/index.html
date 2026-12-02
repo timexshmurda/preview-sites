@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EZ Breezy Dog Grooming &mdash; Bradenton, FL</title>
+<meta name="description" content="EZ Breezy Dog Grooming &mdash; Pet Grooming in Bradenton, FL. Preview concept website.">
+<style>*{
+  box-sizing:border-box;margin:0;padding:0
+}
+body{
+  font-family:Verdana, Geneva, sans-serif;
+  background:#eefbf3;color:#1d3a24;line-height:1.6
+}
+.preview-bar{
+  background:#111;color:#fff;text-align:center;padding:10px 14px;font-size:13px;letter-spacing:.04em
+}
+.hero{
+  background:linear-gradient(135deg,#b8ecc9,#eefbf3);padding:56px 20px 48px;text-align:center
+}
+.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.15;margin-bottom:10px}
+.hero .tag{font-size:clamp(15px,2.6vw,19px);opacity:.9;margin-bottom:22px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:13px 26px;border-radius:8px;text-decoration:none;font-weight:700;
+  background:#2fae5f;color:#fff
+}
+.btn.ghost{background:transparent;border:2px solid #2fae5f;color:inherit}
+.wrap{max-width:960px;margin:0 auto;padding:28px 20px 40px}
+section{margin-bottom:34px}
+h2{font-size:24px;margin-bottom:14px}
+.card{
+  background:#ffffff;border-radius:12px;padding:22px;
+  box-shadow:0 2px 10px rgba(0,0,0,.08)
+}
+.services{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.services li{
+  background:#ffffff;border-left:4px solid #2fae5f;border-radius:8px;padding:14px 16px;
+  box-shadow:0 2px 8px rgba(0,0,0,.06)
+}
+.contact p{margin-bottom:8px}
+.contact a{color:#2fae5f}
+form label{display:block;font-weight:700;margin:12px 0 4px}
+form input,form textarea,form select{
+  width:100%;padding:11px 12px;border:1px solid #b9c0c7;border-radius:8px;font:inherit;background:#fff;color:#222
+}
+form button{
+  margin-top:16px;padding:13px 28px;border:none;border-radius:8px;cursor:pointer;font:inherit;font-weight:700;
+  background:#2fae5f;color:#fff
+}
+#form-success{
+  display:none;margin-top:16px;padding:14px;border-radius:8px;background:#e6f7e9;color:#1d5c2a;font-weight:700
+}
+.reviews-note{font-style:italic;opacity:.75}
+footer{
+  text-align:center;padding:26px 16px 34px;font-size:13px;opacity:.85
+}
+@media (max-width:600px){
+  .hero{padding:40px 16px 36px}
+  .btns{flex-direction:column;align-items:stretch}
+  .btn{text-align:center}
+}</style>
+</head>
+<body>
+<div class="preview-bar">Preview concept &mdash; not the business&rsquo;s official site</div>
+<header class="hero">
+  <h1>EZ Breezy Dog Grooming</h1>
+  <p class="tag">Pet Grooming &bull; Bradenton, FL</p>
+  <div class="btns">
+    <a class="btn" href="tel:+19417527959">Call (941) 752-7959</a>
+    <a class="btn ghost" href="#quote">Request a Quote</a>
+  </div>
+</header>
+<main class="wrap">
+  <section class="card">
+    <h2>About Us</h2>
+    <p>EZ Breezy Dog Grooming is a pet grooming business serving Bradenton, FL and the surrounding Central Florida area. Call us to discuss your needs &mdash; we&rsquo;re happy to help.</p>
+  </section>
+  <section>
+    <h2>Our Services</h2>
+    <ul class="services">
+        <li>Full Grooming</li>
+        <li>Baths &amp; Blow-Dry</li>
+        <li>Haircuts &amp; Trims</li>
+        <li>Nail Trims</li>
+        <li>De-Shedding</li>
+        <li>Teeth Brushing</li>
+    </ul>
+  </section>
+  <section class="card">
+    <h2>Reviews</h2>
+    <p class="reviews-note">Customer reviews coming soon &mdash; check back shortly.</p>
+  </section>
+  <section class="card contact" id="quote">
+    <h2>Request a Quote</h2>
+    <p>Fill out the form below and we&rsquo;ll get back to you. (This is a preview form &mdash; nothing is sent anywhere.)</p>
+    <form id="quote-form">
+      <label for="f-name">Your Name</label>
+      <input id="f-name" name="name" type="text" required autocomplete="name">
+      <label for="f-phone">Phone</label>
+      <input id="f-phone" name="phone" type="tel" required autocomplete="tel">
+      <label for="f-email">Email</label>
+      <input id="f-email" name="email" type="email" autocomplete="email">
+      <label for="f-service">Service Needed</label>
+      <select id="f-service" name="service">
+        <option>General Inquiry</option>
+        <option>Full Grooming</option>
+        <option>Baths &amp;amp; Blow-Dry</option>
+        <option>Haircuts &amp;amp; Trims</option>
+        <option>Nail Trims</option>
+        <option>De-Shedding</option>
+        <option>Teeth Brushing</option>
+
+      </select>
+      <label for="f-msg">Message</label>
+      <textarea id="f-msg" name="message" rows="4"></textarea>
+      <button type="submit">Send Request</button>
+    </form>
+    <div id="form-success" role="status">Thanks! Your request has been received. We&rsquo;ll be in touch soon.</div>
+  </section>
+  <section class="card contact">
+    <h2>Contact &amp; Location</h2>
+    <p><strong>Address:</strong> 4911 14th St W Ste 101, Bradenton, FL 34207</p>
+    <p><strong>Phone:</strong> <a href="tel:+19417527959">(941) 752-7959</a></p>
+    <p><strong>Email:</strong> <a href="mailto:PetBathingStation.LLC@gmail.com">PetBathingStation.LLC@gmail.com</a></p>
+    <p><a href="https://www.google.com/maps/search/?api=1&amp;query=4911 14th St W Ste 101, Bradenton, FL 34207" target="_blank" rel="noopener">View on Google Maps</a></p>
+  </section>
+</main>
+<footer>
+  <p>EZ Breezy Dog Grooming &bull; 4911 14th St W Ste 101, Bradenton, FL 34207 &bull; <a href="tel:+19417527959">(941) 752-7959</a></p>
+  <p>Preview concept &mdash; not the business&rsquo;s official site.</p>
+</footer>
+<script>
+document.getElementById('quote-form').addEventListener('submit', function(e){
+  e.preventDefault();
+  document.getElementById('form-success').style.display='block';
+  this.reset();
+  document.getElementById('form-success').scrollIntoView({behavior:'smooth',block:'center'});
+});
+</script>
+</body>
+</html>

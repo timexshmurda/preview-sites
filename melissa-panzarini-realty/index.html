@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Melissa Panzarini Realty — real estate agent in St. Augustine, Florida. Buying and selling help, based at 81 King St Ste B, St. Augustine, FL 32084." />
+    <link rel="icon" href="data:," />
+    <title>Melissa Panzarini Realty — St. Augustine, FL</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #faf7f5;
+        --surface: #ffffff;
+        --surface-soft: #f4e9e7;
+        --ink: #2e2a2c;
+        --ink-soft: #5c5457;
+        --charcoal: #333033;
+        --charcoal-deep: #262224;
+        --rose: #b76e79;
+        --rose-deep: #9d5561;
+        --rose-soft: #e8cdd0;
+        --rose-pale: #f7ecea;
+        --line: #e3d5d2;
+        --on-dark: #f7f1ef;
+        --on-dark-soft: #d8c8c5;
+        --success-bg: #f7ecea;
+        --shadow: 0 18px 44px rgba(51, 48, 51, 0.10);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          color-scheme: dark;
+          --bg: #211d1f;
+          --surface: #2b2628;
+          --surface-soft: #33292c;
+          --ink: #f2e9e7;
+          --ink-soft: #c9b8b4;
+          --charcoal: #1b1819;
+          --charcoal-deep: #161314;
+          --rose: #d29aa3;
+          --rose-deep: #e0adb5;
+          --rose-soft: #5a3d42;
+          --rose-pale: #33292c;
+          --line: #463a3e;
+          --on-dark: #f7f1ef;
+          --on-dark-soft: #d8c8c5;
+          --success-bg: #33292c;
+          --shadow: 0 18px 44px rgba(0, 0, 0, 0.35);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+      body {
+        margin: 0;
+        font-family: "Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-weight: 300;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.65;
+        font-size: 1.05rem;
+      }
+      h1, h2, h3 {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-weight: 600;
+        line-height: 1.12;
+        margin: 0;
+        color: var(--ink);
+      }
+      p { margin: 0; }
+      a { color: var(--rose-deep); }
+      img { display: block; max-width: 100%; }
+      button, input, select, textarea { font: inherit; }
+      button, [role="button"], select, summary,
+      input:not([type="checkbox"], [type="radio"]) { min-height: 2.75rem; }
+
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
+
+      /* Preview banner */
+      .preview-bar {
+        background: var(--charcoal-deep);
+        color: var(--on-dark);
+        text-align: center;
+        font-size: 0.82rem;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        padding: 0.6rem 1rem;
+      }
+      .preview-bar strong { color: var(--rose-soft); font-weight: 500; }
+      @media (prefers-color-scheme: dark) {
+        .preview-bar strong { color: var(--rose); }
+      }
+
+      /* Header */
+      header.site {
+        position: sticky; top: 0; z-index: 20;
+        background: color-mix(in srgb, var(--bg) 92%, transparent);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .site-inner {
+        display: flex; align-items: center; justify-content: space-between;
+        gap: 1rem; padding-top: 0.8rem; padding-bottom: 0.8rem;
+      }
+      .brand { text-decoration: none; line-height: 1.15; }
+      .brand .brand-name {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-size: 1.45rem; font-weight: 700; color: var(--ink); display: block;
+      }
+      .brand .brand-sub {
+        font-size: 0.72rem; letter-spacing: 0.28em; text-transform: uppercase;
+        color: var(--rose-deep); display: block; margin-top: 0.1rem;
+      }
+      nav.main { display: none; gap: 1.9rem; }
+      nav.main a {
+        color: var(--ink-soft); text-decoration: none; font-size: 0.92rem;
+        letter-spacing: 0.08em; text-transform: uppercase; font-weight: 400;
+        padding: 0.5rem 0;
+      }
+      nav.main a:hover { color: var(--rose-deep); }
+      .header-call {
+        display: inline-flex; align-items: center; gap: 0.5rem;
+        background: var(--charcoal); color: var(--on-dark); text-decoration: none;
+        padding: 0.55rem 1.1rem; font-size: 0.95rem; font-weight: 400;
+        letter-spacing: 0.04em; white-space: nowrap;
+      }
+      .header-call:hover { background: var(--rose-deep); color: #fff; }
+      @media (min-width: 820px) { nav.main { display: flex; } }
+
+      /* Hero */
+      .hero { padding: 3.2rem 0 3.6rem; }
+      .hero-grid { display: grid; gap: 2.4rem; align-items: center; }
+      @media (min-width: 900px) {
+        .hero-grid { grid-template-columns: 1.02fr 0.98fr; gap: 3.4rem; }
+        .hero { padding: 4.4rem 0 4.8rem; }
+      }
+      .hero-rule {
+        width: 56px; height: 2px; background: var(--rose); margin-bottom: 1.4rem;
+      }
+      .hero h1 { font-size: clamp(2.7rem, 7vw, 4.3rem); }
+      .hero h1 em { font-style: italic; color: var(--rose-deep); }
+      .hero .role {
+        margin-top: 0.9rem; font-size: 1rem; letter-spacing: 0.22em;
+        text-transform: uppercase; color: var(--ink-soft); font-weight: 400;
+      }
+      .hero .lede {
+        margin-top: 1.3rem; font-size: 1.16rem; color: var(--ink-soft); max-width: 34rem;
+      }
+      .hero-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 2rem; }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem;
+        text-decoration: none; padding: 0.8rem 1.6rem; font-weight: 400;
+        letter-spacing: 0.05em; font-size: 1rem; min-height: 3.1rem;
+        border: 1px solid transparent; cursor: pointer;
+      }
+      .btn-rose { background: var(--rose); color: #fff; }
+      .btn-rose:hover { background: var(--rose-deep); }
+      .btn-outline {
+        background: transparent; color: var(--ink); border-color: var(--ink);
+      }
+      .btn-outline:hover { border-color: var(--rose-deep); color: var(--rose-deep); }
+      .hero-contact-line {
+        margin-top: 1.6rem; font-size: 0.98rem; color: var(--ink-soft);
+        display: flex; flex-wrap: wrap; gap: 0.4rem 1.6rem;
+      }
+      .hero-contact-line a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--rose-soft); padding-bottom: 1px; }
+      .hero-contact-line a:hover { color: var(--rose-deep); }
+      .hero-photo { position: relative; }
+      .hero-photo img {
+        width: 100%; height: 100%; min-height: 320px; max-height: 560px;
+        object-fit: cover; box-shadow: var(--shadow);
+      }
+      .hero-photo::after {
+        content: ""; position: absolute; inset: 0;
+        border: 1px solid var(--rose); transform: translate(14px, 14px);
+        pointer-events: none; z-index: -1;
+      }
+      .hero-photo figcaption {
+        margin-top: 1.4rem; font-size: 0.85rem; color: var(--ink-soft);
+        letter-spacing: 0.06em; text-align: right;
+      }
+
+      /* Sections */
+      section.block { padding: 3.6rem 0; }
+      section.block.alt { background: var(--surface-soft); }
+      section.block.dark { background: var(--charcoal); color: var(--on-dark); }
+      section.block.dark h2, section.block.dark h3 { color: var(--on-dark); }
+      .section-head { max-width: 40rem; margin-bottom: 2.4rem; }
+      .section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+      .section-head.center .section-rule { margin-left: auto; margin-right: auto; }
+      .section-rule { width: 44px; height: 2px; background: var(--rose); margin-bottom: 1.1rem; }
+      .section-head h2 { font-size: clamp(2rem, 4.5vw, 2.8rem); }
+      .section-head p { margin-top: 0.8rem; color: var(--ink-soft); font-size: 1.08rem; }
+      section.block.dark .section-head p { color: var(--on-dark-soft); }
+
+      /* Services */
+      .services-grid { display: grid; gap: 1.4rem; }
+      @media (min-width: 760px) { .services-grid { grid-template-columns: 1fr 1fr; } }
+      .service-card {
+        background: var(--surface); border: 1px solid var(--line);
+        padding: 2.1rem 1.9rem;
+      }
+      .service-card .tag {
+        display: inline-block; font-size: 0.75rem; letter-spacing: 0.24em;
+        text-transform: uppercase; color: var(--rose-deep); font-weight: 500;
+        border: 1px solid var(--rose-soft); padding: 0.3rem 0.7rem; margin-bottom: 1.1rem;
+      }
+      .service-card h3 { font-size: 1.75rem; margin-bottom: 0.7rem; }
+      .service-card > p { color: var(--ink-soft); }
+      .service-card ul { list-style: none; margin: 1.3rem 0 0; padding: 0; }
+      .service-card li {
+        padding: 0.65rem 0 0.65rem 1.6rem; position: relative;
+        border-top: 1px solid var(--line); color: var(--ink);
+      }
+      .service-card li::before {
+        content: ""; position: absolute; left: 0; top: 1.15rem;
+        width: 8px; height: 8px; background: var(--rose);
+        transform: rotate(45deg);
+      }
+      .service-card li span { display: block; color: var(--ink-soft); font-size: 0.95rem; }
+
+      /* Service area */
+      .area-grid { display: grid; gap: 2.4rem; align-items: center; }
+      @media (min-width: 900px) { .area-grid { grid-template-columns: 1fr 1fr; gap: 3.4rem; } }
+      .area-photo img { width: 100%; height: 340px; object-fit: cover; box-shadow: var(--shadow); }
+      .area-photo figcaption { margin-top: 0.7rem; font-size: 0.85rem; color: var(--on-dark-soft); letter-spacing: 0.05em; }
+      .area-points { display: grid; gap: 1rem; margin-top: 1.8rem; }
+      @media (min-width: 560px) { .area-points { grid-template-columns: 1fr 1fr; } }
+      .area-point {
+        border: 1px solid rgba(247, 241, 239, 0.22); padding: 1.1rem 1.2rem;
+      }
+      .area-point h3 { font-size: 1.3rem; margin-bottom: 0.3rem; }
+      .area-point p { color: var(--on-dark-soft); font-size: 0.97rem; }
+      .area-address {
+        margin-top: 1.8rem; padding-top: 1.5rem;
+        border-top: 1px solid rgba(247, 241, 239, 0.22);
+        color: var(--on-dark-soft);
+      }
+      .area-address strong { color: var(--on-dark); font-weight: 500; }
+      .area-address a { color: var(--rose-soft); }
+      @media (prefers-color-scheme: dark) { .area-address a { color: var(--rose); } }
+
+      /* About */
+      .about-grid { display: grid; gap: 2.4rem; align-items: center; }
+      @media (min-width: 900px) { .about-grid { grid-template-columns: 0.92fr 1.08fr; gap: 3.4rem; } }
+      .about-photo img { width: 100%; height: 380px; object-fit: cover; box-shadow: var(--shadow); }
+      .about-photo figcaption { margin-top: 0.7rem; font-size: 0.85rem; color: var(--ink-soft); letter-spacing: 0.05em; }
+      .about-copy p + p { margin-top: 1rem; }
+      .about-copy p { color: var(--ink-soft); font-size: 1.08rem; }
+      .about-copy p strong { color: var(--ink); font-weight: 500; }
+      .about-facts {
+        margin-top: 1.8rem; display: grid; gap: 0; border-top: 1px solid var(--line);
+      }
+      .about-facts div {
+        display: flex; justify-content: space-between; gap: 1rem;
+        padding: 0.75rem 0; border-bottom: 1px solid var(--line); font-size: 0.98rem;
+      }
+      .about-facts dt { color: var(--ink-soft); letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.8rem; padding-top: 0.25rem; }
+      .about-facts dd { margin: 0; text-align: right; font-weight: 400; }
+      .about-facts a { text-decoration: none; }
+      .about-facts a:hover { text-decoration: underline; }
+
+      /* Reviews placeholder */
+      .reviews-box {
+        border: 1.5px dashed var(--rose); background: var(--rose-pale);
+        padding: 2.6rem 1.6rem; text-align: center;
+      }
+      .reviews-box .stars { color: var(--rose); font-size: 1.3rem; letter-spacing: 0.5em; margin-bottom: 0.9rem; }
+      .reviews-box h3 { font-size: 1.6rem; margin-bottom: 0.5rem; }
+      .reviews-box p { color: var(--ink-soft); max-width: 32rem; margin: 0 auto; }
+
+      /* Contact */
+      .contact-grid { display: grid; gap: 2.4rem; }
+      @media (min-width: 900px) { .contact-grid { grid-template-columns: 0.9fr 1.1fr; gap: 3.4rem; } }
+      .contact-card {
+        background: var(--charcoal); color: var(--on-dark); padding: 2.1rem 1.9rem;
+      }
+      .contact-card h3 { color: var(--on-dark); font-size: 1.7rem; margin-bottom: 1.2rem; }
+      .contact-card dl { margin: 0; display: grid; gap: 1.2rem; }
+      .contact-card dt {
+        font-size: 0.75rem; letter-spacing: 0.24em; text-transform: uppercase;
+        color: var(--rose-soft); margin-bottom: 0.2rem;
+      }
+      @media (prefers-color-scheme: dark) { .contact-card dt { color: var(--rose); } }
+      .contact-card dd { margin: 0; font-size: 1.08rem; }
+      .contact-card a { color: var(--on-dark); text-decoration: none; }
+      .contact-card a:hover { color: var(--rose-soft); text-decoration: underline; }
+      .contact-card .btn { margin-top: 1.8rem; width: 100%; }
+      form.contact-form {
+        background: var(--surface); border: 1px solid var(--line); padding: 2.1rem 1.9rem;
+      }
+      .form-row { display: grid; gap: 1.1rem; }
+      @media (min-width: 560px) { .form-row.two { grid-template-columns: 1fr 1fr; } }
+      .field label {
+        display: block; font-size: 0.82rem; letter-spacing: 0.14em;
+        text-transform: uppercase; color: var(--ink-soft); font-weight: 500;
+        margin-bottom: 0.4rem;
+      }
+      .field input, .field select, .field textarea {
+        width: 100%; border: 1px solid var(--line); background: var(--bg);
+        color: var(--ink); padding: 0.7rem 0.85rem; border-radius: 0;
+        font-weight: 300;
+      }
+      .field textarea { min-height: 7.5rem; resize: vertical; }
+      .field input:focus, .field select:focus, .field textarea:focus {
+        outline: 2px solid var(--rose); outline-offset: 1px; border-color: var(--rose);
+      }
+      form.contact-form .btn { width: 100%; margin-top: 1.3rem; border: none; }
+      .form-note { margin-top: 0.9rem; font-size: 0.88rem; color: var(--ink-soft); text-align: center; }
+      .form-success {
+        display: none; background: var(--success-bg); border: 1px solid var(--rose);
+        padding: 1.4rem 1.5rem; margin-top: 1.3rem; text-align: center;
+      }
+      .form-success.show { display: block; }
+      .form-success h3 { font-size: 1.45rem; margin-bottom: 0.3rem; }
+      .form-success p { color: var(--ink-soft); font-size: 0.98rem; }
+      .form-success a { font-weight: 400; }
+
+      /* Footer */
+      footer.site { background: var(--charcoal-deep); color: var(--on-dark); padding: 3rem 0 0; }
+      .footer-grid { display: grid; gap: 2rem; padding-bottom: 2.4rem; }
+      @media (min-width: 760px) { .footer-grid { grid-template-columns: 1.3fr 1fr 1fr; } }
+      footer.site .brand-name {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-size: 1.7rem; font-weight: 700; display: block;
+      }
+      footer.site .brand-sub {
+        font-size: 0.72rem; letter-spacing: 0.28em; text-transform: uppercase;
+        color: var(--rose-soft); display: block; margin-top: 0.2rem;
+      }
+      @media (prefers-color-scheme: dark) { footer.site .brand-sub { color: var(--rose); } }
+      footer.site h3 {
+        color: var(--on-dark); font-size: 1.15rem; letter-spacing: 0.1em;
+        text-transform: uppercase; font-family: "Jost", sans-serif; font-weight: 500;
+        margin-bottom: 0.9rem;
+      }
+      footer.site p, footer.site li { color: var(--on-dark-soft); font-size: 0.98rem; }
+      footer.site ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.45rem; }
+      footer.site a { color: var(--on-dark); text-decoration: none; }
+      footer.site a:hover { color: var(--rose-soft); text-decoration: underline; }
+      .footer-preview {
+        border-top: 1px solid rgba(247, 241, 239, 0.18);
+        text-align: center; padding: 1.1rem 1rem 1.3rem;
+        font-size: 0.82rem; letter-spacing: 0.14em; text-transform: uppercase;
+        color: var(--on-dark-soft);
+      }
+      .footer-preview strong { color: var(--rose-soft); font-weight: 500; }
+      @media (prefers-color-scheme: dark) { .footer-preview strong { color: var(--rose); } }
+    </style>
+  </head>
+  <body>
+    <div class="preview-bar">Preview concept — <strong>not the business's official site</strong></div>
+
+    <header class="site">
+      <div class="wrap site-inner">
+        <a class="brand" href="#top" aria-label="Melissa Panzarini Realty — home">
+          <span class="brand-name">Melissa Panzarini</span>
+          <span class="brand-sub">Realty</span>
+        </a>
+        <nav class="main" aria-label="Main">
+          <a href="#services">Services</a>
+          <a href="#area">St. Augustine</a>
+          <a href="#about">About</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="header-call" href="tel:+18084464372">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          (808) 446-4372
+        </a>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <div class="hero-rule" aria-hidden="true"></div>
+            <h1>Melissa <em>Panzarini</em></h1>
+            <p class="role">Real Estate Agent · St. Augustine, Florida</p>
+            <p class="lede">
+              Buying or selling a home in St. Augustine? Start with a conversation.
+              Melissa Panzarini Realty is based on King Street in the heart of the
+              city — reach out by phone or email to talk through your next move.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-rose" href="tel:+18084464372">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Call (808) 446-4372
+              </a>
+              <a class="btn btn-outline" href="mailto:mpanzarinirealty@gmail.com">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                Email Melissa
+              </a>
+            </div>
+            <div class="hero-contact-line">
+              <span>81 King St Ste B, St. Augustine, FL 32084</span>
+              <a href="mailto:mpanzarinirealty@gmail.com">mpanzarinirealty@gmail.com</a>
+            </div>
+          </div>
+          <figure class="hero-photo" style="margin:0;">
+            <img src="img0.jpg" alt="Aerial view of the St. Augustine Lighthouse with the inlet, coastline and Atlantic Ocean behind it" width="1536" height="1024" />
+            <figcaption>The St. Augustine Lighthouse, Anastasia Island</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section class="block alt" id="services">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="section-rule" aria-hidden="true"></div>
+            <h2>Buying &amp; Selling</h2>
+            <p>Two sides of the same move — handled step by step, from the first conversation to closing day.</p>
+          </div>
+          <div class="services-grid">
+            <article class="service-card">
+              <span class="tag">For Buyers</span>
+              <h3>Find your place in St. Augustine</h3>
+              <p>Whether it's a historic-district cottage or a home near the water, buying starts with knowing what you're looking for — and what to watch for along the way.</p>
+              <ul>
+                <li>Home search guidance<span>Talk through neighbourhoods, budgets and must-haves before you tour.</span></li>
+                <li>Showings &amp; tours<span>See homes in person and compare them honestly, side by side.</span></li>
+                <li>Offers &amp; negotiation<span>Put together an offer and work through the terms with the seller.</span></li>
+                <li>Through to closing<span>Stay on track with inspections, paperwork and deadlines until the keys are yours.</span></li>
+              </ul>
+            </article>
+            <article class="service-card">
+              <span class="tag">For Sellers</span>
+              <h3>Sell with a clear plan</h3>
+              <p>Selling well is about preparation: pricing the home right, presenting it at its best, and handling interest and offers with care.</p>
+              <ul>
+                <li>Pricing your home<span>Look at the local market together to set a price that fits your goals.</span></li>
+                <li>Preparing to list<span>Simple steps to get the home ready for photos, showings and buyers.</span></li>
+                <li>Marketing the listing<span>Present the home so buyers across St. Augustine can find it.</span></li>
+                <li>Offers &amp; closing<span>Review offers, negotiate terms, and move smoothly through to closing.</span></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Service area -->
+      <section class="block dark" id="area">
+        <div class="wrap area-grid">
+          <figure class="area-photo" style="margin:0;">
+            <img src="img1.jpg" alt="The Lightner Museum and City Hall on King Street in St. Augustine, framed by palm trees" width="700" height="467" loading="lazy" />
+            <figcaption>King Street, historic downtown St. Augustine</figcaption>
+          </figure>
+          <div>
+            <div class="section-head" style="margin-bottom:0;">
+              <div class="section-rule" aria-hidden="true"></div>
+              <h2>Rooted in St. Augustine</h2>
+              <p>
+                Melissa Panzarini Realty serves buyers and sellers in St. Augustine,
+                Florida — a city of historic streets, front porches and coastal
+                neighbourhoods, each with its own character.
+              </p>
+            </div>
+            <div class="area-points">
+              <div class="area-point">
+                <h3>Historic downtown</h3>
+                <p>Coquina streets, centuries-old architecture and homes steps from King Street.</p>
+              </div>
+              <div class="area-point">
+                <h3>Anastasia Island &amp; the beaches</h3>
+                <p>Island living near the lighthouse, St. Augustine Beach and the Atlantic shore.</p>
+              </div>
+              <div class="area-point">
+                <h3>Along the Intracoastal</h3>
+                <p>Waterfront and near-water homes along the Matanzas River and the Intracoastal Waterway.</p>
+              </div>
+              <div class="area-point">
+                <h3>Everyday neighbourhoods</h3>
+                <p>Quiet residential streets across the city, from established areas to growing communities.</p>
+              </div>
+            </div>
+            <p class="area-address">
+              <strong>Visit:</strong> 81 King St Ste B, St. Augustine, FL 32084 ·
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=81+King+St+Ste+B+St+Augustine+FL+32084" target="_blank" rel="noopener">Get directions</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="block" id="about">
+        <div class="wrap about-grid">
+          <figure class="about-photo" style="margin:0;">
+            <img src="img2.jpg" alt="A quiet residential street in St. Augustine lined with historic homes with wide porches, shaded by a large oak tree" width="680" height="582" loading="lazy" />
+            <figcaption>A residential street in historic St. Augustine</figcaption>
+          </figure>
+          <div class="about-copy">
+            <div class="section-head" style="margin-bottom:1.4rem;">
+              <div class="section-rule" aria-hidden="true"></div>
+              <h2>About Melissa</h2>
+            </div>
+            <p>
+              <strong>Melissa Panzarini</strong> is a real estate agent in
+              St. Augustine, Florida, working with both buyers and sellers.
+            </p>
+            <p>
+              Her office is at 81 King Street in the historic downtown — the
+              kind of local base that keeps her close to the homes, streets and
+              neighbourhoods her clients are asking about.
+            </p>
+            <p>
+              Thinking about a move? The best first step is a simple
+              conversation — call or email to talk through what you're
+              looking for.
+            </p>
+            <dl class="about-facts">
+              <div><dt>Agent</dt><dd>Melissa Panzarini</dd></div>
+              <div><dt>Office</dt><dd>81 King St Ste B, St. Augustine, FL 32084</dd></div>
+              <div><dt>Phone</dt><dd><a href="tel:+18084464372">(808) 446-4372</a></dd></div>
+              <div><dt>Email</dt><dd><a href="mailto:mpanzarinirealty@gmail.com">mpanzarinirealty@gmail.com</a></dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reviews placeholder -->
+      <section class="block alt" id="reviews" style="padding-top:0; background:var(--bg);">
+        <div class="wrap">
+          <div class="reviews-box">
+            <div class="stars" aria-hidden="true">☆ ☆ ☆ ☆ ☆</div>
+            <h3>Client reviews</h3>
+            <p>
+              Reviews from buyers and sellers Melissa has worked with will
+              appear here. In the meantime, the best introduction is a
+              conversation — <a href="#contact">get in touch below</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="block alt" id="contact">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="section-rule" aria-hidden="true"></div>
+            <h2>Get in touch</h2>
+            <p>Tell Melissa a little about what you're planning — buying, selling, or just exploring — and she'll take it from there.</p>
+          </div>
+          <div class="contact-grid">
+            <aside class="contact-card">
+              <h3>Contact details</h3>
+              <dl>
+                <div>
+                  <dt>Phone</dt>
+                  <dd><a href="tel:+18084464372">(808) 446-4372</a></dd>
+                </div>
+                <div>
+                  <dt>Email</dt>
+                  <dd><a href="mailto:mpanzarinirealty@gmail.com">mpanzarinirealty@gmail.com</a></dd>
+                </div>
+                <div>
+                  <dt>Office</dt>
+                  <dd>81 King St Ste B<br />St. Augustine, FL 32084</dd>
+                </div>
+                <div>
+                  <dt>Service area</dt>
+                  <dd>St. Augustine, Florida</dd>
+                </div>
+              </dl>
+              <a class="btn btn-rose" href="tel:+18084464372">Call Melissa</a>
+            </aside>
+
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-row two">
+                <div class="field">
+                  <label for="f-name">Your name</label>
+                  <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="Full name" />
+                </div>
+                <div class="field">
+                  <label for="f-phone">Phone</label>
+                  <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="(555) 555-5555" />
+                </div>
+              </div>
+              <div class="form-row" style="margin-top:1.1rem;">
+                <div class="field">
+                  <label for="f-email">Email</label>
+                  <input id="f-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com" />
+                </div>
+                <div class="field">
+                  <label for="f-interest">I'm interested in</label>
+                  <select id="f-interest" name="interest">
+                    <option>Buying a home</option>
+                    <option>Selling a home</option>
+                    <option>Buying and selling</option>
+                    <option>Just exploring</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="f-message">Message</label>
+                  <textarea id="f-message" name="message" placeholder="Tell Melissa about the home you're looking for, or the one you're thinking of selling…"></textarea>
+                </div>
+              </div>
+              <button class="btn btn-rose" type="submit">Send enquiry</button>
+              <p class="form-note">Prefer to talk? Call <a href="tel:+18084464372">(808) 446-4372</a> or email <a href="mailto:mpanzarinirealty@gmail.com">mpanzarinirealty@gmail.com</a>.</p>
+              <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+                <h3>Thank you — message received</h3>
+                <p>
+                  Thanks for reaching out. For the fastest reply on this preview
+                  site, call <a href="tel:+18084464372">(808) 446-4372</a> or email
+                  <a href="mailto:mpanzarinirealty@gmail.com">mpanzarinirealty@gmail.com</a>.
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <span class="brand-name">Melissa Panzarini</span>
+            <span class="brand-sub">Realty</span>
+            <p style="margin-top:1rem;">Real estate agent helping buyers and sellers in St. Augustine, Florida.</p>
+          </div>
+          <div>
+            <h3>Contact</h3>
+            <ul>
+              <li><a href="tel:+18084464372">(808) 446-4372</a></li>
+              <li><a href="mailto:mpanzarinirealty@gmail.com">mpanzarinirealty@gmail.com</a></li>
+              <li>81 King St Ste B<br />St. Augustine, FL 32084</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="#services">Buying &amp; selling</a></li>
+              <li><a href="#area">St. Augustine</a></li>
+              <li><a href="#about">About Melissa</a></li>
+              <li><a href="#contact">Get in touch</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-preview">Preview concept — <strong>not the business's official site</strong></div>
+    </footer>
+
+    <script>
+      (function () {
+        var form = document.getElementById('contactForm');
+        var success = document.getElementById('formSuccess');
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var name = document.getElementById('f-name');
+          var email = document.getElementById('f-email');
+          if (!name.value.trim()) { name.focus(); name.reportValidity(); return; }
+          if (!email.value.trim() || email.value.indexOf('@') === -1) { email.focus(); email.reportValidity(); return; }
+          success.classList.add('show');
+          form.reset();
+          success.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+      })();
+    </script>
+  </body>
+</html>

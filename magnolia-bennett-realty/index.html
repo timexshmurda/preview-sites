@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Magnolia Bennett — Bold City Realty Group · Fleming Island, FL</title>
+<meta name="description" content="Magnolia Bennett with Bold City Realty Group helps buyers and sellers in Fleming Island and Jacksonville, Florida." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    color-scheme: light dark;
+    --bg:#fffaf8;
+    --bg-soft:#fbeeea;
+    --sage-bg:#eef2e8;
+    --card:#ffffff;
+    --ink:#33291f;
+    --ink-soft:#6f6154;
+    --blush:#c98a84;
+    --blush-deep:#a96660;
+    --blush-soft:#f3d5cf;
+    --sage:#71855f;
+    --sage-deep:#52663f;
+    --sage-soft:#d9e3cc;
+    --line:#ead9d2;
+    --line-sage:#d3dec4;
+    --btn-ink:#ffffff;
+    --shadow:0 24px 50px -28px rgba(120,70,60,.35);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#1d1a17;
+      --bg-soft:#2a211d;
+      --sage-bg:#22281e;
+      --card:#282219;
+      --ink:#f3e9e2;
+      --ink-soft:#c9b8ac;
+      --blush:#e0a49c;
+      --blush-deep:#e8b3aa;
+      --blush-soft:#4a322d;
+      --sage:#a9bf92;
+      --sage-deep:#c2d6ab;
+      --sage-soft:#39452f;
+      --line:#463a31;
+      --line-sage:#414d33;
+      --btn-ink:#241d18;
+      --shadow:0 24px 50px -28px rgba(0,0,0,.7);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Jost",system-ui,sans-serif;font-weight:300;
+    font-size:17px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.serif{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.08;margin:0}
+  a{color:inherit}
+  img{display:block;max-width:100%}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+
+  /* preview ribbon */
+  .ribbon{
+    background:var(--sage-deep);color:#fdfcf6;text-align:center;
+    font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+    padding:10px 16px;font-weight:400;
+  }
+  @media (prefers-color-scheme: dark){ .ribbon{color:#1d2417} }
+
+  /* nav */
+  nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0 6px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand svg{flex:none}
+  .brand .bname{font-family:"Cormorant Garamond",serif;font-size:1.45rem;font-weight:600;line-height:1}
+  .brand .bsub{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-soft);margin-top:3px}
+  .navlinks{display:flex;gap:4px;flex-wrap:wrap}
+  .navlinks a{
+    text-decoration:none;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+    padding:10px 12px;min-height:36px;display:inline-flex;align-items:center;color:var(--ink-soft);
+  }
+  .navlinks a:hover{color:var(--blush-deep)}
+
+  /* hero */
+  .hero{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,64px);
+    align-items:center;padding:clamp(28px,5vw,56px) 0 clamp(40px,6vw,72px);
+  }
+  .hero .place{
+    font-size:.8rem;letter-spacing:.26em;text-transform:uppercase;color:var(--sage);
+    display:flex;align-items:center;gap:12px;margin-bottom:20px;font-weight:400;
+  }
+  .hero .place::before{content:"";width:38px;height:1px;background:var(--sage)}
+  .hero h1{font-size:clamp(3.2rem,8.5vw,5.6rem);letter-spacing:-.01em}
+  .hero h1 em{font-style:italic;color:var(--blush-deep);font-weight:500}
+  .hero .firm{
+    font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(1.3rem,2.6vw,1.7rem);
+    color:var(--ink-soft);margin-top:14px;
+  }
+  .hero p.lede{max-width:46ch;margin:22px 0 0;color:var(--ink-soft);font-size:1.06rem}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;text-decoration:none;
+    min-height:52px;padding:13px 26px;border-radius:999px;
+    font-size:.92rem;letter-spacing:.08em;font-weight:400;
+    transition:transform .18s ease, background .18s ease;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn-call{background:var(--blush-deep);color:var(--btn-ink)}
+  @media (prefers-color-scheme: light){ .btn-call{color:#fff} }
+  .btn-mail{background:transparent;color:var(--sage-deep);border:1px solid var(--sage)}
+  .hero figure{margin:0;position:relative}
+  .hero figure .arch{
+    border-radius:999px 999px 18px 18px;overflow:hidden;box-shadow:var(--shadow);
+    border:6px solid var(--card);
+  }
+  .hero figure img{width:100%;height:clamp(380px,52vw,560px);object-fit:cover}
+  .hero figcaption{
+    position:absolute;left:-14px;bottom:26px;background:var(--card);
+    border:1px solid var(--line);border-radius:14px;padding:12px 18px;box-shadow:var(--shadow);
+    font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.05rem;color:var(--ink-soft);
+  }
+
+  /* marquee strip */
+  .strip{
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    background:var(--bg-soft);
+    font-family:"Cormorant Garamond",serif;font-style:italic;
+    font-size:clamp(1.15rem,2.6vw,1.5rem);color:var(--blush-deep);
+    text-align:center;padding:16px 20px;
+  }
+  .strip span{margin:0 .6em;color:var(--sage)}
+
+  section{padding:clamp(52px,7vw,88px) 0}
+  .kicker{font-size:.76rem;letter-spacing:.26em;text-transform:uppercase;color:var(--sage);font-weight:400;margin-bottom:14px}
+  h2{font-size:clamp(2.1rem,4.6vw,3.1rem)}
+  h2 em{font-style:italic;color:var(--blush-deep)}
+  .section-intro{max-width:58ch;color:var(--ink-soft);margin-top:14px}
+
+  /* services */
+  .services{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:38px}
+  .svc{
+    border-radius:22px;padding:clamp(26px,4vw,42px);position:relative;overflow:hidden;
+  }
+  .svc.buy{background:var(--bg-soft);border:1px solid var(--line)}
+  .svc.sell{background:var(--sage-bg);border:1px solid var(--line-sage)}
+  .svc .num{
+    font-family:"Cormorant Garamond",serif;font-style:italic;font-size:3.4rem;line-height:1;
+    opacity:.35;
+  }
+  .svc.buy .num{color:var(--blush-deep)} .svc.sell .num{color:var(--sage-deep)}
+  .svc h3{font-size:1.9rem;margin:10px 0 12px}
+  .svc p{color:var(--ink-soft);margin:0 0 18px}
+  .svc ul{list-style:none;margin:0;padding:0}
+  .svc li{
+    padding:11px 0;border-top:1px dashed var(--line);
+    display:flex;gap:12px;align-items:baseline;font-size:.99rem;
+  }
+  .svc.sell li{border-top-color:var(--line-sage)}
+  .svc li::before{content:"❀";font-size:.8rem;flex:none}
+  .svc.buy li::before{color:var(--blush)} .svc.sell li::before{color:var(--sage)}
+  .svc .go{
+    display:inline-flex;align-items:center;min-height:44px;margin-top:20px;
+    font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;font-weight:400;
+  }
+  .svc.buy .go{color:var(--blush-deep)} .svc.sell .go{color:var(--sage-deep)}
+
+  /* area */
+  .area{background:var(--sage-bg);border-top:1px solid var(--line-sage);border-bottom:1px solid var(--line-sage)}
+  .area-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(28px,5vw,60px);align-items:center}
+  .area figure{margin:0}
+  .area figure img{
+    width:100%;height:clamp(320px,44vw,480px);object-fit:cover;
+    border-radius:18px 999px 18px 18px;box-shadow:var(--shadow);border:6px solid var(--card);
+  }
+  .towns{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}
+  .town{
+    background:var(--card);border:1px solid var(--line-sage);border-radius:16px;padding:20px 22px;
+  }
+  .town h3{font-size:1.45rem;margin-bottom:6px}
+  .town p{margin:0;color:var(--ink-soft);font-size:.95rem}
+
+  /* about */
+  .about-grid{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,4vw,48px);align-items:start}
+  .monogram{
+    width:clamp(110px,16vw,160px);height:clamp(110px,16vw,160px);flex:none;
+    border-radius:50%;background:var(--bg-soft);border:1px solid var(--blush-soft);
+    display:grid;place-items:center;
+    font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(2.6rem,5vw,3.8rem);color:var(--blush-deep);
+  }
+  .about-grid p{color:var(--ink-soft);margin:0 0 16px;max-width:62ch}
+  .about-grid p strong{color:var(--ink);font-weight:500}
+  .fact-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+  .fact{
+    border:1px solid var(--line);background:var(--card);border-radius:999px;
+    padding:9px 18px;font-size:.88rem;color:var(--ink-soft);
+    display:inline-flex;align-items:center;min-height:38px;
+  }
+  .fact b{color:var(--ink);font-weight:500;margin-right:6px}
+
+  /* reviews placeholder */
+  .reviews{border:1px dashed var(--blush);border-radius:22px;padding:clamp(28px,4vw,44px);text-align:center;background:var(--bg-soft)}
+  .reviews .stars{color:var(--blush);letter-spacing:.5em;font-size:1.1rem;margin-bottom:12px}
+  .reviews h3{font-size:1.8rem;margin-bottom:10px}
+  .reviews p{color:var(--ink-soft);max-width:52ch;margin:0 auto}
+
+  /* contact */
+  .contact{background:var(--bg-soft);border-top:1px solid var(--line)}
+  .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,60px);margin-top:36px;align-items:start}
+  .cinfo{display:grid;gap:14px}
+  .cinfo a,.cinfo .addr{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:18px 22px;text-decoration:none;display:block;
+  }
+  .cinfo .lbl{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--sage);margin-bottom:5px;font-weight:400}
+  .cinfo .val{font-family:"Cormorant Garamond",serif;font-size:1.35rem;line-height:1.25}
+  .cinfo a:hover{border-color:var(--blush)}
+  form{
+    background:var(--card);border:1px solid var(--line);border-radius:22px;
+    padding:clamp(24px,4vw,38px);box-shadow:var(--shadow);
+  }
+  form h3{font-size:1.7rem;margin-bottom:6px}
+  form .fsub{color:var(--ink-soft);font-size:.95rem;margin:0 0 22px}
+  label{display:block;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);margin:0 0 16px;font-weight:400}
+  input,select,textarea{
+    width:100%;margin-top:7px;padding:13px 15px;min-height:48px;
+    border:1px solid var(--line);border-radius:12px;background:var(--bg);
+    color:var(--ink);font:inherit;font-size:1rem;text-transform:none;letter-spacing:0;
+  }
+  textarea{min-height:110px;resize:vertical}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--sage);outline-offset:1px;border-color:transparent}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .submit{
+    width:100%;border:0;cursor:pointer;background:var(--sage-deep);color:#fdfcf6;
+    min-height:54px;border-radius:999px;font:inherit;font-size:.95rem;letter-spacing:.1em;
+  }
+  @media (prefers-color-scheme: dark){ .submit{color:#1d2417} }
+  .success{
+    display:none;border:1px solid var(--line-sage);background:var(--sage-bg);
+    border-radius:16px;padding:22px;text-align:center;
+  }
+  .success.show{display:block}
+  .success .big{font-family:"Cormorant Garamond",serif;font-size:1.6rem;font-style:italic;color:var(--sage-deep);margin-bottom:6px}
+  .success p{margin:0;color:var(--ink-soft);font-size:.95rem}
+
+  footer{padding:44px 0 0;text-align:center}
+  footer .fname{font-family:"Cormorant Garamond",serif;font-size:2rem}
+  footer .ffirm{font-style:italic;font-family:"Cormorant Garamond",serif;color:var(--ink-soft);font-size:1.1rem;margin-top:2px}
+  footer .flinks{margin:18px 0 6px;display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+  footer .flinks a{padding:10px 14px;min-height:38px;display:inline-flex;align-items:center;text-decoration:none;color:var(--blush-deep);font-size:.95rem}
+  footer .faddr{color:var(--ink-soft);font-size:.9rem;padding-bottom:26px}
+
+  @media (max-width:820px){
+    .hero,.services,.area-grid,.contact-grid{grid-template-columns:1fr}
+    .about-grid{grid-template-columns:1fr}
+    .monogram{margin:0 auto}
+    .hero figcaption{left:10px}
+    .two{grid-template-columns:1fr}
+    .towns{grid-template-columns:1fr}
+    nav{justify-content:center;text-align:center}
+    .brand{flex-direction:column;gap:6px}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .btn{transition:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="ribbon">Preview concept — not the business's official site</div>
+
+<div class="wrap">
+  <nav aria-label="Page">
+    <a class="brand" href="#top">
+      <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="var(--sage)" stroke-width="1.4"/><path d="M20 29c-4.5-2.2-7-5.6-7-9.6 0-3.4 2.4-6.4 7-8.4 4.6 2 7 5 7 8.4 0 4-2.5 7.4-7 9.6Z" fill="var(--blush-soft)" stroke="var(--blush-deep)" stroke-width="1.2"/><path d="M20 29V13" stroke="var(--sage-deep)" stroke-width="1.2"/></svg>
+      <span>
+        <span class="bname">Magnolia Bennett</span>
+        <span class="bsub" style="display:block">Bold City Realty Group</span>
+      </span>
+    </a>
+    <div class="navlinks">
+      <a href="#services">Services</a>
+      <a href="#area">Service Area</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="top">
+    <div>
+      <div class="place">Fleming Island · Florida</div>
+      <h1>Magnolia<br /><em>Bennett</em></h1>
+      <div class="firm">with Bold City Realty Group</div>
+      <p class="lede">Buying or selling a home on Fleming Island or across Jacksonville? Start with a conversation — Magnolia Bennett is one call or one email away.</p>
+      <div class="cta-row">
+        <a class="btn btn-call" href="tel:+18502648183">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
+          Call (850) 264-8183
+        </a>
+        <a class="btn btn-mail" href="mailto:magnolia@boldcityrealtygroup.com">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          Email Magnolia
+        </a>
+      </div>
+    </div>
+    <figure>
+      <div class="arch"><img src="img0.jpg" alt="A white Southern-style Florida home with wraparound porches beneath live oak trees draped in Spanish moss" /></div>
+      <figcaption>Porches, live oaks &amp; home — the Fleming Island way of life.</figcaption>
+    </figure>
+  </header>
+</div>
+
+<div class="strip">Buying <span>❀</span> Selling <span>❀</span> Fleming Island <span>❀</span> Jacksonville</div>
+
+<div class="wrap">
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="kicker">How Magnolia Can Help</div>
+    <h2>Buying &amp; selling, <em>handled with care</em></h2>
+    <p class="section-intro">Whether this is your first home, your next home, or the home you're ready to pass on to someone new, here's how the process works with Magnolia Bennett at Bold City Realty Group.</p>
+
+    <div class="services">
+      <article class="svc buy">
+        <div class="num">No. 1</div>
+        <h3>Buying a Home</h3>
+        <p>From the first tour to the closing table, Magnolia helps buyers move through each step with a clear plan.</p>
+        <ul>
+          <li>Help narrowing down homes that fit your life and budget</li>
+          <li>Home tours across Fleming Island &amp; Jacksonville</li>
+          <li>Guidance through offers, negotiation &amp; closing</li>
+        </ul>
+        <a class="go" href="#contact">Start your home search →</a>
+      </article>
+
+      <article class="svc sell">
+        <div class="num">No. 2</div>
+        <h3>Selling a Home</h3>
+        <p>When it's time to sell, Magnolia helps you present your home well and reach the buyers looking for it.</p>
+        <ul>
+          <li>A conversation about your home's value and timing</li>
+          <li>Preparing and presenting your home for the market</li>
+          <li>Support through offers, negotiation &amp; closing day</li>
+        </ul>
+        <a class="go" href="#contact">Talk about selling →</a>
+      </article>
+    </div>
+  </section>
+
+</div>
+
+<!-- SERVICE AREA -->
+<div class="area">
+  <div class="wrap">
+    <section id="area" style="padding-left:0;padding-right:0">
+      <div class="area-grid">
+        <figure>
+          <img src="img1.jpg" alt="A classic white Florida home with tall porch columns, rocking chairs, and palm trees on a sunny day" />
+        </figure>
+        <div>
+          <div class="kicker">Service Area</div>
+          <h2>Rooted in <em>Fleming Island,</em><br />at home in Jacksonville</h2>
+          <p class="section-intro">Magnolia Bennett works with buyers and sellers from her base on Fleming Island, serving the wider Jacksonville area.</p>
+          <div class="towns">
+            <div class="town">
+              <h3>Fleming Island</h3>
+              <p>Home base — 1845 East-West Pkwy, Fleming Island, FL 32003-6405, under the oaks along the St. Johns River side of Clay County.</p>
+            </div>
+            <div class="town">
+              <h3>Jacksonville</h3>
+              <p>The wider Jacksonville area — for buyers widening their search and sellers reaching the region's largest pool of buyers.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="kicker">About</div>
+    <h2>Meet <em>Magnolia</em></h2>
+    <div class="about-grid" style="margin-top:30px">
+      <div class="monogram" aria-hidden="true">M</div>
+      <div>
+        <p><strong>Magnolia Bennett</strong> is a real estate professional with <strong>Bold City Realty Group</strong>, based at 1845 East-West Pkwy in Fleming Island, Florida.</p>
+        <p>She works with people buying and selling homes in Fleming Island and across the Jacksonville area — and the simplest way to get started is a direct conversation about where you are and where you'd like to be.</p>
+        <p>Call <strong>(850) 264-8183</strong> or email <strong>magnolia@boldcityrealtygroup.com</strong> to begin.</p>
+        <div class="fact-row">
+          <span class="fact"><b>Brokerage</b> Bold City Realty Group</span>
+          <span class="fact"><b>Based in</b> Fleming Island, FL</span>
+          <span class="fact"><b>Serving</b> Fleming Island &amp; Jacksonville</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS PLACEHOLDER -->
+  <section style="padding-top:0">
+    <div class="reviews">
+      <div class="stars" aria-hidden="true">✦ ✦ ✦ ✦ ✦</div>
+      <h3>Client Reviews</h3>
+      <p>Reviews from Magnolia's clients will be featured here. In the meantime, the best introduction is a conversation — call (850) 264-8183 to talk through your plans.</p>
+    </div>
+  </section>
+
+</div>
+
+<!-- CONTACT -->
+<div class="contact">
+  <div class="wrap">
+    <section id="contact" style="padding-left:0;padding-right:0">
+      <div class="kicker">Get in Touch</div>
+      <h2>Let's talk about <em>your move</em></h2>
+
+      <div class="contact-grid">
+        <div class="cinfo">
+          <a href="tel:+18502648183">
+            <div class="lbl">Call or Text</div>
+            <div class="val">(850) 264-8183</div>
+          </a>
+          <a href="mailto:magnolia@boldcityrealtygroup.com">
+            <div class="lbl">Email</div>
+            <div class="val" style="font-size:1.12rem;word-break:break-all">magnolia@boldcityrealtygroup.com</div>
+          </a>
+          <div class="addr">
+            <div class="lbl">Office</div>
+            <div class="val" style="font-size:1.15rem">Bold City Realty Group<br />1845 East-West Pkwy<br />Fleming Island, FL 32003-6405</div>
+          </div>
+        </div>
+
+        <form id="contactForm" novalidate>
+          <h3>Send a message</h3>
+          <p class="fsub">Tell Magnolia a little about what you're planning, and she'll be in touch.</p>
+          <div class="two">
+            <label>Your name
+              <input type="text" name="name" autocomplete="name" required placeholder="Jane Smith" />
+            </label>
+            <label>Phone or email
+              <input type="text" name="reach" autocomplete="email" required placeholder="How should she reach you?" />
+            </label>
+          </div>
+          <label>I'm interested in
+            <select name="interest">
+              <option>Buying a home</option>
+              <option>Selling a home</option>
+              <option>Buying and selling</option>
+              <option>Just have a question</option>
+            </select>
+          </label>
+          <label>Message
+            <textarea name="message" placeholder="Tell me about the home you're looking for, or the one you're thinking of selling…"></textarea>
+          </label>
+          <button class="submit" type="submit">Send Message</button>
+          <div class="success" id="formSuccess" role="status" style="margin-top:16px">
+            <div class="big">Thank you — message received.</div>
+            <p>Your note is on its way to Magnolia Bennett at Bold City Realty Group. Prefer to talk now? Call <a href="tel:+18502648183">(850) 264-8183</a>.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </div>
+</div>
+
+<div class="wrap">
+  <footer>
+    <div class="fname">Magnolia Bennett</div>
+    <div class="ffirm">Bold City Realty Group</div>
+    <div class="flinks">
+      <a href="tel:+18502648183">(850) 264-8183</a>
+      <a href="mailto:magnolia@boldcityrealtygroup.com">magnolia@boldcityrealtygroup.com</a>
+    </div>
+    <div class="faddr">1845 East-West Pkwy, Fleming Island, FL 32003-6405 · Serving Fleming Island &amp; Jacksonville</div>
+  </footer>
+</div>
+
+<div class="ribbon">Preview concept — not the business's official site</div>
+
+<script>
+  document.getElementById('contactForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var form = e.target;
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    document.getElementById('formSuccess').classList.add('show');
+    form.querySelector('.submit').textContent = 'Message Sent ✓';
+  });
+</script>
+</body>
+</html>
