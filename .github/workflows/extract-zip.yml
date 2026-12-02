@@ -1,0 +1,49 @@
+name: Extract preview sites zip
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract zip and normalize layout
+        run: |
+          set -e
+          unzip -l preview-sites-all.zip
+          unzip -o preview-sites-all.zip
+          echo "--- after unzip ---"
+          ls -la
+          find . -maxdepth 3 -type d -not -path './.git*' | sort
+          topdirs=$(find . -maxdepth 1 -mindepth 1 -type d ! -name '.git' ! -name '.github' | wc -l)
+          if [ "$topdirs" = "1" ]; then
+            only=$(find . -maxdepth 1 -mindepth 1 -type d ! -name '.git' ! -name '.github')
+            if ls "$only"/*/index.html >/dev/null 2>&1; then
+              echo "Lifting contents of single wrapper folder: $only"
+              shopt -s dotglob nullglob
+              mv "$only"/* .
+              rmdir "$only"
+            fi
+          fi
+          if [ ! -f .nojekyll ]; then
+            echo "Creating missing .nojekyll"
+            touch .nojekyll
+          fi
+          echo "--- final layout ---"
+          ls -la
+          find . -maxdepth 2 -type d -not -path './.git*' | sort
+          ls */index.html
+      - name: Commit extracted files
+        run: |
+          rm -f preview-sites-all.zip
+          rm -rf .github
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Extract preview-sites-all.zip contents" || echo "Nothing to commit"
+          git push
