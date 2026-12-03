@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clay County Towing and Recovery — Middleburg, FL</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Trebuchet MS',Arial,sans-serif;background:#f4f4f2;color:#222;line-height:1.6}
+  .banner{background:#1a1a1a;color:#ffd400;text-align:center;padding:9px 14px;font-weight:700;font-size:14px}
+  .hazard{height:14px;background:repeating-linear-gradient(45deg,#ffd400 0 22px,#1a1a1a 22px 44px)}
+  header{background:#1a1a1a;color:#fff;padding:56px 20px 46px;text-align:center}
+  header h1{font-size:44px;line-height:1.08;text-transform:uppercase}
+  header h1 span{color:#ffd400}
+  header p{font-size:18px;color:#cfcfcf;margin-top:10px}
+  .cta-row{margin-top:26px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:14px 28px;font-weight:800;text-decoration:none;font-size:16px}
+  .btn-call{background:#ffd400;color:#1a1a1a}
+  .btn-mail{border:2px solid #ffd400;color:#ffd400}
+  main{max-width:900px;margin:0 auto;padding:34px 20px}
+  .stripes{background:#fff;border-left:10px solid #ffd400;padding:26px;margin-bottom:20px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+  h2{font-size:23px;text-transform:uppercase;margin-bottom:10px}
+  .contact p{margin:8px 0;font-size:17px}
+  .contact a{color:#8a6d00;font-weight:700}
+  form label{display:block;font-weight:700;margin:12px 0 4px}
+  form input,form textarea{width:100%;padding:11px;border:2px solid #bbb;font-size:15px;font-family:inherit}
+  form button{background:#1a1a1a;color:#ffd400;border:none;padding:13px 28px;font-size:16px;font-weight:800;cursor:pointer;margin-top:16px;text-transform:uppercase}
+  .success{display:none;background:#fff8d6;border:2px solid #ffd400;padding:15px;margin-top:16px;font-weight:700}
+  .reviews{border:2px dashed #aaa;color:#777;text-align:center;padding:22px}
+  footer{background:#1a1a1a;color:#bbb;text-align:center;padding:26px 16px}
+  footer a{color:#ffd400}
+  @media(max-width:600px){header h1{font-size:30px}}
+</style>
+</head>
+<body>
+<div class="banner">Preview concept — not the business's official site</div>
+<div class="hazard"></div>
+<header>
+  <h1>Clay County <span>Towing &amp; Recovery</span></h1>
+  <p>Towing and recovery services in Middleburg and Clay County, Florida</p>
+  <div class="cta-row">
+    <a class="btn btn-call" href="tel:+19044136364">Call (904) 413-6364</a>
+    <a class="btn btn-mail" href="mailto:NCRS0725@GMAIL.COM">Email Us</a>
+  </div>
+</header>
+<div class="hazard"></div>
+<main>
+  <div class="stripes">
+    <h2>What we do</h2>
+    <p>Clay County Towing and Recovery provides towing and recovery services for drivers in Middleburg and across Clay County. Stuck, broken down, or in an accident — call and we'll get you moving.</p>
+  </div>
+  <div class="stripes contact">
+    <h2>Contact</h2>
+    <p><strong>Address:</strong> 2864 Blanding Blvd, Middleburg, FL 32068</p>
+    <p><strong>Phone:</strong> <a href="tel:+19044136364">(904) 413-6364</a></p>
+    <p><strong>Email:</strong> <a href="mailto:NCRS0725@GMAIL.COM">NCRS0725@GMAIL.COM</a></p>
+  </div>
+  <div class="stripes">
+    <h2>Request a tow</h2>
+    <form onsubmit="event.preventDefault();document.getElementById('ok').style.display='block';this.reset();">
+      <label for="n5">Your name</label>
+      <input id="n5" type="text" required>
+      <label for="p5">Phone</label>
+      <input id="p5" type="tel" required>
+      <label for="m5">Location &amp; vehicle details</label>
+      <textarea id="m5" rows="4" required></textarea>
+      <button type="submit">Send request</button>
+    </form>
+    <div class="success" id="ok">Thank you — your request is noted. If you need help right now, please call (904) 413-6364. (Preview form — messages aren't sent yet.)</div>
+  </div>
+  <div class="stripes">
+    <h2>Reviews</h2>
+    <div class="reviews">Customer reviews will appear here once the site goes live.</div>
+  </div>
+</main>
+<footer>
+  <p>Clay County Towing and Recovery — 2864 Blanding Blvd, Middleburg, FL 32068</p>
+  <p><a href="tel:+19044136364">(904) 413-6364</a> · <a href="mailto:NCRS0725@GMAIL.COM">NCRS0725@GMAIL.COM</a></p>
+  <p style="margin-top:10px;font-size:13px;opacity:.8">Preview concept — not the business's official site</p>
+</footer>
+</body>
+</html>

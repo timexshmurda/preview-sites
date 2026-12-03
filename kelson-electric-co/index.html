@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kelson Electric Co. | Pensacola, FL</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Trebuchet MS', Verdana, sans-serif; color: #1a1a1a; background: #fffbe6; line-height: 1.6; }
+  .preview { background: #111; color: #ffd400; text-align: center; padding: 10px 16px; font-size: 14px; font-weight: bold; letter-spacing: 1px; }
+  header { background: #ffd400; padding: 54px 20px 46px; text-align: center; border-bottom: 8px solid #111; }
+  header h1 { font-size: 46px; text-transform: uppercase; letter-spacing: 2px; }
+  header p { font-size: 19px; margin-top: 8px; font-weight: bold; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 40px 0; }
+  h2 { font-size: 27px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 20px; border-left: 8px solid #ffd400; padding-left: 12px; }
+  .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .card { background: #111; color: #fff; padding: 22px; }
+  .card h3 { color: #ffd400; margin-bottom: 8px; font-size: 19px; }
+  .card p { color: #d8d8d8; }
+  .contact-strip { background: #111; color: #fff; padding: 30px 20px; text-align: center; }
+  .contact-strip a { color: #ffd400; font-size: 22px; font-weight: bold; text-decoration: none; display: block; margin: 4px 0; }
+  form { background: #fff; border: 3px solid #111; padding: 26px; }
+  label { display: block; margin: 12px 0 4px; font-weight: bold; }
+  input, textarea { width: 100%; padding: 11px; border: 2px solid #111; font-family: inherit; font-size: 16px; }
+  button { background: #ffd400; color: #111; border: 2px solid #111; padding: 13px 32px; font-size: 17px; font-weight: bold; margin-top: 16px; cursor: pointer; font-family: inherit; }
+  #form-success { display: none; background: #e6f7d4; border: 2px solid #4c9a2a; color: #2c5a17; padding: 14px; margin-top: 16px; }
+  .reviews { text-align: center; color: #8a7d2e; font-style: italic; padding: 24px 20px; }
+  footer { background: #111; color: #ffd400; text-align: center; padding: 26px 16px; font-size: 14px; line-height: 1.8; }
+  footer a { color: #fff; }
+  @media (max-width: 640px) { .services { grid-template-columns: 1fr; } header h1 { font-size: 30px; } }
+</style>
+</head>
+<body>
+<div class="preview">Preview concept — not the business's official site</div>
+<header>
+  <h1>Kelson Electric Co.</h1>
+  <p>Electrical contractors &middot; Pensacola, Florida</p>
+</header>
+<div class="wrap">
+  <section>
+    <h2>Electrical Services</h2>
+    <div class="services">
+      <div class="card"><h3>Repairs</h3><p>Electrical troubleshooting and repairs for homes and businesses.</p></div>
+      <div class="card"><h3>Installations</h3><p>New wiring, panels, outlets and fixtures, installed right.</p></div>
+      <div class="card"><h3>Upgrades</h3><p>Electrical upgrades to keep your property safe and up to date.</p></div>
+    </div>
+  </section>
+  <section>
+    <h2>Request a Quote</h2>
+    <form onsubmit="event.preventDefault(); document.getElementById('form-success').style.display='block'; this.reset();">
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" required>
+      <label for="phone">Phone</label>
+      <input id="phone" name="phone" type="tel">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+      <label for="msg">What do you need done?</label>
+      <textarea id="msg" name="message" rows="4" required></textarea>
+      <button type="submit">Send Request</button>
+      <div id="form-success">Thank you — your request has been received. We will be in touch soon.</div>
+    </form>
+  </section>
+</div>
+<div class="reviews">Customer reviews will appear here.</div>
+<div class="contact-strip">
+  <p>906 W Main St, Pensacola, FL 32502</p>
+  <a href="tel:+18504341134">(850) 434-1134</a>
+  <a href="mailto:kec@kelsonelectric.com">kec@kelsonelectric.com</a>
+</div>
+<footer>
+  Preview concept — not the business's official site<br>
+  Kelson Electric Co. &middot; 906 W Main St, Pensacola, FL 32502
+</footer>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Walton's Trucking LLC — Fort Walton Beach, FL</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Georgia,serif;background:#fbf7f1;color:#33261f;line-height:1.7}
+  .banner{background:#6e1f2a;color:#f3d9c8;text-align:center;padding:10px 16px;font-family:Arial,sans-serif;font-size:14px;font-weight:700}
+  .topbar{background:#6e1f2a;color:#f3d9c8;text-align:center;padding:8px;font-family:Arial,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase}
+  header{text-align:center;padding:58px 20px 44px;background:#fbf7f1}
+  header h1{font-size:50px;color:#6e1f2a;line-height:1.1}
+  header .sub{font-style:italic;font-size:20px;color:#6b4a3a;margin-top:10px}
+  .rule{width:120px;height:3px;background:#c9a227;margin:24px auto}
+  .cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+  .btn{display:inline-block;padding:13px 28px;font-weight:700;text-decoration:none;font-size:15px}
+  .btn-call{background:#6e1f2a;color:#fff}
+  .btn-mail{border:2px solid #6e1f2a;color:#6e1f2a}
+  main{max-width:860px;margin:0 auto;padding:30px 20px 40px}
+  .panel{background:#fff;border:1px solid #e5d9c5;padding:30px;margin-bottom:22px}
+  .panel.alt{background:#f3ead9}
+  h2{font-size:26px;color:#6e1f2a;margin-bottom:12px}
+  .facts{display:grid;grid-template-columns:1fr 1fr;gap:0 30px}
+  .facts div{padding:10px 0;border-bottom:1px solid #e5d9c5}
+  .facts strong{font-family:Arial,sans-serif;font-size:13px;text-transform:uppercase;letter-spacing:1px;color:#8a6d4a;display:block}
+  .facts span{font-size:17px}
+  .contact p{margin:8px 0;font-size:17px}
+  .contact a{color:#6e1f2a;font-weight:700}
+  form label{display:block;font-family:Arial,sans-serif;font-weight:700;font-size:14px;margin:13px 0 4px}
+  form input,form textarea{width:100%;padding:11px;border:1px solid #d8c8a8;font-size:15px;font-family:Georgia,serif;background:#fff}
+  form button{background:#6e1f2a;color:#fff;border:none;padding:13px 30px;font-size:15px;font-weight:700;cursor:pointer;margin-top:16px;font-family:Arial,sans-serif}
+  .success{display:none;background:#f3ead9;border:2px solid #c9a227;padding:15px;margin-top:16px;font-family:Arial,sans-serif;font-weight:700}
+  .reviews{border:1px dashed #c9a227;color:#8a6d4a;text-align:center;padding:22px;font-style:italic}
+  footer{background:#33261f;color:#d8c9a8;text-align:center;padding:28px 16px;font-family:Arial,sans-serif;font-size:14px}
+  footer a{color:#f3d9c8}
+  @media(max-width:640px){.facts{grid-template-columns:1fr}header h1{font-size:36px}}
+</style>
+</head>
+<body>
+<div class="banner">Preview concept — not the business's official site</div>
+<div class="topbar">Fort Walton Beach &bull; Florida</div>
+<header>
+  <h1>Walton's Trucking LLC</h1>
+  <div class="rule"></div>
+  <p class="sub">General freight trucking — interstate, authorized for hire.</p>
+  <div class="cta-row" style="margin-top:26px">
+    <a class="btn btn-call" href="tel:+14235714610">Call (423) 571-4610</a>
+    <a class="btn btn-mail" href="mailto:waltonstrucking@gmail.com">Email Us</a>
+  </div>
+</header>
+<main>
+  <div class="panel alt">
+    <h2>What we haul</h2>
+    <p>Walton's Trucking LLC is an interstate freight carrier based in Fort Walton Beach, Florida, hauling general freight. Authorized for hire — call or email for a quote on your load.</p>
+    <div class="facts" style="margin-top:16px">
+      <div><strong>Service</strong><span>General freight</span></div>
+      <div><strong>Coverage</strong><span>Interstate</span></div>
+      <div><strong>Authority</strong><span>Authorized for hire</span></div>
+      <div><strong>Base</strong><span>Fort Walton Beach, FL</span></div>
+    </div>
+  </div>
+  <div class="panel contact">
+    <h2>Contact</h2>
+    <p><strong>Address:</strong> 102 Pinewood Ter, Fort Walton Beach, FL 32548</p>
+    <p><strong>Phone:</strong> <a href="tel:+14235714610">(423) 571-4610</a></p>
+    <p><strong>Email:</strong> <a href="mailto:waltonstrucking@gmail.com">waltonstrucking@gmail.com</a></p>
+  </div>
+  <div class="panel">
+    <h2>Request a quote</h2>
+    <form onsubmit="event.preventDefault();document.getElementById('ok').style.display='block';this.reset();">
+      <label for="n10">Your name</label>
+      <input id="n10" type="text" required>
+      <label for="p10">Phone or email</label>
+      <input id="p10" type="text" required>
+      <label for="m10">Load details — pickup, destination, freight</label>
+      <textarea id="m10" rows="4" required></textarea>
+      <button type="submit">Request a quote</button>
+    </form>
+    <div class="success" id="ok">Thank you — your request is noted. For the fastest reply, please call or email us at the contacts above. (Preview form — messages aren't sent yet.)</div>
+  </div>
+  <div class="panel">
+    <h2>Reviews</h2>
+    <div class="reviews">Customer reviews will appear here once the site goes live.</div>
+  </div>
+</main>
+<footer>
+  <p>Walton's Trucking LLC — 102 Pinewood Ter, Fort Walton Beach, FL 32548</p>
+  <p><a href="tel:+14235714610">(423) 571-4610</a> · <a href="mailto:waltonstrucking@gmail.com">waltonstrucking@gmail.com</a></p>
+  <p style="margin-top:10px;font-size:13px;opacity:.8">Preview concept — not the business's official site</p>
+</footer>
+</body>
+</html>

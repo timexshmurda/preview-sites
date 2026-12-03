@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Countryman Landworks LLC — Milton, FL</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Courier New',monospace;background:#efe8d8;color:#3a2f22;line-height:1.65}
+  .banner{background:#5b4632;color:#efe8d8;text-align:center;padding:10px 16px;font-size:14px;font-weight:700}
+  header{background:linear-gradient(135deg,#6b4a2f,#8a6a44);color:#fff8ea;text-align:center;padding:64px 20px 54px}
+  header .tag{letter-spacing:4px;text-transform:uppercase;font-size:13px;color:#e8d9b0}
+  header h1{font-family:Georgia,serif;font-size:52px;margin:12px 0}
+  header p{font-size:19px;font-family:Georgia,serif;font-style:italic}
+  .cta-row{margin-top:26px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+  .btn{display:inline-block;padding:13px 26px;font-weight:700;text-decoration:none;font-size:15px;border-radius:4px}
+  .btn-call{background:#fff8ea;color:#5b4632}
+  .btn-mail{border:2px solid #fff8ea;color:#fff8ea}
+  main{max-width:920px;margin:0 auto;padding:36px 20px}
+  .intro{text-align:center;max-width:640px;margin:0 auto 30px;font-family:Georgia,serif;font-size:19px}
+  .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:24px}
+  .tile{background:#fffdf4;border:2px solid #cbb98f;border-radius:4px;padding:24px;text-align:center}
+  .tile .icon{font-size:34px}
+  .tile h3{font-family:Georgia,serif;font-size:20px;margin:10px 0 6px;color:#5b4632}
+  .tile p{font-size:15px;font-family:Arial,sans-serif}
+  section{background:#fffdf4;border:2px solid #cbb98f;border-radius:4px;padding:28px;margin-bottom:22px}
+  h2{font-family:Georgia,serif;font-size:26px;color:#5b4632;margin-bottom:12px}
+  .contact p{margin:8px 0;font-size:16px;font-family:Arial,sans-serif}
+  .contact a{color:#6b4a2f;font-weight:700}
+  form label{display:block;font-family:Arial,sans-serif;font-weight:700;font-size:14px;margin:13px 0 4px}
+  form input,form textarea{width:100%;padding:11px;border:1px solid #cbb98f;font-size:15px;font-family:Arial,sans-serif;background:#fff}
+  form button{background:#5b4632;color:#fff8ea;border:none;padding:13px 28px;font-size:15px;font-weight:700;cursor:pointer;margin-top:16px;font-family:Arial,sans-serif}
+  .success{display:none;background:#eef0dc;border:2px solid #7a8a4a;padding:15px;margin-top:16px;font-family:Arial,sans-serif;font-weight:700}
+  .reviews{border:2px dashed #cbb98f;color:#8a7a5a;text-align:center;padding:22px;font-family:Arial,sans-serif}
+  footer{background:#3a2f22;color:#d8c9a8;text-align:center;padding:28px 16px;font-family:Arial,sans-serif;font-size:14px}
+  footer a{color:#e8d9b0}
+  @media(max-width:700px){.tiles{grid-template-columns:1fr}header h1{font-size:36px}}
+</style>
+</head>
+<body>
+<div class="banner">Preview concept — not the business's official site</div>
+<header>
+  <div class="tag">Milton, Florida</div>
+  <h1>Countryman Landworks LLC</h1>
+  <p>Land clearing, excavation &amp; hauling</p>
+  <div class="cta-row">
+    <a class="btn btn-call" href="tel:+18505541572">Call (850) 554-1572</a>
+    <a class="btn btn-mail" href="mailto:BCOUNTRYMAN42@AOL.COM">Email Us</a>
+  </div>
+</header>
+<main>
+  <p class="intro">Countryman Landworks LLC works the land in Milton, Florida — clearing, digging and hauling for homes, farms and job sites.</p>
+  <div class="tiles">
+    <div class="tile"><div class="icon">&#127795;</div><h3>Land Clearing</h3><p>Clearing land for building, farming and new projects.</p></div>
+    <div class="tile"><div class="icon">&#9937;</div><h3>Excavation</h3><p>Excavation work for foundations, drainage and grading.</p></div>
+    <div class="tile"><div class="icon">&#128666;</div><h3>Hauling</h3><p>Hauling dirt, debris and materials where they need to go.</p></div>
+  </div>
+  <section class="contact">
+    <h2>Contact</h2>
+    <p><strong>Address:</strong> 7896 Countryman Ln, Milton, FL 32571</p>
+    <p><strong>Phone:</strong> <a href="tel:+18505541572">(850) 554-1572</a></p>
+    <p><strong>Email:</strong> <a href="mailto:BCOUNTRYMAN42@AOL.COM">BCOUNTRYMAN42@AOL.COM</a></p>
+  </section>
+  <section>
+    <h2>Get a quote</h2>
+    <form onsubmit="event.preventDefault();document.getElementById('ok').style.display='block';this.reset();">
+      <label for="n7">Your name</label>
+      <input id="n7" type="text" required>
+      <label for="p7">Phone</label>
+      <input id="p7" type="tel" required>
+      <label for="m7">Describe your project</label>
+      <textarea id="m7" rows="4" required></textarea>
+      <button type="submit">Request a quote</button>
+    </form>
+    <div class="success" id="ok">Thank you — your request is noted. For the fastest reply, please call or email us at the contacts above. (Preview form — messages aren't sent yet.)</div>
+  </section>
+  <section>
+    <h2>Reviews</h2>
+    <div class="reviews">Customer reviews will appear here once the site goes live.</div>
+  </section>
+</main>
+<footer>
+  <p>Countryman Landworks LLC — 7896 Countryman Ln, Milton, FL 32571</p>
+  <p><a href="tel:+18505541572">(850) 554-1572</a> · <a href="mailto:BCOUNTRYMAN42@AOL.COM">BCOUNTRYMAN42@AOL.COM</a></p>
+  <p style="margin-top:10px;font-size:13px;opacity:.8">Preview concept — not the business's official site</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Susy Chavez — Real Estate Agent in Fort Lauderdale, FL</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI', Arial, sans-serif;color:#2b2b2b;background:#ff7a59;line-height:1.6}
+.notice{background:#fff3cd;color:#664d03;text-align:center;padding:10px 16px;font-size:14px;font-weight:700;border-bottom:2px solid #ffda6a}
+header{padding:48px 20px}
+header p.tag{font-size:18px;opacity:.85}
+h1{font-family:'Segoe UI', Arial, sans-serif;color:#22223b;margin:8px 0}
+main{padding:24px 16px 48px}
+.card{background:#fff7f2;padding:28px;border-radius:12px;max-width:820px;margin:0 auto 20px;box-shadow:0 4px 18px rgba(0,0,0,.12)}
+h2{font-family:'Segoe UI', Arial, sans-serif;color:#22223b;margin-bottom:12px;font-size:26px}
+ul{list-style:none}
+ul li{padding:6px 0;border-bottom:1px solid #eee}
+ul li:last-child{border-bottom:none}
+a{color:#22223b}
+.btn{display:inline-block;background:#22223b;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-weight:700;margin:6px 8px 6px 0}
+.btn.light{background:#fff;color:#2b2b2b;border:2px solid #22223b}
+form label{display:block;margin:12px 0 4px;font-weight:700}
+form input,form textarea,form select{width:100%;padding:10px;border:1px solid #bbb;border-radius:6px;font-size:16px}
+form button{background:#22223b;color:#fff;border:none;padding:12px 26px;border-radius:8px;font-size:17px;font-weight:700;cursor:pointer;margin-top:14px}
+.success{display:none;background:#d1e7dd;color:#0f5132;padding:14px;border-radius:8px;margin-top:14px;font-weight:700}
+footer{text-align:center;padding:26px 16px;color:#fff;font-size:14px}
+footer.dark{color:#2b2b2b}
+.reviews{font-style:italic;color:#666}
+</style>
+</head>
+<body>
+<div class="notice">Preview concept &mdash; not the business&rsquo;s official site</div>
+<header>
+<p class="tag">Real Estate Agent &middot; Fort Lauderdale, Florida</p>
+<h1>Susy Chavez</h1>
+<p class="tag">Helping buyers and sellers across Fort Lauderdale and South Florida.</p>
+</header>
+<main>
+<section class="card">
+<h2>Contact</h2>
+<p><strong>Address:</strong> 1200 E Las Olas Blvd Ste 102, Fort Lauderdale, FL 33301</p>
+<p><strong>Phone:</strong> <a href="tel:+13057419044">(305) 741-9044</a></p>
+<p><strong>Email:</strong> <a href="mailto:schavezrealtor@gmail.com">schavezrealtor@gmail.com</a></p>
+<p style="margin-top:14px"><a class="btn" href="tel:+13057419044">Call (305) 741-9044</a> <a class="btn light" href="mailto:schavezrealtor@gmail.com">Email Susy</a></p>
+</section>
+<section class="card">
+<h2>How I can help</h2>
+<ul><li>Home buying</li><li>Home selling</li><li>Condos & townhomes</li><li>Relocation help</li><li>Local market guidance</li></ul>
+</section>
+<section class="card">
+<h2>Ask about buying or selling</h2>
+<form id="qform">
+<label for="fname">Your name</label>
+<input id="fname" name="name" required>
+<label for="femail">Your email</label>
+<input id="femail" name="email" type="email" required>
+<label for="fmsg">What are you looking for?</label>
+<textarea id="fmsg" name="message" rows="4" required></textarea>
+<button type="submit">Send request</button>
+</form>
+<div class="success" id="ok">Thanks &mdash; your request has been noted on this page. Susy will be in touch soon.</div>
+</section>
+<section class="card">
+<h2>Client reviews</h2>
+<p class="reviews">Client reviews will appear here.</p>
+</section>
+</main>
+<footer class="">
+<p>Preview concept &mdash; not the business&rsquo;s official site</p>
+<p>Susy Chavez &middot; Real Estate Agent &middot; Fort Lauderdale, FL</p>
+</footer>
+<script>
+document.getElementById('qform').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block';this.reset();});
+</script>
+</body>
+</html>

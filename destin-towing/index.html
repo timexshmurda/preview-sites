@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Destin Towing LLC — Destin, FL</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Verdana,Geneva,sans-serif;background:#eaf3f8;color:#16324a;line-height:1.6}
+  .banner{background:#c8102e;color:#fff;text-align:center;padding:10px 14px;font-weight:700;font-size:14px}
+  header{background:linear-gradient(180deg,#0b4f7a,#0a7ab5);color:#fff;text-align:center;padding:60px 20px 52px}
+  header .wave{font-size:15px;letter-spacing:3px;text-transform:uppercase;opacity:.85}
+  header h1{font-size:48px;margin:10px 0 4px}
+  header h1 span{color:#ffd166}
+  header p{font-size:19px}
+  .bigcall{display:inline-block;margin-top:26px;background:#c8102e;color:#fff;font-size:24px;font-weight:800;text-decoration:none;padding:16px 34px;border-radius:10px;box-shadow:0 6px 0 #8f0b20}
+  .mail-link{display:block;margin-top:16px;color:#ffd166;font-weight:700;font-size:17px}
+  main{max-width:860px;margin:0 auto;padding:36px 20px}
+  section{background:#fff;border-radius:6px;padding:28px;margin-bottom:20px;box-shadow:0 2px 10px rgba(11,79,122,.12)}
+  h2{color:#0b4f7a;font-size:23px;margin-bottom:10px;border-bottom:3px solid #ffd166;padding-bottom:8px}
+  .services{list-style:none;margin-top:6px}
+  .services li{padding:9px 0;border-bottom:1px solid #dce9f0;font-size:17px}
+  .services li:before{content:"\25B8  ";color:#c8102e}
+  .contact p{margin:8px 0;font-size:17px}
+  .contact a{color:#0b4f7a;font-weight:700}
+  form label{display:block;font-weight:700;margin:12px 0 4px}
+  form input,form textarea{width:100%;padding:11px;border:2px solid #b7d3e2;border-radius:6px;font-size:15px;font-family:inherit}
+  form button{background:#0b4f7a;color:#fff;border:none;padding:13px 28px;border-radius:6px;font-size:16px;font-weight:700;cursor:pointer;margin-top:16px}
+  .success{display:none;background:#e2f3e2;border:2px solid #2e7d32;color:#1b4d1e;padding:15px;border-radius:6px;margin-top:16px;font-weight:700}
+  .reviews{border:2px dashed #b7d3e2;color:#5b7a8c;text-align:center;padding:22px;border-radius:6px}
+  footer{background:#0b4f7a;color:#cfe6f2;text-align:center;padding:26px 16px}
+  footer a{color:#ffd166}
+  @media(max-width:600px){header h1{font-size:33px}.bigcall{font-size:19px}}
+</style>
+</head>
+<body>
+<div class="banner">Preview concept — not the business's official site</div>
+<header>
+  <div class="wave">Destin, Florida</div>
+  <h1>Destin <span>Towing</span> LLC</h1>
+  <p>Need a tow in Destin? Call now.</p>
+  <a class="bigcall" href="tel:+18507371738">CALL (850) 737-1738</a>
+  <a class="mail-link" href="mailto:destintowing@gmail.com">destintowing@gmail.com</a>
+</header>
+<main>
+  <section>
+    <h2>Our services</h2>
+    <ul class="services">
+      <li>Towing services in Destin, Florida</li>
+      <li>Vehicle transport</li>
+      <li>Roadside help — call for assistance</li>
+    </ul>
+  </section>
+  <section class="contact">
+    <h2>Contact</h2>
+    <p><strong>Address:</strong> 112 Mountain Dr, Destin, FL 32541</p>
+    <p><strong>Phone:</strong> <a href="tel:+18507371738">(850) 737-1738</a></p>
+    <p><strong>Email:</strong> <a href="mailto:destintowing@gmail.com">destintowing@gmail.com</a></p>
+  </section>
+  <section>
+    <h2>Request a tow</h2>
+    <form onsubmit="event.preventDefault();document.getElementById('ok').style.display='block';this.reset();">
+      <label for="n4">Your name</label>
+      <input id="n4" type="text" required>
+      <label for="p4">Phone</label>
+      <input id="p4" type="tel" required>
+      <label for="m4">Where are you, and what happened?</label>
+      <textarea id="m4" rows="4" required></textarea>
+      <button type="submit">Send request</button>
+    </form>
+    <div class="success" id="ok">Thank you — your request is noted. If you need help right now, please call (850) 737-1738. (Preview form — messages aren't sent yet.)</div>
+  </section>
+  <section>
+    <h2>Reviews</h2>
+    <div class="reviews">Customer reviews will appear here once the site goes live.</div>
+  </section>
+</main>
+<footer>
+  <p>Destin Towing LLC — 112 Mountain Dr, Destin, FL 32541</p>
+  <p><a href="tel:+18507371738">(850) 737-1738</a> · <a href="mailto:destintowing@gmail.com">destintowing@gmail.com</a></p>
+  <p style="margin-top:10px;font-size:13px;opacity:.85">Preview concept — not the business's official site</p>
+</footer>
+</body>
+</html>

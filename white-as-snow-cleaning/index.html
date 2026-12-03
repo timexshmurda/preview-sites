@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>White As Snow Cleaning &amp; More | Tallahassee, FL</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; color: #2d3748; background: #f0f7fa; line-height: 1.65; }
+  .preview { background: #2b6cb0; color: #fff; text-align: center; padding: 10px 16px; font-size: 14px; }
+  header { background: linear-gradient(180deg, #ebf8ff 0%, #f0f7fa 100%); padding: 58px 20px 46px; text-align: center; }
+  header h1 { font-size: 42px; font-weight: 300; color: #2b6cb0; letter-spacing: 1px; }
+  header h1 b { font-weight: 700; }
+  header p { color: #4a5568; font-size: 18px; margin-top: 10px; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 38px 0; }
+  h2 { color: #2b6cb0; font-size: 26px; font-weight: 600; margin-bottom: 18px; text-align: center; }
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .card { background: #fff; border-radius: 12px; padding: 26px; box-shadow: 0 2px 8px rgba(43,108,176,.12); }
+  .card h3 { color: #2b6cb0; margin-bottom: 8px; }
+  .area { background: #2b6cb0; color: #fff; border-radius: 12px; padding: 28px; text-align: center; }
+  .area h2 { color: #fff; }
+  .area p { font-size: 17px; }
+  .contact-btns { text-align: center; }
+  .contact-btns a { display: inline-block; background: #2b6cb0; color: #fff; text-decoration: none; padding: 14px 28px; border-radius: 999px; font-size: 18px; margin: 6px; }
+  .contact-btns a.alt { background: #fff; color: #2b6cb0; border: 2px solid #2b6cb0; }
+  form { background: #fff; border-radius: 12px; padding: 26px; box-shadow: 0 2px 8px rgba(43,108,176,.12); }
+  label { display: block; margin: 12px 0 4px; font-weight: 600; }
+  input, textarea { width: 100%; padding: 11px; border: 1px solid #bee3f8; border-radius: 8px; font-family: inherit; font-size: 16px; }
+  button { background: #2b6cb0; color: #fff; border: none; padding: 13px 30px; border-radius: 999px; font-size: 17px; margin-top: 16px; cursor: pointer; font-family: inherit; }
+  #form-success { display: none; background: #ebf8ff; border: 1px solid #90cdf4; color: #2b6cb0; padding: 14px; border-radius: 8px; margin-top: 16px; }
+  .reviews { text-align: center; color: #718096; font-style: italic; padding: 24px 20px; }
+  footer { background: #2b6cb0; color: #bee3f8; text-align: center; padding: 26px 16px; font-size: 14px; line-height: 1.8; }
+  footer a { color: #fff; }
+  @media (max-width: 600px) { .cards { grid-template-columns: 1fr; } header h1 { font-size: 29px; } }
+</style>
+</head>
+<body>
+<div class="preview">Preview concept — not the business's official site</div>
+<header>
+  <h1>White As Snow <b>Cleaning &amp; More</b></h1>
+  <p>Cleanliness counts — every time, everywhere.</p>
+</header>
+<div class="wrap">
+  <section>
+    <h2>Cleaning Services</h2>
+    <div class="cards">
+      <div class="card"><h3>Residential Cleaning</h3><p>Cleaning for your home — from routine cleanups to the truly unexpected messes.</p></div>
+      <div class="card"><h3>Commercial Cleaning</h3><p>Cleaning for offices and businesses in the Tallahassee area.</p></div>
+    </div>
+  </section>
+  <section class="area">
+    <h2>Serving Leon County &amp; Surrounding Areas</h2>
+    <p>A locally owned and operated cleaning company in North Florida.</p>
+  </section>
+  <section>
+    <h2>Book Your Clean</h2>
+    <div class="contact-btns">
+      <a href="tel:+18508662031">Call 850-866-2031</a>
+      <a class="alt" href="mailto:whiteassnowcleaningandmore@gmail.com">Email Us</a>
+    </div>
+  </section>
+  <section>
+    <h2>Send Us a Message</h2>
+    <form onsubmit="event.preventDefault(); document.getElementById('form-success').style.display='block'; this.reset();">
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" required>
+      <label for="phone">Phone</label>
+      <input id="phone" name="phone" type="tel">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+      <label for="msg">What needs cleaning?</label>
+      <textarea id="msg" name="message" rows="4" required></textarea>
+      <button type="submit">Send Message</button>
+      <div id="form-success">Thank you — your message has been received. We will be in touch soon.</div>
+    </form>
+  </section>
+</div>
+<div class="reviews">Customer reviews will appear here.</div>
+<footer>
+  Preview concept — not the business's official site<br>
+  White As Snow Cleaning &amp; More &middot; 1563 Capital Circle SE Ste 230, Tallahassee, FL 32301<br>
+  Phone <a href="tel:+18508662031">850-866-2031</a> &middot; Email <a href="mailto:whiteassnowcleaningandmore@gmail.com">whiteassnowcleaningandmore@gmail.com</a>
+</footer>
+</body>
+</html>

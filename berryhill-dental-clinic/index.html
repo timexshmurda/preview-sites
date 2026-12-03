@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Berryhill Dental Clinic — Milton, FL</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',Arial,sans-serif;background:#f4f8f8;color:#1d3a3a;line-height:1.6}
+  .banner{background:#0f766e;color:#fff;text-align:center;padding:10px 16px;font-size:14px;font-weight:700}
+  header{background:linear-gradient(135deg,#0f766e,#14b8a6);color:#fff;padding:64px 20px 52px;text-align:center}
+  header .tag{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:6px 16px;font-size:13px;letter-spacing:2px;text-transform:uppercase}
+  header h1{font-size:52px;margin:16px 0 8px;letter-spacing:-1px}
+  header p{font-size:19px;opacity:.95;max-width:640px;margin:0 auto}
+  .cta-row{margin-top:26px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:13px 28px;font-weight:700;text-decoration:none;font-size:16px;border-radius:999px}
+  .btn-call{background:#fff;color:#0f766e}
+  .btn-mail{background:#134e4a;color:#fff;border:2px solid #fff}
+  main{max-width:960px;margin:0 auto;padding:40px 20px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:22px}
+  .card{background:#fff;border-radius:16px;padding:28px;box-shadow:0 3px 14px rgba(15,118,110,.10)}
+  .card h2{font-size:24px;color:#0f766e;margin-bottom:12px}
+  .card ul{list-style:none}
+  .card li{padding:9px 0;border-bottom:1px solid #e2e8e8;font-size:16px}
+  .card li:last-child{border-bottom:none}
+  .card li::before{content:"✓ ";color:#14b8a6;font-weight:700}
+  .wide{background:#134e4a;color:#e6fffa;border-radius:16px;padding:30px;margin-bottom:22px}
+  .wide h2{color:#5eead4;font-size:24px;margin-bottom:10px}
+  .contact p{margin:8px 0;font-size:17px}
+  .contact a{color:#0f766e;font-weight:700}
+  form label{display:block;font-weight:700;font-size:14px;margin:13px 0 4px}
+  form input,form textarea{width:100%;padding:11px;border:2px solid #cbd5d1;border-radius:10px;font-size:15px;font-family:inherit}
+  form button{background:#0f766e;color:#fff;border:none;padding:13px 28px;border-radius:999px;font-size:16px;font-weight:700;cursor:pointer;margin-top:16px}
+  .success{display:none;background:#e8f5e0;border:2px solid #5a8a3a;color:#33521f;padding:15px;border-radius:12px;margin-top:16px;font-weight:700}
+  footer{background:#134e4a;color:#ccfbf1;text-align:center;padding:28px 16px;font-size:14px}
+  footer a{color:#ccfbf1}
+  @media(max-width:640px){header h1{font-size:36px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="banner">Preview concept — not the business's official site</div>
+<header>
+  <span class="tag">General Dentistry &bull; Milton, Florida</span>
+  <h1>Berryhill Dental Clinic</h1>
+  <p>General dental care for adults and children, with early-morning hours and a welcoming, accessible office.</p>
+  <div class="cta-row">
+    <a class="btn btn-call" href="tel:+18506232294">Call (850) 623-2294</a>
+    <a class="btn btn-mail" href="mailto:berryhilldentalinfo@gmail.com">Email Us</a>
+  </div>
+</header>
+<main>
+  <div class="grid">
+    <div class="card">
+      <h2>General dental care</h2>
+      <ul>
+        <li>Cleanings &amp; check-ups</li>
+        <li>General dentistry for adults</li>
+        <li>Care for children</li>
+        <li>Accepting new patients</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>Visit us</h2>
+      <p><strong>Address:</strong> 6780 Berryhill St, Milton, FL 32570</p>
+      <p style="margin-top:8px"><strong>Phone:</strong> <a href="tel:+18506232294" style="color:#0f766e;font-weight:700">(850) 623-2294</a></p>
+      <p style="margin-top:8px"><strong>Email:</strong> <a href="mailto:berryhilldentalinfo@gmail.com" style="color:#0f766e;font-weight:700">berryhilldentalinfo@gmail.com</a></p>
+      <p style="margin-top:8px">Dr. Hanna Ivalha, General Dentist</p>
+    </div>
+  </div>
+  <div class="wide">
+    <h2>Good to know</h2>
+    <p>Early-morning hours are available. The office is accessible, and care is offered in English and Russian. New patients are welcome — call or email to book an appointment.</p>
+  </div>
+  <div class="card contact">
+    <h2>Request an appointment</h2>
+    <form onsubmit="event.preventDefault();document.getElementById('ok').style.display='block';this.reset();">
+      <label for="n">Your name</label>
+      <input id="n" type="text" required>
+      <label for="p">Phone</label>
+      <input id="p" type="tel" required>
+      <label for="m">What do you need help with?</label>
+      <textarea id="m" rows="4"></textarea>
+      <button type="submit">Send Request</button>
+      <div class="success" id="ok">Thanks — your request has been noted. The office will be in touch to confirm a time.</div>
+    </form>
+  </div>
+</main>
+<footer>
+  <p>Berryhill Dental Clinic &bull; 6780 Berryhill St, Milton, FL 32570 &bull; <a href="tel:+18506232294">(850) 623-2294</a></p>
+  <p style="margin-top:8px">Preview concept — not the business's official site</p>
+</footer>
+</body>
+</html>

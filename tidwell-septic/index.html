@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tidwell Septic | Ocala, FL</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Verdana, Geneva, sans-serif; color: #2f2a22; background: #f5f1e8; line-height: 1.6; }
+  .preview { background: #4a6741; color: #fff; text-align: center; padding: 10px 16px; font-size: 14px; }
+  .hero { background: #4a6741; color: #fff; padding: 54px 20px; text-align: center; }
+  .hero h1 { font-size: 44px; letter-spacing: 1px; }
+  .hero p { color: #d9e6d2; font-size: 18px; margin-top: 10px; }
+  .wrap { max-width: 840px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 38px 0; }
+  h2 { color: #4a6741; font-size: 25px; margin-bottom: 18px; }
+  .services { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .card { background: #fff; border: 1px solid #d9d2c0; border-radius: 4px; padding: 22px; }
+  .card h3 { color: #4a6741; margin-bottom: 6px; }
+  .card p { color: #5c5648; }
+  .call { background: #fff; border: 2px solid #4a6741; padding: 28px; text-align: center; }
+  .call a { color: #4a6741; font-size: 24px; font-weight: bold; text-decoration: none; }
+  form { background: #fff; border: 1px solid #d9d2c0; border-radius: 4px; padding: 26px; }
+  label { display: block; margin: 12px 0 4px; font-weight: bold; }
+  input, textarea { width: 100%; padding: 11px; border: 1px solid #b8b09a; border-radius: 4px; font-family: inherit; font-size: 16px; }
+  button { background: #4a6741; color: #fff; border: none; padding: 13px 30px; font-size: 16px; margin-top: 16px; cursor: pointer; font-family: inherit; border-radius: 4px; }
+  #form-success { display: none; background: #eef5e9; border: 1px solid #7ba05b; color: #2f4a24; padding: 14px; border-radius: 4px; margin-top: 16px; }
+  .reviews { text-align: center; color: #8a8272; font-style: italic; padding: 24px 20px; }
+  footer { background: #2f2a22; color: #cfc8b8; text-align: center; padding: 26px 16px; font-size: 14px; line-height: 1.8; }
+  footer a { color: #a8c69f; }
+  @media (max-width: 600px) { .services { grid-template-columns: 1fr; } .hero h1 { font-size: 30px; } }
+</style>
+</head>
+<body>
+<div class="preview">Preview concept — not the business's official site</div>
+<div class="hero">
+  <h1>Tidwell Septic</h1>
+  <p>Lance W Tidwell Septic Inc &middot; Ocala, Florida</p>
+</div>
+<div class="wrap">
+  <section>
+    <h2>Septic Services</h2>
+    <div class="services">
+      <div class="card"><h3>Septic Pumping</h3><p>Septic tank pumping and service for homes in the Ocala area.</p></div>
+      <div class="card"><h3>Septic Care</h3><p>Straightforward septic service from a local company.</p></div>
+    </div>
+  </section>
+  <section class="call">
+    <h2>Call Us</h2>
+    <a href="tel:+13522099904">(352) 209-9904</a>
+    <p style="margin-top:10px;">5238 NW 65th St, Ocala, FL 34482</p>
+    <p>Email: <a href="mailto:TIDWELLSEPTIC@EMBARQMAIL.COM" style="color:#4a6741;">TIDWELLSEPTIC@EMBARQMAIL.COM</a></p>
+  </section>
+  <section>
+    <h2>Request Service</h2>
+    <form onsubmit="event.preventDefault(); document.getElementById('form-success').style.display='block'; this.reset();">
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" required>
+      <label for="phone">Phone</label>
+      <input id="phone" name="phone" type="tel">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+      <label for="msg">What do you need?</label>
+      <textarea id="msg" name="message" rows="4" required></textarea>
+      <button type="submit">Send Request</button>
+      <div id="form-success">Thank you — your request has been received. We will be in touch soon.</div>
+    </form>
+  </section>
+</div>
+<div class="reviews">Customer reviews will appear here.</div>
+<footer>
+  Preview concept — not the business's official site<br>
+  Tidwell Septic (Lance W Tidwell Septic Inc) &middot; 5238 NW 65th St, Ocala, FL 34482
+</footer>
+</body>
+</html>

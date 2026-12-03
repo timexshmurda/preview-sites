@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Richey Team — Preview Concept</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: 'Arial Black', Arial, sans-serif; background: #ffffff; color: #111827; text-transform:uppercase;letter-spacing:.02em; }
+  .notice { background: #111827; color: #f9fafb; text-align: center; padding: 10px 16px; font-size: 14px; }
+  header { background: #b91c1c; color: #fff; padding: 48px 20px; text-align: left; }
+  header h1 { margin: 0 0 8px; font-size: 42px; line-height: 1.1; }
+  header p { margin: 0; font-size: 18px; opacity: .92; }
+  main { max-width: 760px; margin: 0 auto; padding: 28px 20px 40px; }
+  .blurb { font-size: 19px; line-height: 1.6; }
+  h2 { color: #b91c1c; border-bottom: 3px solid #111827; padding-bottom: 6px; }
+  .services { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; }
+  .services li { background: #b91c1c; color: #fff; padding: 10px 16px; border-radius: 0px; font-size: 15px; }
+  .card { border: 2px solid #b91c1c; border-radius: 0px; padding: 20px; margin: 24px 0; background: #fff; }
+  .card a { color: #b91c1c; font-weight: bold; }
+  form label { display: block; margin: 12px 0 4px; font-weight: bold; }
+  form input, form textarea { width: 100%; padding: 10px; border: 1px solid #9ca3af; border-radius: 0px; font: inherit; }
+  form button { margin-top: 16px; background: #b91c1c; color: #fff; border: none; padding: 12px 26px; border-radius: 0px; font-size: 16px; cursor: pointer; }
+  #done { display: none; background: #dcfce7; border: 1px solid #16a34a; color: #14532d; padding: 14px; border-radius: 0px; margin-top: 16px; }
+  .reviews { background: #f3f4f6; border-radius: 0px; padding: 18px; color: #4b5563; }
+  footer { background: #b91c1c; color: #fff; text-align: center; padding: 22px 16px; }
+  footer .notice { background: transparent; padding: 0; }
+</style>
+</head>
+<body>
+<div class="notice">Preview concept — not the business&rsquo;s official site</div>
+<header>
+  <h1>The Richey Team</h1>
+  <p>Real Estate Team with Five Star Realty · Punta Gorda, FL</p>
+</header>
+<main>
+  <p class="blurb">A Punta Gorda real estate team helping buyers and sellers in Charlotte County.</p>
+  <h2>How we can help</h2>
+  <ul class="services">
+    <li>Buying a home</li>
+    <li>Selling a home</li>
+    <li>Residential property</li>
+    <li>Local area guidance</li>
+  </ul>
+  <div class="card">
+    <h2 style="margin-top:0">Contact</h2>
+    <p>1203 W Marion Ave, Punta Gorda, FL 33950</p>
+    <p>Phone: <a href="tel:+16034258600">603-425-8600</a></p>
+    <p>Email: <a href="mailto:bill@fivestarrealty.com">bill@fivestarrealty.com</a></p>
+  </div>
+  <h2>Get in touch</h2>
+  <form onsubmit="document.getElementById('done').style.display='block'; this.reset(); return false;">
+    <label for="n">Your name</label>
+    <input id="n" name="name" required>
+    <label for="e">Your email</label>
+    <input id="e" name="email" type="email" required>
+    <label for="m">Message</label>
+    <textarea id="m" name="message" rows="4" required></textarea>
+    <button type="submit">Send message</button>
+  </form>
+  <div id="done">Thank you — your message has been noted. We will be in touch soon.</div>
+  <h2>Reviews</h2>
+  <div class="reviews">Client reviews will appear here.</div>
+</main>
+<footer>
+  <p class="notice">Preview concept — not the business&rsquo;s official site</p>
+  <p>The Richey Team · 1203 W Marion Ave, Punta Gorda, FL 33950</p>
+</footer>
+</body>
+</html>

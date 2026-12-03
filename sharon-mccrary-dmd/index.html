@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smile Family And Cosmetic Dentistry | South Daytona, FL</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Verdana, sans-serif; color: #33414d; background: #f4fbfb; line-height: 1.6; }
+  .preview { background: #0f766e; color: #fff; text-align: center; padding: 10px 16px; font-size: 14px; }
+  header { background: #fff; padding: 44px 20px; text-align: center; border-bottom: 4px solid #5eead4; }
+  header h1 { color: #0f766e; font-size: 40px; font-weight: 300; }
+  header h1 b { font-weight: 700; }
+  header p { color: #5b7285; font-size: 18px; margin-top: 8px; }
+  .badge { display: inline-block; background: #ccfbf1; color: #0f766e; border-radius: 999px; padding: 6px 16px; margin-top: 14px; font-size: 15px; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 38px 0; }
+  h2 { color: #0f766e; font-size: 26px; font-weight: 600; margin-bottom: 18px; text-align: center; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .card { background: #fff; border-radius: 16px; padding: 24px; text-align: center; box-shadow: 0 3px 10px rgba(15,118,110,.1); }
+  .card .icon { font-size: 34px; color: #14b8a6; }
+  .card h3 { color: #0f766e; margin: 10px 0 6px; }
+  .cta { text-align: center; }
+  .cta a { display: inline-block; background: #0f766e; color: #fff; text-decoration: none; padding: 14px 30px; border-radius: 999px; font-size: 18px; margin: 6px; }
+  .cta a.alt { background: #fff; color: #0f766e; border: 2px solid #0f766e; }
+  form { background: #fff; border-radius: 16px; padding: 26px; box-shadow: 0 3px 10px rgba(15,118,110,.1); }
+  label { display: block; margin: 12px 0 4px; font-weight: 600; }
+  input, textarea { width: 100%; padding: 11px; border: 1px solid #cbd5e1; border-radius: 8px; font-family: inherit; font-size: 16px; }
+  button { background: #14b8a6; color: #fff; border: none; padding: 13px 30px; border-radius: 999px; font-size: 17px; margin-top: 16px; cursor: pointer; font-family: inherit; }
+  #form-success { display: none; background: #ecfdf5; border: 1px solid #6ee7b7; color: #065f46; padding: 14px; border-radius: 8px; margin-top: 16px; }
+  .reviews { text-align: center; color: #7d93a5; font-style: italic; padding: 24px 20px; }
+  footer { background: #0f766e; color: #ccfbf1; text-align: center; padding: 26px 16px; font-size: 14px; line-height: 1.8; }
+  footer a { color: #fff; }
+  @media (max-width: 640px) { .cards { grid-template-columns: 1fr; } header h1 { font-size: 28px; } }
+</style>
+</head>
+<body>
+<div class="preview">Preview concept — not the business's official site</div>
+<header>
+  <h1>Smile <b>Family And Cosmetic Dentistry</b></h1>
+  <p>Sharon Bowers McCrary, D.M.D., P.A. &middot; South Daytona, Florida</p>
+  <div class="badge">Accepting new patients</div>
+</header>
+<div class="wrap">
+  <section>
+    <h2>Our Care</h2>
+    <div class="cards">
+      <div class="card"><div class="icon">&#10003;</div><h3>Family Dentistry</h3><p>Everyday dental care for the whole family.</p></div>
+      <div class="card"><div class="icon">&#10022;</div><h3>Cosmetic Dentistry</h3><p>Cosmetic treatments to help your smile look its best.</p></div>
+      <div class="card"><div class="icon">&#9742;</div><h3>Appointments</h3><p>Call or email to book your visit.</p></div>
+    </div>
+  </section>
+  <section class="cta">
+    <h2>Book an Appointment</h2>
+    <a href="tel:+13867889599">Call (386) 788-9599</a>
+    <a class="alt" href="mailto:smile1dmd@gmail.com">Email the Office</a>
+  </section>
+  <section>
+    <h2>Send Us a Message</h2>
+    <form onsubmit="event.preventDefault(); document.getElementById('form-success').style.display='block'; this.reset();">
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" required>
+      <label for="phone">Phone</label>
+      <input id="phone" name="phone" type="tel">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+      <label for="msg">Message</label>
+      <textarea id="msg" name="message" rows="4" required></textarea>
+      <button type="submit">Send Message</button>
+      <div id="form-success">Thank you — your message has been received. We will be in touch soon.</div>
+    </form>
+  </section>
+</div>
+<div class="reviews">Customer reviews will appear here.</div>
+<footer>
+  Preview concept — not the business's official site<br>
+  Sharon Bowers McCrary, D.M.D., P.A. &middot; 3231 S Ridgewood Ave, South Daytona, FL 32119<br>
+  Phone <a href="tel:+13867889599">(386) 788-9599</a> &middot; Email <a href="mailto:smile1dmd@gmail.com">smile1dmd@gmail.com</a>
+</footer>
+</body>
+</html>

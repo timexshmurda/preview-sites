@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Kelly A. Seebaldt, DMD — Destin, FL</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Georgia,'Times New Roman',serif;background:#fdfbf7;color:#2b2b2b;line-height:1.65}
+  .banner{background:#1e3a5f;color:#f5e9c8;text-align:center;padding:10px 16px;font-family:Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.5px}
+  .hero{background:#1e3a5f;color:#fdfbf7;padding:70px 20px 60px;text-align:center;border-bottom:5px solid #c9a227}
+  .hero .rule{width:64px;height:3px;background:#c9a227;margin:0 auto 18px}
+  .hero h1{font-size:48px;font-weight:400;line-height:1.15}
+  .hero h1 em{font-style:italic;color:#f5e9c8}
+  .hero p{font-family:Arial,sans-serif;font-size:17px;color:#d7e3f0;max-width:620px;margin:14px auto 0}
+  .cta-row{margin-top:28px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+  .btn{display:inline-block;padding:13px 28px;font-weight:700;text-decoration:none;font-size:16px;border-radius:4px}
+  .btn-call{background:#c9a227;color:#1e3a5f}
+  .btn-mail{background:transparent;color:#fdfbf7;border:2px solid #fdfbf7}
+  main{max-width:900px;margin:0 auto;padding:44px 20px}
+  section{margin-bottom:38px}
+  h2{font-size:30px;font-weight:400;color:#1e3a5f;border-bottom:2px solid #c9a227;padding-bottom:10px;margin-bottom:18px}
+  .services{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
+  .services div{padding:12px 0;border-bottom:1px solid #e8e0cf;font-family:Arial,sans-serif;font-size:16px}
+  .services div strong{color:#1e3a5f}
+  .hours{font-family:Arial,sans-serif;font-size:16px}
+  .hours table{width:100%;border-collapse:collapse}
+  .hours td{padding:9px 0;border-bottom:1px solid #e8e0cf}
+  .hours td:last-child{text-align:right;font-weight:700;color:#1e3a5f}
+  .contact-box{background:#f5eeda;border:1px solid #c9a227;border-radius:6px;padding:28px;font-family:Arial,sans-serif}
+  .contact-box p{margin:8px 0;font-size:16px}
+  .contact-box a{color:#1e3a5f;font-weight:700}
+  form label{display:block;font-family:Arial,sans-serif;font-weight:700;font-size:14px;margin:13px 0 4px}
+  form input,form textarea{width:100%;padding:11px;border:1px solid #cbbf9a;border-radius:4px;font-size:15px;font-family:Arial,sans-serif;background:#fff}
+  form button{background:#1e3a5f;color:#f5e9c8;border:none;padding:13px 30px;border-radius:4px;font-size:16px;font-weight:700;cursor:pointer;margin-top:16px;font-family:Arial,sans-serif}
+  .success{display:none;background:#e8f5e0;border:2px solid #5a8a3a;color:#33521f;padding:15px;border-radius:6px;margin-top:16px;font-family:Arial,sans-serif;font-weight:700}
+  footer{background:#1e3a5f;color:#d7e3f0;text-align:center;padding:30px 16px;font-family:Arial,sans-serif;font-size:14px}
+  footer a{color:#f5e9c8}
+  @media(max-width:640px){.hero h1{font-size:34px}.services{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="banner">Preview concept — not the business's official site</div>
+<div class="hero">
+  <div class="rule"></div>
+  <h1>Dr. Kelly A. Seebaldt, <em>DMD</em></h1>
+  <p>Comprehensive dental health care for patients of all ages, in the heart of Destin.</p>
+  <div class="cta-row">
+    <a class="btn btn-call" href="tel:+18508372189">Call (850) 837-2189</a>
+    <a class="btn btn-mail" href="mailto:drseebaldt@gmail.com">Email the Office</a>
+  </div>
+</div>
+<main>
+  <section>
+    <h2>Care for the whole family</h2>
+    <div class="services">
+      <div><strong>General teeth cleaning</strong><br>Routine cleanings and check-ups</div>
+      <div><strong>Full-mouth restoration</strong><br>Rebuilding smiles, tooth by tooth</div>
+      <div><strong>Extractions</strong><br>Gentle, careful tooth removal</div>
+      <div><strong>Root canal therapy</strong><br>Relief for painful, damaged teeth</div>
+      <div><strong>Invisalign</strong><br>Clear aligners to straighten teeth</div>
+      <div><strong>TMJ counseling</strong><br>Help for jaw pain and discomfort</div>
+    </div>
+  </section>
+  <section class="hours">
+    <h2>Office hours</h2>
+    <table>
+      <tr><td>Monday – Thursday</td><td>7:00 AM – 3:00 PM</td></tr>
+      <tr><td>Friday – Sunday</td><td>Closed</td></tr>
+    </table>
+  </section>
+  <section>
+    <div class="contact-box">
+      <h2 style="border:none;padding:0;margin-bottom:8px">Visit the office</h2>
+      <p><strong>Address:</strong> 385 Harbor Blvd Ste 101, Destin, FL 32541</p>
+      <p><strong>Phone:</strong> <a href="tel:+18508372189">(850) 837-2189</a></p>
+      <p><strong>Email:</strong> <a href="mailto:drseebaldt@gmail.com">drseebaldt@gmail.com</a></p>
+    </div>
+  </section>
+  <section>
+    <h2>Request an appointment</h2>
+    <form onsubmit="event.preventDefault();document.getElementById('ok').style.display='block';this.reset();">
+      <label for="n">Your name</label>
+      <input id="n" type="text" required>
+      <label for="p">Phone</label>
+      <input id="p" type="tel" required>
+      <label for="m">How can we help?</label>
+      <textarea id="m" rows="4"></textarea>
+      <button type="submit">Send Request</button>
+      <div class="success" id="ok">Thank you — your request has been noted. The office will be in touch to confirm a time.</div>
+    </form>
+  </section>
+</main>
+<footer>
+  <p>Dr. Kelly A. Seebaldt, DMD &bull; 385 Harbor Blvd Ste 101, Destin, FL 32541 &bull; <a href="tel:+18508372189">(850) 837-2189</a></p>
+  <p style="margin-top:8px">Preview concept — not the business's official site</p>
+</footer>
+</body>
+</html>
