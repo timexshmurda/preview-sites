@@ -1,0 +1,29 @@
+name: Extract day2-all.zip
+on:
+  push:
+    paths:
+      - '.github/workflows/extract-zip.yml'
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip day2-all.zip
+        run: |
+          ls -la
+          unzip -o day2-all.zip
+          rm -rf __MACOSX
+          if [ -d preview-sites ]; then cp -r preview-sites/. .; rm -rf preview-sites; fi
+          ls -la
+      - name: Commit extracted sites
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          rm -f day2-all.zip
+          rm -rf .github
+          git add -A
+          git status --short
+          git commit -m "Extract day2-all.zip contents" || echo "Nothing to commit"
+          git push
