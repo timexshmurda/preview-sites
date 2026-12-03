@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Austin Autry&#x27;s Lawn Care — St. Augustine, FL</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Verdana, Geneva, sans-serif;background:#12233d;color:#eaf1fb;line-height:1.55}
+  .banner{background:#38bdf8;color:#12233d;text-align:center;padding:9px 14px;font-weight:900;font-size:14px;letter-spacing:1px;text-transform:uppercase}
+  header{background:#1c3358;padding:56px 20px 48px;text-align:center;border-bottom:5px solid #38bdf8}
+  header .kicker{color:#38bdf8;font-weight:900;letter-spacing:4px;font-size:13px;text-transform:uppercase}
+  header h1{font-size:46px;line-height:1.05;margin:12px 0}
+  header p{font-size:18px;color:#a9bdd6;max-width:640px;margin:0 auto;}
+  .cta-row{margin-top:26px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:14px 28px;font-weight:900;text-decoration:none;font-size:16px;border-radius:8px}
+  .btn-call{background:#38bdf8;color:#12233d}
+  .btn-mail{border:2px solid #38bdf8;color:#38bdf8}
+  main{max-width:960px;margin:0 auto;padding:36px 20px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:22px}
+  .card{background:#1c3358;border-top:4px solid #38bdf8;padding:22px;border-radius:8px}
+  .card h3{font-size:19px;color:#38bdf8;margin-bottom:8px}
+  .card p{font-size:15px;color:#a9bdd6}
+  section{background:#1c3358;padding:28px;margin-bottom:22px;border-radius:8px}
+  h2{font-size:26px;margin-bottom:12px}
+  .contact p{margin:9px 0;font-size:17px}
+  .contact a{color:#38bdf8;font-weight:700}
+  form label{display:block;font-weight:700;margin:13px 0 4px;font-size:13px;letter-spacing:1px;text-transform:uppercase}
+  form input,form textarea{width:100%;padding:11px;background:#12233d;border:1px solid #a9bdd6;color:#eaf1fb;font-size:15px;font-family:inherit;border-radius:8px}
+  form button{background:#38bdf8;color:#12233d;border:none;padding:14px 30px;font-weight:900;font-size:15px;text-transform:uppercase;cursor:pointer;margin-top:18px;border-radius:8px}
+  .success{display:none;background:#2c4a2c;border:1px solid #6fbf6f;color:#d8f0d8;padding:15px;margin-top:16px;font-weight:700}
+  footer{text-align:center;padding:28px 16px;color:#a9bdd6}
+  footer a{color:#38bdf8}
+  @media(max-width:700px){.grid{grid-template-columns:1fr}header h1{font-size:32px}}
+</style>
+</head>
+<body>
+<div class="banner">Preview concept — not the business's official site</div>
+<header>
+  <div class="kicker">St. Augustine, Florida</div>
+  <h1>Austin Autry&#x27;s Lawn Care</h1>
+  <p>Professional lawn care in St. Augustine and St. Johns County.</p>
+  <div class="cta-row">
+    <a class="btn btn-call" href="tel:+19046696478">Call (904) 669-6478</a>
+    <a class="btn btn-mail" href="mailto:autryslawncare@gmail.com">Email Us</a>
+  </div>
+</header>
+<main>
+  <div class="grid">
+    <div class="card"><h3>Mowing &amp; Edging</h3><p>Professional lawn care in St. Augustine and St. Johns County.</p></div><div class="card"><h3>Weed Control &amp; Fertilization</h3><p>Professional lawn care in St. Augustine and St. Johns County.</p></div><div class="card"><h3>Sod Installation</h3><p>Professional lawn care in St. Augustine and St. Johns County.</p></div>
+  </div>
+  <section class="contact">
+    <h2>Get in touch</h2>
+    <p><strong>Address:</strong> St. Augustine, FL</p>
+    <p><strong>Phone:</strong> <a href="tel:+19046696478">(904) 669-6478</a></p>
+    <p><strong>Email:</strong> <a href="mailto:autryslawncare@gmail.com">autryslawncare@gmail.com</a></p>
+  </section>
+  <section>
+    <h2>Request lawn care</h2>
+    <form onsubmit="event.preventDefault();document.getElementById('ok').style.display='block';this.reset();">
+      <label for="n4">Your name</label>
+      <input id="n4" type="text" required>
+      <label for="p4">Phone</label>
+      <input id="p4" type="tel" required>
+      <label for="m4">Tell us about your lawn</label>
+      <textarea id="m4" rows="4" required></textarea>
+      <button type="submit">Request lawn care</button>
+    </form>
+    <div class="success" id="ok">Thank you — your request is noted. For the fastest reply, please call or email us at the contacts above. (Preview form — messages aren't sent yet.)</div>
+  </section>
+</main>
+<footer>
+  <p>Austin Autry&#x27;s Lawn Care — St. Augustine, FL</p>
+  <p><a href="tel:+19046696478">(904) 669-6478</a> · <a href="mailto:autryslawncare@gmail.com">autryslawncare@gmail.com</a></p>
+  <p style="margin-top:10px;font-size:13px">Preview concept — not the business's official site</p>
+</footer>
+</body>
+</html>

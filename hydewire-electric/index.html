@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hydewire Electric | Vero Beach, FL</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, Helvetica, sans-serif; color: #e8ecf1; background: #0e1622; line-height: 1.6; }
+  .preview { background: #f5b301; color: #111111; text-align: center; padding: 10px 16px; font-size: 14px; font-weight: bold; }
+  header { background: linear-gradient(135deg, #0e1622 0%, #16283f 100%); padding: 64px 20px 56px; text-align: center; border-bottom: 4px solid #f5b301; }
+  header h1 { font-size: 46px; letter-spacing: 2px; text-transform: uppercase; color: #ffffff; }
+  header h1 span { color: #f5b301; }
+  header p { color: #aeb9c6; font-size: 18px; margin-top: 12px; }
+  .cta { margin-top: 26px; }
+  .cta a { display: inline-block; background: #f5b301; color: #111111; font-weight: bold; font-size: 18px; text-decoration: none; padding: 13px 28px; border-radius: 6px; margin: 4px; }
+  .cta a.ghost { background: transparent; color: #ffffff; border: 2px solid #ffffff; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 44px 0; }
+  h2 { color: #f5b301; font-size: 24px; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 22px; }
+  .services { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .card { background: #1a2a40; border: 1px solid #2b3f58; border-radius: 8px; padding: 22px; }
+  .card h3 { color: #ffffff; margin-bottom: 8px; font-size: 19px; }
+  .card p { color: #aeb9c6; }
+  .callbar { background: #f5b301; color: #111111; text-align: center; padding: 30px 20px; border-radius: 8px; }
+  .callbar p { font-weight: bold; text-transform: uppercase; letter-spacing: 1px; }
+  .callbar a { color: #111111; font-size: 30px; font-weight: bold; text-decoration: none; }
+  form { background: #1a2a40; padding: 28px; border-radius: 8px; border: 1px solid #2b3f58; }
+  label { display: block; margin: 12px 0 4px; font-weight: bold; color: #ffffff; }
+  input, textarea { width: 100%; padding: 11px; border: 1px solid #2b3f58; background: #0e1622; color: #e8ecf1; font-family: inherit; font-size: 16px; border-radius: 4px; }
+  button { background: #f5b301; color: #111111; border: none; padding: 13px 30px; font-size: 17px; font-weight: bold; margin-top: 16px; cursor: pointer; font-family: inherit; border-radius: 6px; }
+  #form-success { display: none; background: #0e1622; border: 2px solid #f5b301; color: #e8ecf1; padding: 14px; margin-top: 16px; border-radius: 4px; }
+  footer { background: #0a111b; color: #8a97a5; text-align: center; padding: 28px 16px; font-size: 14px; line-height: 1.8; }
+  footer a { color: #f5b301; }
+  @media (max-width: 600px) { .services { grid-template-columns: 1fr; } header h1 { font-size: 32px; } .callbar a { font-size: 23px; } }
+</style>
+</head>
+<body>
+<div class="preview">Preview concept &mdash; not the business&rsquo;s official site</div>
+<header>
+  <h1>Hydewire <span>Electric</span></h1>
+  <p>Electrical Services in Vero Beach, Florida</p>
+  <div class="cta"><a href="tel:+17725633622">Call 772-563-3622</a> <a class="ghost" href="mailto:Hydewireelectrical@gmail.com">Email Us</a></div>
+</header>
+<div class="wrap">
+  <section>
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card"><h3>Residential Electrical</h3><p>Electrical work for homes across Vero Beach and Indian River County.</p></div>
+      <div class="card"><h3>Commercial &amp; Industrial</h3><p>Electrical service for businesses and industrial properties.</p></div>
+      <div class="card"><h3>EV Charger Wiring</h3><p>Home electric vehicle charger wiring, done right the first time.</p></div>
+      <div class="card"><h3>Sound Systems &amp; Appliance Hookups</h3><p>Wiring for sound systems and appliance hookups.</p></div>
+      <div class="card"><h3>24/7 Emergency Service</h3><p>Emergency electrical help when the unexpected happens.</p></div>
+      <div class="card"><h3>Free Estimates</h3><p>Call or send a message and we will talk through your job.</p></div>
+    </div>
+  </section>
+</div>
+<div class="wrap">
+  <div class="callbar">
+    <p>Call us today</p>
+    <a href="tel:+17725633622">772-563-3622</a>
+  </div>
+</div>
+<div class="wrap">
+  <section>
+    <h2>Request a Quote</h2>
+    <form onsubmit="event.preventDefault(); document.getElementById('form-success').style.display='block'; this.reset();">
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" required>
+      <label for="phone">Phone</label>
+      <input id="phone" name="phone" type="tel">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+      <label for="msg">What electrical work do you need?</label>
+      <textarea id="msg" name="message" rows="4" required></textarea>
+      <button type="submit">Send Request</button>
+      <div id="form-success">Thank you &mdash; your request has been received. We will be in touch soon.</div>
+    </form>
+  </section>
+</div>
+<footer>
+  Preview concept &mdash; not the business&rsquo;s official site<br>
+  Hydewire Electric &middot; 355 11th Pl SW, Vero Beach, FL 32962<br>
+  Phone <a href="tel:+17725633622">772-563-3622</a> &middot; Email <a href="mailto:Hydewireelectrical@gmail.com">Hydewireelectrical@gmail.com</a>
+</footer>
+</body>
+</html>

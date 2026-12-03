@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rich Cleanings | Fort Pierce, FL</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, Helvetica, sans-serif; color: #14532d; background: #ffffff; line-height: 1.6; }
+  .preview { background: #15803d; color: #fff; text-align: center; padding: 10px 16px; font-size: 14px; font-weight: bold; }
+  header { background: #166534; color: #fff; padding: 52px 20px; text-align: center; }
+  header h1 { font-size: 42px; letter-spacing: 1px; }
+  header p { opacity: .85; font-size: 18px; margin-top: 10px; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 40px 0; }
+  h2 { color: #15803d; font-size: 26px; margin-bottom: 20px; }
+  .services { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .card { background: #f0fdf4; border-left: 4px solid #15803d; padding: 20px; }
+  .card h3 { margin-bottom: 6px; }
+  .card p { color: #4b5563; }
+  .callbar { background: #15803d; color: #fff; text-align: center; padding: 28px 20px; }
+  .callbar a { color: #fff; font-size: 28px; font-weight: bold; text-decoration: none; }
+  form { background: #f0fdf4; padding: 26px; }
+  label { display: block; margin: 12px 0 4px; font-weight: bold; }
+  input, textarea { width: 100%; padding: 11px; border: 1px solid #999; background: #ffffff; color: #14532d; font-family: inherit; font-size: 16px; }
+  button { background: #15803d; color: #fff; border: none; padding: 13px 30px; font-size: 17px; font-weight: bold; margin-top: 16px; cursor: pointer; font-family: inherit; }
+  #form-success { display: none; background: #dcfce7; color: #14532d; padding: 14px; margin-top: 16px; }
+  footer { background: #166534; color: #fff; text-align: center; padding: 26px 16px; font-size: 14px; line-height: 1.8; }
+  footer a { color: #fff; }
+  @media (max-width: 600px) { .services { grid-template-columns: 1fr; } header h1 { font-size: 30px; } .callbar a { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="preview">Preview concept &mdash; not the business's official site</div>
+<header>
+  <h1>Rich Cleanings</h1>
+  <p>Window and screen cleaning in Fort Pierce, Florida</p>
+</header>
+<div class="wrap">
+  <section>
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card"><h3>Window Cleaning</h3><p>Window cleaning for homes and businesses.</p></div>
+      <div class="card"><h3>Screen Cleaning</h3><p>Cleaning for window screens.</p></div>
+      <div class="card"><h3>Glass Doors</h3><p>Cleaning for glass doors and patio doors.</p></div>
+      <div class="card"><h3>Free Estimates</h3><p>Ask us for a free estimate before we start.</p></div>
+    </div>
+  </section>
+</div>
+<div class="callbar">
+  <p>Call us today</p>
+  <a href="tel:+17722891259">(772) 289-1259</a>
+</div>
+<div class="wrap">
+  <section>
+    <h2>Request a Quote</h2>
+    <form onsubmit="event.preventDefault(); document.getElementById('form-success').style.display='block'; this.reset();">
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" required>
+      <label for="phone">Phone</label>
+      <input id="phone" name="phone" type="tel">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+      <label for="msg">What do you need?</label>
+      <textarea id="msg" name="message" rows="4" required></textarea>
+      <button type="submit">Send Request</button>
+      <div id="form-success">Thank you &mdash; your request has been received. We will be in touch soon.</div>
+    </form>
+  </section>
+</div>
+<footer>
+  Preview concept &mdash; not the business's official site<br>
+  Rich Cleanings &middot; Fort Pierce, FL<br>
+  Phone <a href="tel:+17722891259">(772) 289-1259</a> &middot; Email <a href="mailto:richwindowcleanings@gmail.com">richwindowcleanings@gmail.com</a>
+</footer>
+</body>
+</html>

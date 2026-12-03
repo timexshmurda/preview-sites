@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Watson&#x27;s Lawn Therapy LLC — Gainesville, FL</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Impact, 'Arial Narrow', sans-serif;background:#2b1d0e;color:#fdf3e3;line-height:1.55}
+  .banner{background:#f59e0b;color:#2b1d0e;text-align:center;padding:9px 14px;font-weight:900;font-size:14px;letter-spacing:1px;text-transform:uppercase}
+  header{background:#3d2a15;padding:56px 20px 48px;text-align:center;border-bottom:5px solid #f59e0b}
+  header .kicker{color:#f59e0b;font-weight:900;letter-spacing:4px;font-size:13px;text-transform:uppercase}
+  header h1{font-size:46px;line-height:1.05;margin:12px 0}
+  header p{font-size:18px;color:#d6bd93;max-width:640px;margin:0 auto;}
+  .cta-row{margin-top:26px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:14px 28px;font-weight:900;text-decoration:none;font-size:16px;border-radius:2px}
+  .btn-call{background:#f59e0b;color:#2b1d0e}
+  .btn-mail{border:2px solid #f59e0b;color:#f59e0b}
+  main{max-width:960px;margin:0 auto;padding:36px 20px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:22px}
+  .card{background:#3d2a15;border-top:4px solid #f59e0b;padding:22px;border-radius:2px}
+  .card h3{font-size:19px;color:#f59e0b;margin-bottom:8px}
+  .card p{font-size:15px;color:#d6bd93}
+  section{background:#3d2a15;padding:28px;margin-bottom:22px;border-radius:2px}
+  h2{font-size:26px;margin-bottom:12px}
+  .contact p{margin:9px 0;font-size:17px}
+  .contact a{color:#f59e0b;font-weight:700}
+  form label{display:block;font-weight:700;margin:13px 0 4px;font-size:13px;letter-spacing:1px;text-transform:uppercase}
+  form input,form textarea{width:100%;padding:11px;background:#2b1d0e;border:1px solid #d6bd93;color:#fdf3e3;font-size:15px;font-family:inherit;border-radius:2px}
+  form button{background:#f59e0b;color:#2b1d0e;border:none;padding:14px 30px;font-weight:900;font-size:15px;text-transform:uppercase;cursor:pointer;margin-top:18px;border-radius:2px}
+  .success{display:none;background:#2c4a2c;border:1px solid #6fbf6f;color:#d8f0d8;padding:15px;margin-top:16px;font-weight:700}
+  footer{text-align:center;padding:28px 16px;color:#d6bd93}
+  footer a{color:#f59e0b}
+  @media(max-width:700px){.grid{grid-template-columns:1fr}header h1{font-size:32px}}
+</style>
+</head>
+<body>
+<div class="banner">Preview concept — not the business's official site</div>
+<header>
+  <div class="kicker">Gainesville, Florida</div>
+  <h1>Watson&#x27;s Lawn Therapy LLC</h1>
+  <p>Lawn care and property services in Gainesville.</p>
+  <div class="cta-row">
+    <a class="btn btn-call" href="tel:+13525547527">Call (352) 554-7527</a>
+    <a class="btn btn-mail" href="mailto:watsonslawntherapy@gmail.com">Email Us</a>
+  </div>
+</header>
+<main>
+  <div class="grid">
+    <div class="card"><h3>Lawn Mowing</h3><p>Lawn care and property services in Gainesville.</p></div><div class="card"><h3>Trimming &amp; Edging</h3><p>Lawn care and property services in Gainesville.</p></div><div class="card"><h3>Mulching &amp; Landscaping</h3><p>Lawn care and property services in Gainesville.</p></div>
+  </div>
+  <section class="contact">
+    <h2>Get in touch</h2>
+    <p><strong>Address:</strong> Gainesville, FL</p>
+    <p><strong>Phone:</strong> <a href="tel:+13525547527">(352) 554-7527</a></p>
+    <p><strong>Email:</strong> <a href="mailto:watsonslawntherapy@gmail.com">watsonslawntherapy@gmail.com</a></p>
+  </section>
+  <section>
+    <h2>Request a free estimate</h2>
+    <form onsubmit="event.preventDefault();document.getElementById('ok').style.display='block';this.reset();">
+      <label for="n8">Your name</label>
+      <input id="n8" type="text" required>
+      <label for="p8">Phone</label>
+      <input id="p8" type="tel" required>
+      <label for="m8">Tell us about your yard</label>
+      <textarea id="m8" rows="4" required></textarea>
+      <button type="submit">Request a free estimate</button>
+    </form>
+    <div class="success" id="ok">Thank you — your request is noted. For the fastest reply, please call or email us at the contacts above. (Preview form — messages aren't sent yet.)</div>
+  </section>
+</main>
+<footer>
+  <p>Watson&#x27;s Lawn Therapy LLC — Gainesville, FL</p>
+  <p><a href="tel:+13525547527">(352) 554-7527</a> · <a href="mailto:watsonslawntherapy@gmail.com">watsonslawntherapy@gmail.com</a></p>
+  <p style="margin-top:10px;font-size:13px">Preview concept — not the business's official site</p>
+</footer>
+</body>
+</html>

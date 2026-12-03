@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>M-G House Cleaning Service — Naples, FL</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Georgia, serif;background:#ecfdf5;color:#1f2937;line-height:1.6}
+.banner{background:#111827;color:#fff;text-align:center;padding:10px 14px;font-weight:700;font-size:14px}
+header{background:#064e3b;color:#fff;text-align:left;padding:56px 20px 48px}
+header .town{font-size:14px;letter-spacing:3px;text-transform:uppercase;opacity:.85}
+header h1{font-size:44px;margin:10px 0 6px;line-height:1.15}
+header p{font-size:18px}
+.bigcall{display:inline-block;margin-top:24px;background:#047857;color:#fff;font-size:22px;font-weight:800;text-decoration:none;padding:15px 32px;border-radius:8px}
+.mail-link{display:block;margin-top:14px;color:#fff;font-weight:700;font-size:16px}
+main{max-width:840px;margin:0 auto;padding:34px 20px}
+section{background:#fff;border-radius:8px;padding:26px;margin-bottom:20px;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+h2{color:#047857;font-size:22px;margin-bottom:10px;border-bottom:3px solid #047857;padding-bottom:8px}
+.services{list-style:none;margin-top:6px}
+.services li{padding:9px 0;border-bottom:1px solid #e5e7eb;font-size:16px}
+.services li:before{content:"\25B8  ";color:#047857}
+.contact p{margin:8px 0;font-size:16px}
+.contact a{color:#047857;font-weight:700}
+form label{display:block;font-weight:700;margin:12px 0 4px}
+form input,form textarea{width:100%;padding:11px;border:2px solid #d1d5db;border-radius:6px;font-size:15px;font-family:inherit}
+form button{background:#047857;color:#fff;border:none;padding:13px 28px;border-radius:6px;font-size:16px;font-weight:700;cursor:pointer;margin-top:16px}
+.success{display:none;background:#e2f3e2;border:2px solid #2e7d32;color:#1b4d1e;padding:15px;border-radius:6px;margin-top:16px;font-weight:700}
+.note{border:2px dashed #d1d5db;color:#6b7280;text-align:center;padding:20px;border-radius:6px}
+footer{background:#064e3b;color:#e5e7eb;text-align:center;padding:26px 16px}
+footer a{color:#fff}
+@media(max-width:600px){header h1{font-size:30px}.bigcall{font-size:18px}}
+</style>
+</head>
+<body>
+<div class="banner">Preview concept — not the business's official site</div>
+<header>
+  <div class="town">Naples, Florida</div>
+  <h1>M-G House Cleaning Service</h1>
+  <p>A cleaner home, a happier you.</p>
+  <a class="bigcall" href="tel:+12395261025">CALL (239) 526-1025</a>
+  <a class="mail-link" href="mailto:mghousecl@gmail.com">mghousecl@gmail.com</a>
+</header>
+<main>
+  <section>
+    <h2>Services</h2>
+    <ul class="services">
+      <li>Regular cleaning</li>
+      <li>Deep cleaning</li>
+      <li>Move-in / move-out cleaning</li>
+      <li>Post-construction cleaning</li>
+      <li>Vacation rentals and offices</li>
+    </ul>
+  </section>
+  <section class="contact">
+    <h2>Contact</h2>
+    <p><strong>Address:</strong> Naples, FL 34117</p>
+    <p><strong>Phone:</strong> <a href="tel:+12395261025">(239) 526-1025</a></p>
+    <p><strong>Email:</strong> <a href="mailto:mghousecl@gmail.com">mghousecl@gmail.com</a></p>
+  </section>
+  <section>
+    <h2>Request a quote</h2>
+    <form onsubmit="event.preventDefault();document.getElementById('ok').style.display='block';this.reset();">
+      <label for="n">Your name</label>
+      <input id="n" type="text" required>
+      <label for="p">Phone</label>
+      <input id="p" type="tel" required>
+      <label for="m">What do you need?</label>
+      <textarea id="m" rows="4" required></textarea>
+      <button type="submit">Send request</button>
+    </form>
+    <div class="success" id="ok">Thank you — your request is noted. If you need help right now, please call (239) 526-1025. (Preview form — messages aren't sent yet.)</div>
+  </section>
+  <section>
+    <h2>Reviews</h2>
+    <div class="note">Customer reviews will appear here once the site goes live.</div>
+  </section>
+</main>
+<footer>
+  <p>Preview concept — not the business's official site</p>
+  <p>M-G House Cleaning Service — Naples, FL 34117</p>
+  <p><a href="tel:+12395261025">(239) 526-1025</a> · <a href="mailto:mghousecl@gmail.com">mghousecl@gmail.com</a></p>
+</footer>
+</body>
+</html>

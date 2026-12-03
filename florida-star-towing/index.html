@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Florida Star Towing LLC | Kissimmee, FL</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Verdana, Geneva, sans-serif; color: #1d1d1d; background: #f4f4f2; line-height: 1.6; }
+  .preview { background: #111111; color: #ffd400; text-align: center; padding: 10px 16px; font-size: 14px; font-weight: bold; }
+  header { background: #ffd400; padding: 56px 20px; text-align: center; border-bottom: 6px solid #111111; }
+  header h1 { font-size: 40px; text-transform: uppercase; letter-spacing: 1px; color: #111111; }
+  header p { color: #333333; font-size: 18px; margin-top: 10px; font-weight: bold; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 40px 0; }
+  h2 { color: #111111; font-size: 24px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 20px; border-bottom: 3px solid #ffd400; display: inline-block; padding-bottom: 6px; }
+  .services { display: block; }
+  .row { display: flex; gap: 18px; background: #ffffff; padding: 20px; margin-bottom: 14px; border: 2px solid #111111; }
+  .num { font-size: 30px; font-weight: bold; color: #111111; background: #ffd400; width: 52px; height: 52px; flex: 0 0 52px; display: flex; align-items: center; justify-content: center; }
+  .row h3 { color: #111111; margin-bottom: 4px; }
+  .row p { color: #555555; }
+  .callbar { background: #111111; color: #ffffff; text-align: center; padding: 30px 20px; }
+  .callbar p { color: #ffd400; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; }
+  .callbar a { color: #ffffff; font-size: 30px; font-weight: bold; text-decoration: none; }
+  form { background: #ffffff; padding: 26px; border: 2px solid #111111; }
+  label { display: block; margin: 12px 0 4px; font-weight: bold; color: #111111; }
+  input, textarea { width: 100%; padding: 11px; border: 2px solid #111111; background: #f4f4f2; color: #1d1d1d; font-family: inherit; font-size: 16px; }
+  button { background: #ffd400; color: #111111; border: 2px solid #111111; padding: 13px 30px; font-size: 17px; font-weight: bold; margin-top: 16px; cursor: pointer; font-family: inherit; }
+  #form-success { display: none; background: #f4f4f2; border: 2px solid #111111; color: #1d1d1d; padding: 14px; margin-top: 16px; }
+  footer { background: #111111; color: #bbbbbb; text-align: center; padding: 26px 16px; font-size: 14px; line-height: 1.8; }
+  footer a { color: #ffd400; }
+  @media (max-width: 600px) { header h1 { font-size: 28px; } .callbar a { font-size: 22px; } .row { flex-direction: column; } }
+</style>
+</head>
+<body>
+<div class="preview">Preview concept &mdash; not the business&rsquo;s official site</div>
+<header>
+  <h1>Florida Star Towing LLC</h1>
+  <p>Towing &amp; Vehicle Transport in Kissimmee, Florida</p>
+</header>
+<div class="wrap">
+  <section>
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="row"><div class="num">1</div><div><h3>Local Towing</h3><p>Towing for cars and trucks around Kissimmee and Central Florida.</p></div></div>
+      <div class="row"><div class="num">2</div><div><h3>Vehicle Transport</h3><p>Motor vehicle transport and drive-away / tow-away service.</p></div></div>
+      <div class="row"><div class="num">3</div><div><h3>General Freight Hauling</h3><p>Hauling for general freight, as filed with FMCSA.</p></div></div>
+      <div class="row"><div class="num">4</div><div><h3>Get a Quote</h3><p>Call or send a message with your pickup, drop-off and vehicle details.</p></div></div>
+    </div>
+  </section>
+</div>
+<div class="callbar">
+  <p>Need a tow? Call now</p>
+  <a href="tel:+13217322704">321-732-2704</a>
+</div>
+<div class="wrap">
+  <section>
+    <h2>Request a Quote</h2>
+    <form onsubmit="event.preventDefault(); document.getElementById('form-success').style.display='block'; this.reset();">
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" required>
+      <label for="phone">Phone</label>
+      <input id="phone" name="phone" type="tel">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+      <label for="msg">Pickup, drop-off &amp; vehicle details</label>
+      <textarea id="msg" name="message" rows="4" required></textarea>
+      <button type="submit">Send Request</button>
+      <div id="form-success">Thank you &mdash; your request has been received. We will be in touch soon.</div>
+    </form>
+  </section>
+</div>
+<footer>
+  Preview concept &mdash; not the business&rsquo;s official site<br>
+  Florida Star Towing LLC &middot; 3234 Fairfield Dr, Kissimmee, FL 34743<br>
+  Phone <a href="tel:+13217322704">321-732-2704</a> &middot; Email <a href="mailto:startowingflorida@gmail.com">startowingflorida@gmail.com</a>
+</footer>
+</body>
+</html>

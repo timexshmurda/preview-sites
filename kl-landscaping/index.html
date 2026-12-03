@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>K&amp;L Landscaping | Apopka, FL</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Verdana, Geneva, sans-serif; color: #eaf0f6; background: #17202a; line-height: 1.6; }
+  .preview { background: #f39c12; color: #17202a; text-align: center; padding: 10px 16px; font-size: 14px; font-weight: bold; }
+  header { background: #232f3d; padding: 52px 20px; text-align: center; border-bottom: 5px solid #f39c12; }
+  header h1 { font-size: 42px; letter-spacing: 1px; text-transform: uppercase; }
+  header h1 span { color: #f39c12; }
+  header p { color: #a9b7c6; font-size: 18px; margin-top: 10px; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 40px 0; }
+  h2 { color: #f39c12; font-size: 26px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 20px; }
+  .services { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .card { background: #232f3d; border-left: 4px solid #f39c12; padding: 20px; }
+  .card h3 { color: #eaf0f6; margin-bottom: 6px; }
+  .card p { color: #a9b7c6; }
+  .callbar { background: #f39c12; color: #17202a; text-align: center; padding: 28px 20px; }
+  .callbar a { color: #17202a; font-size: 28px; font-weight: bold; text-decoration: none; }
+  form { background: #232f3d; padding: 26px; }
+  label { display: block; margin: 12px 0 4px; font-weight: bold; color: #eaf0f6; }
+  input, textarea { width: 100%; padding: 11px; border: 1px solid #888; background: #17202a; color: #eaf0f6; font-family: inherit; font-size: 16px; }
+  button { background: #f39c12; color: #17202a; border: none; padding: 13px 30px; font-size: 17px; font-weight: bold; margin-top: 16px; cursor: pointer; font-family: inherit; }
+  #form-success { display: none; background: #1e3d2b; color: #bfe8c9; padding: 14px; margin-top: 16px; }
+  footer { background: #232f3d; color: #a9b7c6; text-align: center; padding: 26px 16px; font-size: 14px; line-height: 1.8; }
+  footer a { color: #f39c12; }
+  @media (max-width: 600px) { .services { grid-template-columns: 1fr; } header h1 { font-size: 30px; } .callbar a { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="preview">Preview concept &mdash; not the business&rsquo;s official site</div>
+<header>
+  <h1>K&amp;L <span>Landscaping</span></h1>
+  <p>Landscape and exterior care in Apopka, FL.</p>
+</header>
+<div class="wrap">
+  <section>
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card"><h3>Lawn Trimming</h3><p>Trimming for lawns, hedges and yard edges.</p></div>
+      <div class="card"><h3>Hedge Trimming</h3><p>Hedges shaped and trimmed.</p></div>
+      <div class="card"><h3>Mulch Installation</h3><p>Mulch installed for beds and borders.</p></div>
+      <div class="card"><h3>Pressure Washing</h3><p>Pressure washing for driveways, porches and fences.</p></div>
+    </div>
+  </section>
+</div>
+<div class="callbar">
+  <p>Call us today</p>
+  <a href="tel:+16892479955">(689) 247-9955</a>
+</div>
+<div class="wrap">
+  <section>
+    <h2>Request a Quote</h2>
+    <form onsubmit="event.preventDefault(); document.getElementById('form-success').style.display='block'; this.reset();">
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" required>
+      <label for="phone">Phone</label>
+      <input id="phone" name="phone" type="tel">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+      <label for="msg">What do you need?</label>
+      <textarea id="msg" name="message" rows="4" required></textarea>
+      <button type="submit">Send Request</button>
+      <div id="form-success">Thank you &mdash; your request has been received. We will be in touch soon.</div>
+    </form>
+  </section>
+</div>
+<footer>
+  Preview concept &mdash; not the business&rsquo;s official site<br>
+  K&amp;L Landscaping &middot; Apopka, FL<br>
+  Phone <a href="tel:+16892479955">(689) 247-9955</a> &middot; Email <a href="mailto:KL.Exterior.Care@gmail.com">KL.Exterior.Care@gmail.com</a>
+</footer>
+</body>
+</html>

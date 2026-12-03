@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Britt Services | St. Petersburg, FL</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Courier New', Courier, monospace; color: #f5f0e8; background: #1c1c1c; line-height: 1.6; }
+  .preview { background: #d9a441; color: #1c1c1c; text-align: center; padding: 10px 16px; font-size: 14px; font-weight: bold; }
+  header { background: #2a2a2a; padding: 52px 20px; text-align: left; border-bottom: 5px solid #d9a441; }
+  header h1 { font-size: 42px; letter-spacing: 1px; text-transform: uppercase; }
+  header h1 span { color: #d9a441; }
+  header p { color: #b8b0a2; font-size: 18px; margin-top: 10px; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 40px 0; }
+  h2 { color: #d9a441; font-size: 26px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 20px; }
+  .services { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .card { background: #2a2a2a; border-left: 4px solid #d9a441; padding: 20px; }
+  .card h3 { color: #f5f0e8; margin-bottom: 6px; }
+  .card p { color: #b8b0a2; }
+  .callbar { background: #d9a441; color: #1c1c1c; text-align: center; padding: 28px 20px; }
+  .callbar a { color: #1c1c1c; font-size: 28px; font-weight: bold; text-decoration: none; }
+  form { background: #2a2a2a; padding: 26px; }
+  label { display: block; margin: 12px 0 4px; font-weight: bold; color: #f5f0e8; }
+  input, textarea { width: 100%; padding: 11px; border: 1px solid #888; background: #1c1c1c; color: #f5f0e8; font-family: inherit; font-size: 16px; }
+  button { background: #d9a441; color: #1c1c1c; border: none; padding: 13px 30px; font-size: 17px; font-weight: bold; margin-top: 16px; cursor: pointer; font-family: inherit; }
+  #form-success { display: none; background: #1e3d2b; color: #bfe8c9; padding: 14px; margin-top: 16px; }
+  footer { background: #2a2a2a; color: #b8b0a2; text-align: center; padding: 26px 16px; font-size: 14px; line-height: 1.8; }
+  footer a { color: #d9a441; }
+  @media (max-width: 600px) { .services { grid-template-columns: 1fr; } header h1 { font-size: 30px; } .callbar a { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="preview">Preview concept &mdash; not the business&rsquo;s official site</div>
+<header>
+  <h1>Britt <span>Services</span></h1>
+  <p>Handyman and lawn care in St. Petersburg.</p>
+</header>
+<div class="wrap">
+  <section>
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card"><h3>Handyman Repairs</h3><p>Professional service, done with care.</p></div>
+      <div class="card"><h3>Lawn Mowing &amp; Edging</h3><p>Mowing, edging and trimming for a tidy yard.</p></div>
+      <div class="card"><h3>Landscaping</h3><p>Planting, beds and yard improvements.</p></div>
+      <div class="card"><h3>Property Upkeep</h3><p>General upkeep to keep your property looking cared for.</p></div>
+    </div>
+  </section>
+</div>
+<div class="callbar">
+  <p>Call us today</p>
+  <a href="tel:+17275890621">(727) 589-0621</a>
+</div>
+<div class="wrap">
+  <section>
+    <h2>Request a Quote</h2>
+    <form onsubmit="event.preventDefault(); document.getElementById('form-success').style.display='block'; this.reset();">
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" required>
+      <label for="phone">Phone</label>
+      <input id="phone" name="phone" type="tel">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+      <label for="msg">What do you need?</label>
+      <textarea id="msg" name="message" rows="4" required></textarea>
+      <button type="submit">Send Request</button>
+      <div id="form-success">Thank you &mdash; your request has been received. We will be in touch soon.</div>
+    </form>
+  </section>
+</div>
+<footer>
+  Preview concept &mdash; not the business&rsquo;s official site<br>
+  Britt Services &middot; St. Petersburg, FL<br>
+  Phone <a href="tel:+17275890621">(727) 589-0621</a> &middot; Email <a href="mailto:haroldbritt34@gmail.com">haroldbritt34@gmail.com</a>
+</footer>
+</body>
+</html>

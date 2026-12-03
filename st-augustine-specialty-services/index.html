@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>St. Augustine Specialty Services — St. Augustine, FL</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Courier New', Courier, monospace;background:#fff8f0;color:#33261a;line-height:1.55}
+  .banner{background:#b45309;color:#ffffff;text-align:center;padding:9px 14px;font-weight:900;font-size:14px;letter-spacing:1px;text-transform:uppercase}
+  header{background:#ffffff;padding:56px 20px 48px;text-align:left;border-bottom:5px solid #b45309}
+  header .kicker{color:#b45309;font-weight:900;letter-spacing:4px;font-size:13px;text-transform:uppercase}
+  header h1{font-size:46px;line-height:1.05;margin:12px 0}
+  header p{font-size:18px;color:#7a6a58;max-width:640px;}
+  .cta-row{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:14px 28px;font-weight:900;text-decoration:none;font-size:16px;border-radius:0px}
+  .btn-call{background:#b45309;color:#ffffff}
+  .btn-mail{border:2px solid #b45309;color:#b45309}
+  main{max-width:960px;margin:0 auto;padding:36px 20px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:22px}
+  .card{background:#ffffff;border-top:4px solid #b45309;padding:22px;border-radius:0px}
+  .card h3{font-size:19px;color:#b45309;margin-bottom:8px}
+  .card p{font-size:15px;color:#7a6a58}
+  section{background:#ffffff;padding:28px;margin-bottom:22px;border-radius:0px}
+  h2{font-size:26px;margin-bottom:12px}
+  .contact p{margin:9px 0;font-size:17px}
+  .contact a{color:#b45309;font-weight:700}
+  form label{display:block;font-weight:700;margin:13px 0 4px;font-size:13px;letter-spacing:1px;text-transform:uppercase}
+  form input,form textarea{width:100%;padding:11px;background:#fff8f0;border:1px solid #7a6a58;color:#33261a;font-size:15px;font-family:inherit;border-radius:0px}
+  form button{background:#b45309;color:#ffffff;border:none;padding:14px 30px;font-weight:900;font-size:15px;text-transform:uppercase;cursor:pointer;margin-top:18px;border-radius:0px}
+  .success{display:none;background:#2c4a2c;border:1px solid #6fbf6f;color:#d8f0d8;padding:15px;margin-top:16px;font-weight:700}
+  footer{text-align:center;padding:28px 16px;color:#7a6a58}
+  footer a{color:#b45309}
+  @media(max-width:700px){.grid{grid-template-columns:1fr}header h1{font-size:32px}}
+</style>
+</head>
+<body>
+<div class="banner">Preview concept — not the business's official site</div>
+<header>
+  <div class="kicker">St. Augustine, Florida</div>
+  <h1>St. Augustine Specialty Services</h1>
+  <p>Handyman, painting and pressure washing in St. Augustine.</p>
+  <div class="cta-row">
+    <a class="btn btn-call" href="tel:+14788085052">Call (478) 808-5052</a>
+    <a class="btn btn-mail" href="mailto:noles3467@gmail.com">Email Us</a>
+  </div>
+</header>
+<main>
+  <div class="grid">
+    <div class="card"><h3>Pressure Washing</h3><p>Handyman, painting and pressure washing in St. Augustine.</p></div><div class="card"><h3>Handyman Services</h3><p>Handyman, painting and pressure washing in St. Augustine.</p></div><div class="card"><h3>Painting &amp; Repairs</h3><p>Handyman, painting and pressure washing in St. Augustine.</p></div>
+  </div>
+  <section class="contact">
+    <h2>Get in touch</h2>
+    <p><strong>Address:</strong> St. Augustine, FL</p>
+    <p><strong>Phone:</strong> <a href="tel:+14788085052">(478) 808-5052</a></p>
+    <p><strong>Email:</strong> <a href="mailto:noles3467@gmail.com">noles3467@gmail.com</a></p>
+  </section>
+  <section>
+    <h2>Request a quote</h2>
+    <form onsubmit="event.preventDefault();document.getElementById('ok').style.display='block';this.reset();">
+      <label for="n5">Your name</label>
+      <input id="n5" type="text" required>
+      <label for="p5">Phone</label>
+      <input id="p5" type="tel" required>
+      <label for="m5">What work do you need done?</label>
+      <textarea id="m5" rows="4" required></textarea>
+      <button type="submit">Request a quote</button>
+    </form>
+    <div class="success" id="ok">Thank you — your request is noted. For the fastest reply, please call or email us at the contacts above. (Preview form — messages aren't sent yet.)</div>
+  </section>
+</main>
+<footer>
+  <p>St. Augustine Specialty Services — St. Augustine, FL</p>
+  <p><a href="tel:+14788085052">(478) 808-5052</a> · <a href="mailto:noles3467@gmail.com">noles3467@gmail.com</a></p>
+  <p style="margin-top:10px;font-size:13px">Preview concept — not the business's official site</p>
+</footer>
+</body>
+</html>

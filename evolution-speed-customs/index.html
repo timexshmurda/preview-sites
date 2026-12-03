@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Evolution Speed &amp; Customs | West Palm Beach, FL</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; color: #e8f0fa; background: #0a1628; line-height: 1.6; }
+  .preview { background: #00b4ff; color: #0a1628; text-align: center; padding: 10px 16px; font-size: 14px; font-weight: bold; }
+  header { background: #12233d; padding: 52px 20px; text-align: center; }
+  header h1 { font-size: 42px; letter-spacing: 1px; text-transform: uppercase; }
+  header h1 span { color: #00b4ff; }
+  header p { color: #93a8c4; font-size: 18px; margin-top: 10px; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 40px 0; }
+  h2 { color: #00b4ff; font-size: 26px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 20px; }
+  .services { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .services.strip { grid-template-columns: repeat(4, 1fr); }
+  .services.centered { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; }
+  .services.list { display: block; }
+  .card { background: #12233d; border-left: 4px solid #00b4ff; padding: 20px; }
+  .services.strip .card { border-left: none; border-top: 4px solid #00b4ff; }
+  .services.centered .card { border-left: none; border-top: 3px solid #00b4ff; text-align: center; }
+  .card h3 { color: #e8f0fa; margin-bottom: 6px; }
+  .card p { color: #93a8c4; }
+  .row { display: flex; gap: 16px; background: #12233d; padding: 18px 20px; margin-bottom: 12px; border-left: 4px solid #00b4ff; }
+  .row h3 { color: #e8f0fa; }
+  .row p { color: #93a8c4; }
+  .num { font-size: 28px; font-weight: bold; color: #00b4ff; }
+  .callbar { background: #00b4ff; color: #0a1628; text-align: center; padding: 28px 20px; }
+  .callbar a { color: #0a1628; font-size: 28px; font-weight: bold; text-decoration: none; }
+  form { background: #12233d; padding: 26px; }
+  label { display: block; margin: 12px 0 4px; font-weight: bold; color: #e8f0fa; }
+  input, textarea { width: 100%; padding: 11px; border: 1px solid #93a8c4; background: #0a1628; color: #e8f0fa; font-family: inherit; font-size: 16px; }
+  button { background: #00b4ff; color: #0a1628; border: none; padding: 13px 30px; font-size: 17px; font-weight: bold; margin-top: 16px; cursor: pointer; font-family: inherit; }
+  #form-success { display: none; background: #12233d; border: 2px solid #00b4ff; color: #e8f0fa; padding: 14px; margin-top: 16px; }
+  .reviews { text-align: center; color: #93a8c4; font-style: italic; padding: 24px 20px; }
+  footer { background: #12233d; color: #93a8c4; text-align: center; padding: 26px 16px; font-size: 14px; line-height: 1.8; }
+  footer a { color: #00b4ff; }
+  header { border-bottom: 5px solid #00b4ff; }
+  @media (max-width: 600px) { .services, .services.strip { grid-template-columns: 1fr; } header h1 { font-size: 30px; } .callbar a { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="preview">Preview concept &mdash; not the business&rsquo;s official site</div>
+<header>
+  <h1>Evolution <span>Speed &amp; Customs</span></h1>
+  <p>Auto Restoration in West Palm Beach, Florida</p>
+</header>
+<div class="wrap">
+  <section>
+    <h2>Our Services</h2>
+    <div class="services strip"><div class="card"><h3>Classic Restoration</h3><p>Bringing older and classic vehicles back to life.</p></div><div class="card"><h3>Custom Builds</h3><p>Custom work tailored to your vehicle and your ideas.</p></div><div class="card"><h3>Paint &amp; Body</h3><p>Bodywork and paint for a clean, finished look.</p></div><div class="card"><h3>Engine Work</h3><p>Engine service and performance work.</p></div></div>
+  </section>
+</div>
+<div class="callbar">
+  <p>Call us today</p>
+  <a href="tel:+15613703926">561-370-3926</a>
+</div>
+<div class="wrap">
+  <section>
+    <h2>Request a Quote</h2>
+    <form onsubmit="event.preventDefault(); document.getElementById('form-success').style.display='block'; this.reset();">
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" required>
+      <label for="phone">Phone</label>
+      <input id="phone" name="phone" type="tel">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+      <label for="msg">Vehicle &amp; project details</label>
+      <textarea id="msg" name="message" rows="4" required></textarea>
+      <button type="submit">Send Request</button>
+      <div id="form-success">Thank you &mdash; your request has been received. We will be in touch soon.</div>
+    </form>
+  </section>
+</div>
+<div class="reviews">Customer reviews will appear here.</div>
+<footer>
+  Preview concept &mdash; not the business&rsquo;s official site<br>
+  Evolution Speed &amp; Customs &middot; 6537 Southern Blvd #9 Ste 9, West Palm Beach, FL 33413<br>
+  Phone <a href="tel:+15613703926">561-370-3926</a> &middot; Email <a href="mailto:evolutionspeed.customs@gmail.com">evolutionspeed.customs@gmail.com</a>
+</footer>
+</body>
+</html>
