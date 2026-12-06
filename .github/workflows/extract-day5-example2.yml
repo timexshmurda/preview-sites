@@ -1,0 +1,21 @@
+name: Extract day5-example2-deploy.zip
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip deploy archive
+        run: |
+          unzip -o day5-example2-deploy.zip
+          ls -R mikes-garage-and-wrecker-service
+      - name: Commit extracted files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Extract day5-example2-deploy.zip contents" || echo "nothing to commit"
+          git push
