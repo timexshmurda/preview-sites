@@ -1,0 +1,24 @@
+name: Extract day6-part2.zip
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip day6-part2.zip
+        run: |
+          unzip -o day6-part2.zip
+          ls -d */ | head -60
+      - name: Commit extracted files
+        run: |
+          git config user.name "timexshmurda"
+          git config user.email "israelsoyinka059@gmail.com"
+          git add -A
+          git commit -m "Extract day6-part2.zip (40 new preview sites)" || echo "Nothing to commit"
+          git push
