@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flynn&#x27;s Diving Co. — Commercial Diving in St. Augustine, FL</title>
+<meta name="description" content="Commercial diving in St. Augustine — hull cleaning, underwater welding and cutting, dock and bridge inspection, and boat watch. Veteran-owned, ADCI &amp; DCBC certified.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui, -apple-system, 'Segoe UI', sans-serif;background:#F2F7F9;color:#0F2233;line-height:1.6;font-size:16px}
+h1,h2,h3{font-family:Georgia, 'Palatino Linotype', 'Times New Roman', serif;line-height:1.15;color:#0F2233}
+a{color:#0369A1}
+img{max-width:100%;display:block;border-radius:12px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+header.site{position:sticky;top:0;z-index:50;background:#FFFFFF;border-bottom:1px solid #D1DEE7}
+header.site .wrap{display:flex;align-items:center;gap:12px;padding-top:12px;padding-bottom:12px}
+.brand{font-family:Georgia, 'Palatino Linotype', 'Times New Roman', serif;font-weight:700;font-size:1.15rem;flex:1;line-height:1.2}
+.brand small{display:block;font-family:system-ui, -apple-system, 'Segoe UI', sans-serif;font-weight:400;font-size:.72rem;color:#4C6478;letter-spacing:.06em;text-transform:uppercase}
+.btn{display:inline-block;background:#0369A1;color:#FFFFFF;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:700;border:0;cursor:pointer;font-size:1rem}
+.btn.ghost{background:transparent;color:#0369A1;border:2px solid #0369A1}
+.tel{font-weight:700;text-decoration:none;color:#0F2233;white-space:nowrap}
+.badge{display:inline-block;background:#D2E4EF;color:#0F2233;font-size:.78rem;font-weight:700;padding:6px 12px;border-radius:999px;margin-bottom:14px}
+.hero{background:#061826;color:#EFF6FA;padding:44px 0 40px}
+.hero h1{font-size:2.15rem;margin-bottom:12px;color:#EFF6FA}
+.hero p.lede{font-size:1.08rem;max-width:640px;margin-bottom:18px;opacity:.92}
+.hero .cta-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.hero .cta-row .btn.ghost{border-color:#EFF6FA;color:#EFF6FA}
+.hero-split{display:grid;gap:24px}
+@media(min-width:760px){.hero-split{grid-template-columns:1.15fr .85fr;align-items:center}.hero h1{font-size:2.7rem}}
+.hero-img{border-radius:14px;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.widget{background:#FFFFFF;color:#0F2233;border:1px solid #D1DEE7;border-radius:14px;padding:16px 18px;margin-top:16px;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+.widget strong{color:#0369A1}
+section{padding:40px 0}
+section h2{font-size:1.6rem;margin-bottom:8px}
+section .sub{color:#4C6478;margin-bottom:22px;max-width:640px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:760px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{background:#FFFFFF;border:1px solid #D1DEE7;border-radius:12px;padding:16px;text-align:center}
+.stat b{display:block;font-family:Georgia, 'Palatino Linotype', 'Times New Roman', serif;font-size:1.5rem;color:#0369A1}
+.stat span{font-size:.85rem;color:#4C6478}
+.cards{display:grid;gap:14px}
+@media(min-width:760px){.cards{grid-template-columns:repeat(3,1fr)}}
+.card{background:#FFFFFF;border:1px solid #D1DEE7;border-radius:12px;padding:18px}
+.card h3{font-size:1.08rem;margin-bottom:6px}
+.card p{font-size:.95rem;color:#4C6478}
+.tag{display:inline-block;margin-top:10px;font-size:.78rem;font-weight:700;color:#0369A1;background:#D2E4EF;padding:4px 10px;border-radius:999px}
+.darkband{background:#061826;color:#E8F1F6}
+.darkband h2,.darkband h3{color:#E8F1F6}
+.darkband .sub{color:#E8F1F6;opacity:.75}
+.darkband .card{background:transparent;border-color:rgba(255,255,255,.25);color:#E8F1F6}
+.darkband .card p{color:#E8F1F6;opacity:.8}
+.gallery{display:grid;gap:14px}
+@media(min-width:760px){.gallery{grid-template-columns:repeat(3,1fr)}}
+.gallery figure figcaption{font-size:.85rem;color:#4C6478;margin-top:8px}
+.note{font-size:.85rem;color:#4C6478;margin-top:14px;font-style:italic}
+.review{background:#FFFFFF;border:1px solid #D1DEE7;border-radius:12px;padding:18px}
+.review .stars{color:#D97706;font-size:1.1rem;letter-spacing:.1em}
+.review blockquote{font-size:.98rem;margin:8px 0}
+.review cite{font-style:normal;font-weight:700;font-size:.9rem}
+.review cite span{display:block;font-weight:400;color:#4C6478;font-size:.82rem}
+.faq{border:1px solid #D1DEE7;border-radius:12px;background:#FFFFFF;margin-bottom:10px;overflow:hidden}
+.faq button{width:100%;text-align:left;background:none;border:0;padding:16px 18px;font-size:1rem;font-weight:700;font-family:system-ui, -apple-system, 'Segoe UI', sans-serif;color:#0F2233;cursor:pointer;display:flex;justify-content:space-between;gap:12px}
+.faq .ans{display:none;padding:0 18px 16px;color:#4C6478}
+.faq.open .ans{display:block}
+.offer{background:#0369A1;color:#FFFFFF;border-radius:16px;padding:28px 22px;text-align:center}
+.offer h2{color:#FFFFFF;font-size:1.7rem}
+.offer p{margin:10px auto;max-width:560px}
+.offer .price{font-family:Georgia, 'Palatino Linotype', 'Times New Roman', serif;font-size:2.4rem;font-weight:700}
+form.quote{background:#FFFFFF;border:1px solid #D1DEE7;border-radius:14px;padding:22px;max-width:640px;margin:0 auto}
+form.quote label{display:block;font-weight:700;font-size:.9rem;margin:12px 0 4px}
+form.quote input,form.quote select,form.quote textarea{width:100%;padding:12px;border:1px solid #D1DEE7;border-radius:8px;font-size:1rem;font-family:system-ui, -apple-system, 'Segoe UI', sans-serif;background:#F2F7F9;color:#0F2233}
+form.quote .btn{width:100%;margin-top:16px}
+.success{display:none;background:#D2E4EF;border-radius:12px;padding:22px;text-align:center}
+footer{background:#061826;color:#E8F1F6;padding:36px 0 28px;font-size:.92rem}
+footer a{color:#E8F1F6}
+footer h3{color:#E8F1F6;margin-bottom:8px}
+.footgrid{display:grid;gap:20px}
+@media(min-width:760px){.footgrid{grid-template-columns:1fr 1fr 1fr}}
+.preview-mark{text-align:center;font-size:.8rem;opacity:.75;margin-top:24px;border-top:1px solid rgba(255,255,255,.2);padding-top:16px}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<div class="brand">Flynn&#x27;s Diving Co.<small>Commercial Diving &middot; St. Augustine</small></div>
+<a class="tel" href="tel:+14063843176">(406) 384-3176</a>
+<a class="btn" href="#quote">Call for a dive quote</a></div></header>
+<section class="hero"><div class="wrap"><span class="badge">Preview concept &mdash; not the business&rsquo;s official site</span><h1>Flynn&#x27;s Diving Co.</h1>
+<p class="lede">Commercial diving in St. Augustine — hull cleaning, underwater welding and cutting, dock and bridge inspection, and boat watch. Veteran-owned, ADCI &amp; DCBC certified.</p><div class="cta-row"><a class="btn" href="tel:+14063843176">Call (406) 384-3176</a><a class="btn ghost" href="#quote">Call for a dive quote</a></div></div></section>
+<section style="padding-top:0"><div class="wrap"><img class="hero-img" src="images/photo-1.jpg" alt="Flynn&#x27;s Diving Co. — Hull cleaning, below the waterline"><div class="stats" style="margin-top:14px"><div class="stat"><b>ADCI</b><span>certified</span></div><div class="stat"><b>DCBC</b><span>certified</span></div><div class="stat"><b>Veteran</b><span>owned</span></div><div class="stat"><b>Travis Flynn</b><span>owner &amp; diver</span></div></div></div></section>
+<section><div class="wrap"><h2>What we do</h2>
+<p class="sub">Services from Flynn&#x27;s Diving Co. in St. Augustine and the surrounding area.</p>
+<div class="cards"><div class="card"><h3>Hull Cleaning</h3><p>Boat hulls cleaned below the waterline — growth removed, performance and fuel economy restored.</p><span class="tag">Boats</span></div><div class="card"><h3>Underwater Welding &amp; Burning</h3><p>Cutting and welding done underwater, for repairs that cannot wait for a haul-out.</p><span class="tag">Specialist</span></div><div class="card"><h3>Dock &amp; Bridge Inspection</h3><p>Underwater inspection of docks, pilings and bridges — documented with photos and a written report.</p><span class="tag">Inspections</span></div><div class="card"><h3>Boat Watch</h3><p>Regular underwater checks on your boat while you are away — hull, lines, zincs and running gear.</p><span class="tag">While away</span></div><div class="card"><h3>Prop &amp; Running Gear</h3><p>Props, shafts and rudders cleaned and inspected, with zincs replaced as needed.</p><span class="tag">Running gear</span></div><div class="card"><h3>Salvage &amp; Recovery</h3><p>Small salvage and recovery jobs — call and describe the situation for a straight answer.</p><span class="tag">Call us</span></div></div></div></section><section class="darkband"><div class="wrap"><h2>Why Flynn&#x27;s Diving?</h2>
+<p class="sub">Owner Travis Flynn is a commercial diver, ADCI &amp; DCBC certified. Veteran-owned.</p>
+<p>Serving St. Augustine · Northeast Florida coast · marinas &amp; docks. Mon–Sat, by appointment.</p></div></section><section><div class="wrap"><h2>Recent work</h2>
+<p class="sub">A look at the kind of work Flynn&#x27;s Diving does.</p>
+<div class="gallery"><figure><img src="images/photo-1.jpg" alt="Hull cleaning, below the waterline"><figcaption>Hull cleaning, below the waterline</figcaption></figure><figure><img src="images/photo-2.jpg" alt="Underwater welding &amp; cutting"><figcaption>Underwater welding &amp; cutting</figcaption></figure><figure><img src="images/photo-3.jpg" alt="Docks, pilings &amp; bridges inspected"><figcaption>Docks, pilings &amp; bridges inspected</figcaption></figure></div>
+<p class="note">Photos shown are representative images for this preview &mdash; the business&rsquo;s own photos will replace them.</p></div></section><section><div class="wrap"><div class="offer"><h2>Straightforward, local service</h2>
+<p>Owner Travis Flynn is a commercial diver, ADCI &amp; DCBC certified. Veteran-owned.</p><p>Verified customer reviews will appear here once collected &mdash; ask us for references from recent jobs in St. Augustine.</p></div></div></section><section><div class="wrap"><h2>Frequently asked questions</h2>
+<p class="sub">Real answers about working with Flynn&#x27;s Diving.</p><div class="faq"><button type="button">Are you certified?<span>+</span></button><div class="ans">Yes. Travis Flynn is ADCI and DCBC certified as a commercial diver, and the company is veteran-owned.</div></div><div class="faq"><button type="button">How often should a hull be cleaned in Florida?<span>+</span></button><div class="ans">Every one to two months in warm water is typical for a boat that stays in the water. Growth is fast here and it costs you speed and fuel.</div></div><div class="faq"><button type="button">Can you weld underwater?<span>+</span></button><div class="ans">Yes — underwater welding and burning (cutting) are core services, for repairs that cannot wait for a haul-out.</div></div><div class="faq"><button type="button">Do you inspect docks and bridges?<span>+</span></button><div class="ans">Yes — dock, piling and bridge inspections are done underwater and documented with photos and a written report.</div></div><div class="faq"><button type="button">What is boat watch?<span>+</span></button><div class="ans">Regular underwater checks on your boat while you are away — hull condition, lines, zincs and running gear, reported back to you.</div></div><div class="faq"><button type="button">How do I get a quote?<span>+</span></button><div class="ans">Call or email with the boat, the location and what you need. You get a straight price before any diving starts.</div></div></div></section>
+<section id="quote"><div class="wrap">
+<div class="offer"><p class="price">$200 one-time</p><h2>A new website for Flynn&#x27;s Diving</h2>
+<p>$200 one-time for the website, first year hosting included. Domain name paid separately.</p></div>
+<div style="height:28px"></div>
+<h2 style="text-align:center">Get a free quote</h2>
+<p class="sub" style="text-align:center;margin-left:auto;margin-right:auto">Tell us what you need and we&rsquo;ll get back to you with a price and a start date &mdash; no obligation.</p>
+<p style="text-align:center;margin-bottom:14px">Prefer to talk? <a href="tel:+14063843176">(406) 384-3176</a></p>
+<form class="quote" id="quote-form">
+<label for="q-name">Your name</label><input id="q-name" name="name" required autocomplete="name">
+<label for="q-contact">Phone or email</label><input id="q-contact" name="contact" required autocomplete="tel">
+<label for="q-service">Service needed</label><select id="q-service" name="service"><option>Hull Cleaning</option><option>Underwater Welding &amp; Burning</option><option>Dock &amp; Bridge Inspection</option><option>Boat Watch</option><option>Prop &amp; Running Gear</option><option>Salvage &amp; Recovery</option><option>Something else</option></select>
+<label for="q-msg">Tell us about the job</label><textarea id="q-msg" name="message" rows="4" required></textarea>
+<button class="btn" type="submit">Request my free quote</button>
+</form>
+<div class="success" id="quote-success"><h3>Thanks &mdash; request received.</h3>
+<p>We&rsquo;ll be in touch shortly. If it&rsquo;s urgent, call <a href="tel:+14063843176">(406) 384-3176</a>.</p></div>
+</div></section>
+<footer><div class="wrap"><div class="footgrid">
+<div><h3>Flynn&#x27;s Diving Co.</h3><p>Commercial Diving &mdash; St. Augustine, Florida</p>
+<p style="margin-top:10px">A new website for this business: $200 one-time, first year hosting included. Domain name paid separately.</p></div>
+<div><p style="margin-top:10px"><strong>Hours</strong><br>Mon–Sat, by appointment</p>
+<p style="margin-top:10px"><strong>Service area</strong><br>St. Augustine · Northeast Florida coast · marinas &amp; docks</p></div>
+<div><p><strong>Phone</strong><br><a href="tel:+14063843176">(406) 384-3176</a></p>
+<p style="margin-top:10px"><strong>Email</strong><br><a href="mailto:travis@flynnsdiving.com">travis@flynnsdiving.com</a></p></div>
+</div><p class="preview-mark">Preview concept &mdash; not the business&rsquo;s official site. Built as a website preview for Flynn&#x27;s Diving Co..</p></div></footer>
+<script>
+document.querySelectorAll('.faq button').forEach(function(b){
+  b.addEventListener('click',function(){var f=b.parentElement;var open=f.classList.contains('open');
+  document.querySelectorAll('.faq').forEach(function(x){x.classList.remove('open')});
+  if(!open){f.classList.add('open');}});
+});
+document.getElementById('quote-form').addEventListener('submit',function(e){
+  e.preventDefault();
+  var f=e.target;
+  if(!f.checkValidity()){f.reportValidity();return;}
+  f.style.display='none';
+  document.getElementById('quote-success').style.display='block';
+  document.getElementById('quote-success').scrollIntoView({behavior:'smooth',block:'center'});
+});
+</script>
+</body>
+</html>

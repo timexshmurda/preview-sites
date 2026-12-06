@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C&amp;R Innovations Inc — Trucking in Jacksonville, FL</title>
+<meta name="description" content="A Jacksonville carrier since 2007 — 4 trucks, 4 drivers, FMCSA Satisfactory safety rating, running 312,432 miles in 2025. USDOT 1594328, MC-589830.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui, -apple-system, 'Segoe UI', sans-serif;background:#F5F8F5;color:#17251D;line-height:1.6;font-size:16px}
+h1,h2,h3{font-family:system-ui, -apple-system, 'Segoe UI', 'Trebuchet MS', sans-serif;line-height:1.15;color:#17251D}
+a{color:#166534}
+img{max-width:100%;display:block;border-radius:12px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+header.site{position:sticky;top:0;z-index:50;background:#FFFFFF;border-bottom:1px solid #D6E2D8}
+header.site .wrap{display:flex;align-items:center;gap:12px;padding-top:12px;padding-bottom:12px}
+.brand{font-family:system-ui, -apple-system, 'Segoe UI', 'Trebuchet MS', sans-serif;font-weight:700;font-size:1.15rem;flex:1;line-height:1.2}
+.brand small{display:block;font-family:system-ui, -apple-system, 'Segoe UI', sans-serif;font-weight:400;font-size:.72rem;color:#55685B;letter-spacing:.06em;text-transform:uppercase}
+.btn{display:inline-block;background:#166534;color:#FFFFFF;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:700;border:0;cursor:pointer;font-size:1rem}
+.btn.ghost{background:transparent;color:#166534;border:2px solid #166534}
+.tel{font-weight:700;text-decoration:none;color:#17251D;white-space:nowrap}
+.badge{display:inline-block;background:#D4E8D8;color:#17251D;font-size:.78rem;font-weight:700;padding:6px 12px;border-radius:999px;margin-bottom:14px}
+.hero{background:#0F241C;color:#F0F7F1;padding:44px 0 40px}
+.hero h1{font-size:2.15rem;margin-bottom:12px;color:#F0F7F1}
+.hero p.lede{font-size:1.08rem;max-width:640px;margin-bottom:18px;opacity:.92}
+.hero .cta-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.hero .cta-row .btn.ghost{border-color:#F0F7F1;color:#F0F7F1}
+.hero-split{display:grid;gap:24px}
+@media(min-width:760px){.hero-split{grid-template-columns:1.15fr .85fr;align-items:center}.hero h1{font-size:2.7rem}}
+.hero-img{border-radius:14px;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.widget{background:#FFFFFF;color:#17251D;border:1px solid #D6E2D8;border-radius:14px;padding:16px 18px;margin-top:16px;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+.widget strong{color:#166534}
+section{padding:40px 0}
+section h2{font-size:1.6rem;margin-bottom:8px}
+section .sub{color:#55685B;margin-bottom:22px;max-width:640px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:760px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{background:#FFFFFF;border:1px solid #D6E2D8;border-radius:12px;padding:16px;text-align:center}
+.stat b{display:block;font-family:system-ui, -apple-system, 'Segoe UI', 'Trebuchet MS', sans-serif;font-size:1.5rem;color:#166534}
+.stat span{font-size:.85rem;color:#55685B}
+.cards{display:grid;gap:14px}
+@media(min-width:760px){.cards{grid-template-columns:repeat(3,1fr)}}
+.card{background:#FFFFFF;border:1px solid #D6E2D8;border-radius:12px;padding:18px}
+.card h3{font-size:1.08rem;margin-bottom:6px}
+.card p{font-size:.95rem;color:#55685B}
+.tag{display:inline-block;margin-top:10px;font-size:.78rem;font-weight:700;color:#166534;background:#D4E8D8;padding:4px 10px;border-radius:999px}
+.darkband{background:#0F241C;color:#EAF3EC}
+.darkband h2,.darkband h3{color:#EAF3EC}
+.darkband .sub{color:#EAF3EC;opacity:.75}
+.darkband .card{background:transparent;border-color:rgba(255,255,255,.25);color:#EAF3EC}
+.darkband .card p{color:#EAF3EC;opacity:.8}
+.gallery{display:grid;gap:14px}
+@media(min-width:760px){.gallery{grid-template-columns:repeat(3,1fr)}}
+.gallery figure figcaption{font-size:.85rem;color:#55685B;margin-top:8px}
+.note{font-size:.85rem;color:#55685B;margin-top:14px;font-style:italic}
+.review{background:#FFFFFF;border:1px solid #D6E2D8;border-radius:12px;padding:18px}
+.review .stars{color:#D97706;font-size:1.1rem;letter-spacing:.1em}
+.review blockquote{font-size:.98rem;margin:8px 0}
+.review cite{font-style:normal;font-weight:700;font-size:.9rem}
+.review cite span{display:block;font-weight:400;color:#55685B;font-size:.82rem}
+.faq{border:1px solid #D6E2D8;border-radius:12px;background:#FFFFFF;margin-bottom:10px;overflow:hidden}
+.faq button{width:100%;text-align:left;background:none;border:0;padding:16px 18px;font-size:1rem;font-weight:700;font-family:system-ui, -apple-system, 'Segoe UI', sans-serif;color:#17251D;cursor:pointer;display:flex;justify-content:space-between;gap:12px}
+.faq .ans{display:none;padding:0 18px 16px;color:#55685B}
+.faq.open .ans{display:block}
+.offer{background:#166534;color:#FFFFFF;border-radius:16px;padding:28px 22px;text-align:center}
+.offer h2{color:#FFFFFF;font-size:1.7rem}
+.offer p{margin:10px auto;max-width:560px}
+.offer .price{font-family:system-ui, -apple-system, 'Segoe UI', 'Trebuchet MS', sans-serif;font-size:2.4rem;font-weight:700}
+form.quote{background:#FFFFFF;border:1px solid #D6E2D8;border-radius:14px;padding:22px;max-width:640px;margin:0 auto}
+form.quote label{display:block;font-weight:700;font-size:.9rem;margin:12px 0 4px}
+form.quote input,form.quote select,form.quote textarea{width:100%;padding:12px;border:1px solid #D6E2D8;border-radius:8px;font-size:1rem;font-family:system-ui, -apple-system, 'Segoe UI', sans-serif;background:#F5F8F5;color:#17251D}
+form.quote .btn{width:100%;margin-top:16px}
+.success{display:none;background:#D4E8D8;border-radius:12px;padding:22px;text-align:center}
+footer{background:#0F241C;color:#EAF3EC;padding:36px 0 28px;font-size:.92rem}
+footer a{color:#EAF3EC}
+footer h3{color:#EAF3EC;margin-bottom:8px}
+.footgrid{display:grid;gap:20px}
+@media(min-width:760px){.footgrid{grid-template-columns:1fr 1fr 1fr}}
+.preview-mark{text-align:center;font-size:.8rem;opacity:.75;margin-top:24px;border-top:1px solid rgba(255,255,255,.2);padding-top:16px}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<div class="brand">C&amp;R Innovations Inc<small>Trucking &middot; Jacksonville</small></div>
+<a class="tel" href="tel:+19043181778">(904) 318-1778</a>
+<a class="btn" href="#quote">Get a rate on your load</a></div></header>
+<section class="hero"><div class="wrap hero-split"><div><span class="badge">Preview concept &mdash; not the business&rsquo;s official site</span><h1>C&amp;R Innovations Inc</h1>
+<p class="lede">A Jacksonville carrier since 2007 — 4 trucks, 4 drivers, FMCSA Satisfactory safety rating, running 312,432 miles in 2025. USDOT 1594328, MC-589830.</p><div class="cta-row"><a class="btn" href="tel:+19043181778">Call (904) 318-1778</a><a class="btn ghost" href="#quote">Get a rate on your load</a></div></div>
+<div><img class="hero-img" src="images/photo-1.jpg" alt="C&amp;R Innovations Inc — 4 trucks, running since 2007"></div></div></section>
+<section class="darkband"><div class="wrap"><h2>Why C&amp;R Innovations?</h2>
+<p class="sub">USDOT 1594328 · MC-589830 · FMCSA safety rating: Satisfactory. First registered January 2007.</p>
+<p>Serving Jacksonville · Southeast US · nationwide. Dispatch Mon–Fri, 8am–6pm.</p></div></section><section><div class="wrap"><h2>What we do</h2>
+<p class="sub">Services from C&amp;R Innovations Inc in Jacksonville and the surrounding area.</p>
+<div class="cards"><div class="card"><h3>Full Truckload (FTL)</h3><p>Dedicated trucks for full loads, direct from pickup to delivery.</p><span class="tag">4 trucks</span></div><div class="card"><h3>Regional Freight</h3><p>Southeast lanes out of Jacksonville, with regular runs across the region.</p><span class="tag">Regional</span></div><div class="card"><h3>Dry Van</h3><p>General freight in dry vans — secured, tracked, delivered as loaded.</p><span class="tag">Tracked</span></div><div class="card"><h3>Dedicated Runs</h3><p>Repeat lanes on a fixed schedule for shippers who need reliability week after week.</p><span class="tag">Contract</span></div><div class="card"><h3>Expedited Freight</h3><p>Time-critical loads moved fast — call dispatch and get a truck rolling.</p><span class="tag">Fast</span></div><div class="card"><h3>Drop &amp; Hook</h3><p>Trailer pools and drop-and-hook for shippers who cannot wait on a live unload.</p><span class="tag">Flexible</span></div></div></div></section><section><div class="wrap"><div class="offer"><h2>Straightforward, local service</h2>
+<p>USDOT 1594328 · MC-589830 · FMCSA safety rating: Satisfactory. First registered January 2007.</p><p>Verified customer reviews will appear here once collected &mdash; ask us for references from recent jobs in Jacksonville.</p></div></div></section><section><div class="wrap"><h2>Recent work</h2>
+<p class="sub">A look at the kind of work C&amp;R Innovations does.</p>
+<div class="gallery"><figure><img src="images/photo-1.jpg" alt="4 trucks, running since 2007"><figcaption>4 trucks, running since 2007</figcaption></figure><figure><img src="images/photo-2.jpg" alt="Southeast lanes from Jacksonville"><figcaption>Southeast lanes from Jacksonville</figcaption></figure><figure><img src="images/photo-3.jpg" alt="Satisfactory FMCSA safety rating"><figcaption>Satisfactory FMCSA safety rating</figcaption></figure></div>
+<p class="note">Photos shown are representative images for this preview &mdash; the business&rsquo;s own photos will replace them.</p></div></section><section><div class="wrap"><div class="stats"><div class="stat"><b>4</b><span>trucks · 4 drivers</span></div><div class="stat"><b>312,432</b><span>miles in 2025</span></div><div class="stat"><b>Satisfactory</b><span>FMCSA safety rating</span></div><div class="stat"><b>Since 2007</b><span>on the road</span></div></div>
+<p class="note">USDOT 1594328 · MC-589830 · FMCSA safety rating: Satisfactory. First registered January 2007.</p></div></section><section><div class="wrap"><h2>Frequently asked questions</h2>
+<p class="sub">Real answers about working with C&amp;R Innovations.</p><div class="faq"><button type="button">Are you an active, authorized carrier?<span>+</span></button><div class="ans">Yes. C&amp;R Innovations Inc is USDOT 1594328, MC-589830, active with FMCSA and authorized for-hire for property.</div></div><div class="faq"><button type="button">What is your safety rating?<span>+</span></button><div class="ans">Satisfactory — the FMCSA safety rating, held since 2012. The fleet ran 312,432 miles in 2025 with zero reportable crashes in the last 24 months.</div></div><div class="faq"><button type="button">How long have you been running?<span>+</span></button><div class="ans">First registered in January 2007 — nearly two decades on the road out of Jacksonville.</div></div><div class="faq"><button type="button">How do I get a rate?<span>+</span></button><div class="ans">Call dispatch with pickup, delivery, weight and dates for a straight rate on your load.</div></div><div class="faq"><button type="button">What lanes do you cover?<span>+</span></button><div class="ans">Southeast regional from Jacksonville is home base, with nationwide full-truckload capability.</div></div><div class="faq"><button type="button">Can you handle contract work?<span>+</span></button><div class="ans">Yes — dedicated runs and contract lanes are welcome. Talk to dispatch about a standing schedule.</div></div></div></section>
+<section id="quote"><div class="wrap">
+<div class="offer"><p class="price">$200 one-time</p><h2>A new website for C&amp;R Innovations</h2>
+<p>$200 one-time for the website, first year hosting included. Domain name paid separately.</p></div>
+<div style="height:28px"></div>
+<h2 style="text-align:center">Get a free quote</h2>
+<p class="sub" style="text-align:center;margin-left:auto;margin-right:auto">Tell us what you need and we&rsquo;ll get back to you with a price and a start date &mdash; no obligation.</p>
+<p style="text-align:center;margin-bottom:14px">Prefer to talk? <a href="tel:+19043181778">(904) 318-1778</a></p>
+<form class="quote" id="quote-form">
+<label for="q-name">Your name</label><input id="q-name" name="name" required autocomplete="name">
+<label for="q-contact">Phone or email</label><input id="q-contact" name="contact" required autocomplete="tel">
+<label for="q-service">Service needed</label><select id="q-service" name="service"><option>Full Truckload (FTL)</option><option>Regional Freight</option><option>Dry Van</option><option>Dedicated Runs</option><option>Expedited Freight</option><option>Drop &amp; Hook</option><option>Something else</option></select>
+<label for="q-msg">Tell us about the job</label><textarea id="q-msg" name="message" rows="4" required></textarea>
+<button class="btn" type="submit">Request my free quote</button>
+</form>
+<div class="success" id="quote-success"><h3>Thanks &mdash; request received.</h3>
+<p>We&rsquo;ll be in touch shortly. If it&rsquo;s urgent, call <a href="tel:+19043181778">(904) 318-1778</a>.</p></div>
+</div></section>
+<footer><div class="wrap"><div class="footgrid">
+<div><h3>C&amp;R Innovations Inc</h3><p>Trucking &mdash; Jacksonville, Florida</p>
+<p style="margin-top:10px">A new website for this business: $200 one-time, first year hosting included. Domain name paid separately.</p></div>
+<div><p><strong>Address</strong><br>6507 Commonwealth Ave, Jacksonville, FL 32254</p><p style="margin-top:10px"><strong>Hours</strong><br>Dispatch Mon–Fri, 8am–6pm</p>
+<p style="margin-top:10px"><strong>Service area</strong><br>Jacksonville · Southeast US · nationwide</p></div>
+<div><p><strong>Phone</strong><br><a href="tel:+19043181778">(904) 318-1778</a></p>
+<p style="margin-top:10px"><strong>Email</strong><br><a href="mailto:rylandhcrider@gmail.com">rylandhcrider@gmail.com</a></p></div>
+</div><p class="preview-mark">Preview concept &mdash; not the business&rsquo;s official site. Built as a website preview for C&amp;R Innovations Inc.</p></div></footer>
+<script>
+document.querySelectorAll('.faq button').forEach(function(b){
+  b.addEventListener('click',function(){var f=b.parentElement;var open=f.classList.contains('open');
+  document.querySelectorAll('.faq').forEach(function(x){x.classList.remove('open')});
+  if(!open){f.classList.add('open');}});
+});
+document.getElementById('quote-form').addEventListener('submit',function(e){
+  e.preventDefault();
+  var f=e.target;
+  if(!f.checkValidity()){f.reportValidity();return;}
+  f.style.display='none';
+  document.getElementById('quote-success').style.display='block';
+  document.getElementById('quote-success').scrollIntoView({behavior:'smooth',block:'center'});
+});
+</script>
+</body>
+</html>
