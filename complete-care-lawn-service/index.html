@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Complete Care Lawn Service | Winter Haven, FL</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Trebuchet MS', Verdana, sans-serif; color: #2a2a1a; background: #faf7ef; line-height: 1.6; }
+  .preview { background: #558b2f; color: #ffffff; text-align: center; padding: 10px 16px; font-size: 14px; font-weight: bold; }
+  header { background: #ffffff; padding: 52px 20px; text-align: center; }
+  header h1 { font-size: 42px; letter-spacing: 1px; text-transform: uppercase; }
+  header h1 span { color: #558b2f; }
+  header p { color: #6f6a4e; font-size: 18px; margin-top: 10px; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 40px 0; }
+  h2 { color: #558b2f; font-size: 26px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 20px; }
+  .services { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .services.strip { grid-template-columns: repeat(4, 1fr); }
+  .services.centered { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; }
+  .services.list { display: block; }
+  .card { background: #ffffff; border-left: 4px solid #558b2f; padding: 20px; }
+  .services.strip .card { border-left: none; border-top: 4px solid #558b2f; }
+  .services.centered .card { border-left: none; border-top: 3px solid #558b2f; text-align: center; }
+  .card h3 { color: #2a2a1a; margin-bottom: 6px; }
+  .card p { color: #6f6a4e; }
+  .row { display: flex; gap: 16px; background: #ffffff; padding: 18px 20px; margin-bottom: 12px; border-left: 4px solid #558b2f; }
+  .row h3 { color: #2a2a1a; }
+  .row p { color: #6f6a4e; }
+  .num { font-size: 28px; font-weight: bold; color: #558b2f; }
+  .callbar { background: #558b2f; color: #ffffff; text-align: center; padding: 28px 20px; }
+  .callbar a { color: #ffffff; font-size: 28px; font-weight: bold; text-decoration: none; }
+  form { background: #ffffff; padding: 26px; }
+  label { display: block; margin: 12px 0 4px; font-weight: bold; color: #2a2a1a; }
+  input, textarea { width: 100%; padding: 11px; border: 1px solid #6f6a4e; background: #faf7ef; color: #2a2a1a; font-family: inherit; font-size: 16px; }
+  button { background: #558b2f; color: #ffffff; border: none; padding: 13px 30px; font-size: 17px; font-weight: bold; margin-top: 16px; cursor: pointer; font-family: inherit; }
+  #form-success { display: none; background: #ffffff; border: 2px solid #558b2f; color: #2a2a1a; padding: 14px; margin-top: 16px; }
+  .reviews { text-align: center; color: #6f6a4e; font-style: italic; padding: 24px 20px; }
+  footer { background: #ffffff; color: #6f6a4e; text-align: center; padding: 26px 16px; font-size: 14px; line-height: 1.8; }
+  footer a { color: #558b2f; }
+  header { border-bottom: 3px solid #558b2f; }
+  @media (max-width: 600px) { .services, .services.strip { grid-template-columns: 1fr; } header h1 { font-size: 30px; } .callbar a { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="preview">Preview concept &mdash; not the business&rsquo;s official site</div>
+<header>
+  <h1>Complete <span>Care Lawn Service</span></h1>
+  <p>Lawn Care in Winter Haven, Florida</p>
+</header>
+<div class="wrap">
+  <section>
+    <h2>Our Services</h2>
+    <div class="services"><div class="card"><h3>Lawn Mowing</h3><p>Regular mowing to keep your yard neat and tidy.</p></div><div class="card"><h3>Edging &amp; Trimming</h3><p>Clean edges along walks, driveways and beds.</p></div><div class="card"><h3>Yard Cleanup</h3><p>Leaves, clippings and debris cleared away.</p></div><div class="card"><h3>Hedge Trimming</h3><p>Shrubs and hedges shaped and kept tidy.</p></div></div>
+  </section>
+</div>
+<div class="callbar">
+  <p>Call us today</p>
+  <a href="tel:+18132101387">813-210-1387</a>
+</div>
+<div class="wrap">
+  <section>
+    <h2>Request a Quote</h2>
+    <form onsubmit="event.preventDefault(); document.getElementById('form-success').style.display='block'; this.reset();">
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" required>
+      <label for="phone">Phone</label>
+      <input id="phone" name="phone" type="tel">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+      <label for="msg">Yard &amp; what you need done</label>
+      <textarea id="msg" name="message" rows="4" required></textarea>
+      <button type="submit">Send Request</button>
+      <div id="form-success">Thank you &mdash; your request has been received. We will be in touch soon.</div>
+    </form>
+  </section>
+</div>
+<div class="reviews">Customer reviews will appear here.</div>
+<footer>
+  Preview concept &mdash; not the business&rsquo;s official site<br>
+  Complete Care Lawn Service &middot; Winter Haven, FL<br>
+  Phone <a href="tel:+18132101387">813-210-1387</a> &middot; Email <a href="mailto:ccls21fl@gmail.com">ccls21fl@gmail.com</a>
+</footer>
+</body>
+</html>

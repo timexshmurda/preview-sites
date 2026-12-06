@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SCB Landscaping | Palm Coast, FL</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, Helvetica, sans-serif; color: #f0f5ec; background: #1a2e1a; line-height: 1.6; }
+  .preview { background: #d9f99d; color: #1a2e1a; text-align: center; padding: 10px 16px; font-size: 14px; font-weight: bold; }
+  header { background: #243d24; padding: 52px 20px; text-align: center; }
+  header h1 { font-size: 42px; letter-spacing: 1px; text-transform: uppercase; }
+  header h1 span { color: #d9f99d; }
+  header p { color: #a8bda0; font-size: 18px; margin-top: 10px; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 40px 0; }
+  h2 { color: #d9f99d; font-size: 26px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 20px; }
+  .services { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .services.strip { grid-template-columns: repeat(4, 1fr); }
+  .services.centered { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; }
+  .services.list { display: block; }
+  .card { background: #243d24; border-left: 4px solid #d9f99d; padding: 20px; }
+  .services.strip .card { border-left: none; border-top: 4px solid #d9f99d; }
+  .services.centered .card { border-left: none; border-top: 3px solid #d9f99d; text-align: center; }
+  .card h3 { color: #f0f5ec; margin-bottom: 6px; }
+  .card p { color: #a8bda0; }
+  .row { display: flex; gap: 16px; background: #243d24; padding: 18px 20px; margin-bottom: 12px; border-left: 4px solid #d9f99d; }
+  .row h3 { color: #f0f5ec; }
+  .row p { color: #a8bda0; }
+  .num { font-size: 28px; font-weight: bold; color: #d9f99d; }
+  .callbar { background: #d9f99d; color: #1a2e1a; text-align: center; padding: 28px 20px; }
+  .callbar a { color: #1a2e1a; font-size: 28px; font-weight: bold; text-decoration: none; }
+  form { background: #243d24; padding: 26px; }
+  label { display: block; margin: 12px 0 4px; font-weight: bold; color: #f0f5ec; }
+  input, textarea { width: 100%; padding: 11px; border: 1px solid #a8bda0; background: #1a2e1a; color: #f0f5ec; font-family: inherit; font-size: 16px; }
+  button { background: #d9f99d; color: #1a2e1a; border: none; padding: 13px 30px; font-size: 17px; font-weight: bold; margin-top: 16px; cursor: pointer; font-family: inherit; }
+  #form-success { display: none; background: #243d24; border: 2px solid #d9f99d; color: #f0f5ec; padding: 14px; margin-top: 16px; }
+  .reviews { text-align: center; color: #a8bda0; font-style: italic; padding: 24px 20px; }
+  footer { background: #243d24; color: #a8bda0; text-align: center; padding: 26px 16px; font-size: 14px; line-height: 1.8; }
+  footer a { color: #d9f99d; }
+  header { background: repeating-linear-gradient(45deg, #243d24 0 18px, #1a2e1a 18px 36px); border-bottom: 5px solid #d9f99d; }
+  @media (max-width: 600px) { .services, .services.strip { grid-template-columns: 1fr; } header h1 { font-size: 30px; } .callbar a { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="preview">Preview concept &mdash; not the business&rsquo;s official site</div>
+<header>
+  <h1>SCB <span>Landscaping</span></h1>
+  <p>Landscaping in Palm Coast, Florida</p>
+</header>
+<div class="wrap">
+  <section>
+    <h2>Our Services</h2>
+    <div class="services list"><div class="row"><span class="num">1</span><div><h3>Landscape Design</h3><p>Planting and layout plans for your yard.</p></div></div><div class="row"><span class="num">2</span><div><h3>Lawn Maintenance</h3><p>Regular mowing, edging and upkeep.</p></div></div><div class="row"><span class="num">3</span><div><h3>Mulch &amp; Planting</h3><p>Fresh mulch and new plantings.</p></div></div><div class="row"><span class="num">4</span><div><h3>Irrigation Checks</h3><p>Checking sprinklers and watering coverage.</p></div></div></div>
+  </section>
+</div>
+<div class="callbar">
+  <p>Call us today</p>
+  <a href="tel:+13868520258">386-852-0258</a>
+</div>
+<div class="wrap">
+  <section>
+    <h2>Request a Quote</h2>
+    <form onsubmit="event.preventDefault(); document.getElementById('form-success').style.display='block'; this.reset();">
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" required>
+      <label for="phone">Phone</label>
+      <input id="phone" name="phone" type="tel">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+      <label for="msg">Yard & project details</label>
+      <textarea id="msg" name="message" rows="4" required></textarea>
+      <button type="submit">Send Request</button>
+      <div id="form-success">Thank you &mdash; your request has been received. We will be in touch soon.</div>
+    </form>
+  </section>
+</div>
+<div class="reviews">Customer reviews will appear here.</div>
+<footer>
+  Preview concept &mdash; not the business&rsquo;s official site<br>
+  SCB Landscaping &middot; Palm Coast, FL<br>
+  Phone <a href="tel:+13868520258">386-852-0258</a> &middot; Email <a href="mailto:sbelden09@outlook.com">sbelden09@outlook.com</a>
+</footer>
+</body>
+</html>
