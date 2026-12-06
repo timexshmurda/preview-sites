@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>B &amp; P Auto Recovery Services INC | Orlando, FL</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; color: #fbeeee; background: #1a0505; line-height: 1.6; }
+  .preview { background: #e53935; color: #ffffff; text-align: center; padding: 10px 16px; font-size: 14px; font-weight: bold; }
+  header { background: #2b0d0d; padding: 52px 20px; text-align: center; }
+  header h1 { font-size: 42px; letter-spacing: 1px; text-transform: uppercase; }
+  header h1 span { color: #e53935; }
+  header p { color: #d8a3a3; font-size: 18px; margin-top: 10px; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 40px 0; }
+  h2 { color: #e53935; font-size: 26px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 20px; }
+  .services { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .services.strip { grid-template-columns: repeat(4, 1fr); }
+  .services.centered { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; }
+  .services.list { display: block; }
+  .card { background: #2b0d0d; border-left: 4px solid #e53935; padding: 20px; }
+  .services.strip .card { border-left: none; border-top: 4px solid #e53935; }
+  .services.centered .card { border-left: none; border-top: 3px solid #e53935; text-align: center; }
+  .card h3 { color: #fbeeee; margin-bottom: 6px; }
+  .card p { color: #d8a3a3; }
+  .row { display: flex; gap: 16px; background: #2b0d0d; padding: 18px 20px; margin-bottom: 12px; border-left: 4px solid #e53935; }
+  .row h3 { color: #fbeeee; }
+  .row p { color: #d8a3a3; }
+  .num { font-size: 28px; font-weight: bold; color: #e53935; }
+  .callbar { background: #e53935; color: #ffffff; text-align: center; padding: 28px 20px; }
+  .callbar a { color: #ffffff; font-size: 28px; font-weight: bold; text-decoration: none; }
+  form { background: #2b0d0d; padding: 26px; }
+  label { display: block; margin: 12px 0 4px; font-weight: bold; color: #fbeeee; }
+  input, textarea { width: 100%; padding: 11px; border: 1px solid #d8a3a3; background: #1a0505; color: #fbeeee; font-family: inherit; font-size: 16px; }
+  button { background: #e53935; color: #ffffff; border: none; padding: 13px 30px; font-size: 17px; font-weight: bold; margin-top: 16px; cursor: pointer; font-family: inherit; }
+  #form-success { display: none; background: #2b0d0d; border: 2px solid #e53935; color: #fbeeee; padding: 14px; margin-top: 16px; }
+  .reviews { text-align: center; color: #d8a3a3; font-style: italic; padding: 24px 20px; }
+  footer { background: #2b0d0d; color: #d8a3a3; text-align: center; padding: 26px 16px; font-size: 14px; line-height: 1.8; }
+  footer a { color: #e53935; }
+  header { background: repeating-linear-gradient(45deg, #2b0d0d 0 18px, #1a0505 18px 36px); border-bottom: 5px solid #e53935; }
+  @media (max-width: 600px) { .services, .services.strip { grid-template-columns: 1fr; } header h1 { font-size: 30px; } .callbar a { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="preview">Preview concept &mdash; not the business&rsquo;s official site</div>
+<header>
+  <h1>B <span>&amp; P Auto Recovery Services INC</span></h1>
+  <p>Towing/Recovery in Orlando, Florida</p>
+</header>
+<div class="wrap">
+  <section>
+    <h2>Our Services</h2>
+    <div class="services strip"><div class="card"><h3>Vehicle Towing</h3><p>Towing for cars, trucks and more.</p></div><div class="card"><h3>Accident Recovery</h3><p>Recovery help after an accident or breakdown.</p></div><div class="card"><h3>Roadside Assistance</h3><p>Help when your vehicle stops on the road.</p></div><div class="card"><h3>Vehicle Transport</h3><p>Transporting vehicles to where they need to go.</p></div></div>
+  </section>
+</div>
+<div class="callbar">
+  <p>Call us today</p>
+  <a href="tel:+14076842578">(407) 684-2578</a>
+</div>
+<div class="wrap">
+  <section>
+    <h2>Request a Quote</h2>
+    <form onsubmit="event.preventDefault(); document.getElementById('form-success').style.display='block'; this.reset();">
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" required>
+      <label for="phone">Phone</label>
+      <input id="phone" name="phone" type="tel">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+      <label for="msg">Vehicle &amp; location details</label>
+      <textarea id="msg" name="message" rows="4" required></textarea>
+      <button type="submit">Send Request</button>
+      <div id="form-success">Thank you &mdash; your request has been received. We will be in touch soon.</div>
+    </form>
+  </section>
+</div>
+<div class="reviews">Customer reviews will appear here.</div>
+<footer>
+  Preview concept &mdash; not the business&rsquo;s official site<br>
+  B &amp; P Auto Recovery Services INC &middot; 701 Pine St, Orlando, FL 32824<br>
+  Phone <a href="tel:+14076842578">(407) 684-2578</a> &middot; Email <a href="mailto:bpautorecovery@yahoo.com">bpautorecovery@yahoo.com</a>
+</footer>
+</body>
+</html>

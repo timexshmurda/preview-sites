@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DisposeRite Environmental Services Inc | Lakeland, FL</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; color: #f0eafc; background: #1e1230; line-height: 1.6; }
+  .preview { background: #f59e0b; color: #1e1230; text-align: center; padding: 10px 16px; font-size: 14px; font-weight: bold; }
+  header { background: #2d1d4d; padding: 52px 20px; text-align: center; }
+  header h1 { font-size: 42px; letter-spacing: 1px; text-transform: uppercase; }
+  header h1 span { color: #f59e0b; }
+  header p { color: #b3a3d9; font-size: 18px; margin-top: 10px; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 40px 0; }
+  h2 { color: #f59e0b; font-size: 26px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 20px; }
+  .services { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .services.strip { grid-template-columns: repeat(4, 1fr); }
+  .services.centered { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; }
+  .services.list { display: block; }
+  .card { background: #2d1d4d; border-left: 4px solid #f59e0b; padding: 20px; }
+  .services.strip .card { border-left: none; border-top: 4px solid #f59e0b; }
+  .services.centered .card { border-left: none; border-top: 3px solid #f59e0b; text-align: center; }
+  .card h3 { color: #f0eafc; margin-bottom: 6px; }
+  .card p { color: #b3a3d9; }
+  .row { display: flex; gap: 16px; background: #2d1d4d; padding: 18px 20px; margin-bottom: 12px; border-left: 4px solid #f59e0b; }
+  .row h3 { color: #f0eafc; }
+  .row p { color: #b3a3d9; }
+  .num { font-size: 28px; font-weight: bold; color: #f59e0b; }
+  .callbar { background: #f59e0b; color: #1e1230; text-align: center; padding: 28px 20px; }
+  .callbar a { color: #1e1230; font-size: 28px; font-weight: bold; text-decoration: none; }
+  form { background: #2d1d4d; padding: 26px; }
+  label { display: block; margin: 12px 0 4px; font-weight: bold; color: #f0eafc; }
+  input, textarea { width: 100%; padding: 11px; border: 1px solid #b3a3d9; background: #1e1230; color: #f0eafc; font-family: inherit; font-size: 16px; }
+  button { background: #f59e0b; color: #1e1230; border: none; padding: 13px 30px; font-size: 17px; font-weight: bold; margin-top: 16px; cursor: pointer; font-family: inherit; }
+  #form-success { display: none; background: #2d1d4d; border: 2px solid #f59e0b; color: #f0eafc; padding: 14px; margin-top: 16px; }
+  .reviews { text-align: center; color: #b3a3d9; font-style: italic; padding: 24px 20px; }
+  footer { background: #2d1d4d; color: #b3a3d9; text-align: center; padding: 26px 16px; font-size: 14px; line-height: 1.8; }
+  footer a { color: #f59e0b; }
+  header { border-bottom: 5px solid #f59e0b; }
+  @media (max-width: 600px) { .services, .services.strip { grid-template-columns: 1fr; } header h1 { font-size: 30px; } .callbar a { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="preview">Preview concept &mdash; not the business&rsquo;s official site</div>
+<header>
+  <h1>DisposeRite <span>Environmental Services Inc</span></h1>
+  <p>Waste Removal in Lakeland, Florida</p>
+</header>
+<div class="wrap">
+  <section>
+    <h2>Our Services</h2>
+    <div class="services centered"><div class="card"><h3>Waste Removal</h3><p>Waste picked up and taken away for you.</p></div><div class="card"><h3>Site Cleanup</h3><p>Cleanup help for job sites and properties.</p></div><div class="card"><h3>Debris Hauling</h3><p>Hauling for debris, junk and unwanted material.</p></div><div class="card"><h3>Scheduled Pickups</h3><p>Regular pickups arranged around your schedule.</p></div></div>
+  </section>
+</div>
+<div class="callbar">
+  <p>Call us today</p>
+  <a href="tel:+18636685402">(863) 668-5402</a>
+</div>
+<div class="wrap">
+  <section>
+    <h2>Request a Quote</h2>
+    <form onsubmit="event.preventDefault(); document.getElementById('form-success').style.display='block'; this.reset();">
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" required>
+      <label for="phone">Phone</label>
+      <input id="phone" name="phone" type="tel">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+      <label for="msg">What do you need removed?</label>
+      <textarea id="msg" name="message" rows="4" required></textarea>
+      <button type="submit">Send Request</button>
+      <div id="form-success">Thank you &mdash; your request has been received. We will be in touch soon.</div>
+    </form>
+  </section>
+</div>
+<div class="reviews">Customer reviews will appear here.</div>
+<footer>
+  Preview concept &mdash; not the business&rsquo;s official site<br>
+  DisposeRite Environmental Services Inc &middot; 3035 US Hwy 92 E, Lakeland, FL 33801<br>
+  Phone <a href="tel:+18636685402">(863) 668-5402</a> &middot; Email <a href="mailto:nbarron@disposrite.com">nbarron@disposrite.com</a>
+</footer>
+</body>
+</html>

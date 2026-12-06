@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JRI Construction Services | Jacksonville, FL</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, Helvetica, sans-serif; color: #f0f2f4; background: #171a1e; line-height: 1.6; }
+  .preview { background: #ff6b1a; color: #171a1e; text-align: center; padding: 10px 16px; font-size: 14px; font-weight: bold; }
+  header { background: #23282e; padding: 52px 20px; text-align: center; }
+  header h1 { font-size: 42px; letter-spacing: 1px; text-transform: uppercase; }
+  header h1 span { color: #ff6b1a; }
+  header p { color: #a7b0b8; font-size: 18px; margin-top: 10px; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 40px 0; }
+  h2 { color: #ff6b1a; font-size: 26px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 20px; }
+  .services { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .services.strip { grid-template-columns: repeat(4, 1fr); }
+  .services.centered { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; }
+  .services.list { display: block; }
+  .card { background: #23282e; border-left: 4px solid #ff6b1a; padding: 20px; }
+  .services.strip .card { border-left: none; border-top: 4px solid #ff6b1a; }
+  .services.centered .card { border-left: none; border-top: 3px solid #ff6b1a; text-align: center; }
+  .card h3 { color: #f0f2f4; margin-bottom: 6px; }
+  .card p { color: #a7b0b8; }
+  .row { display: flex; gap: 16px; background: #23282e; padding: 18px 20px; margin-bottom: 12px; border-left: 4px solid #ff6b1a; }
+  .row h3 { color: #f0f2f4; }
+  .row p { color: #a7b0b8; }
+  .num { font-size: 28px; font-weight: bold; color: #ff6b1a; }
+  .callbar { background: #ff6b1a; color: #171a1e; text-align: center; padding: 28px 20px; }
+  .callbar a { color: #171a1e; font-size: 28px; font-weight: bold; text-decoration: none; }
+  form { background: #23282e; padding: 26px; }
+  label { display: block; margin: 12px 0 4px; font-weight: bold; color: #f0f2f4; }
+  input, textarea { width: 100%; padding: 11px; border: 1px solid #a7b0b8; background: #171a1e; color: #f0f2f4; font-family: inherit; font-size: 16px; }
+  button { background: #ff6b1a; color: #171a1e; border: none; padding: 13px 30px; font-size: 17px; font-weight: bold; margin-top: 16px; cursor: pointer; font-family: inherit; }
+  #form-success { display: none; background: #23282e; border: 2px solid #ff6b1a; color: #f0f2f4; padding: 14px; margin-top: 16px; }
+  .reviews { text-align: center; color: #a7b0b8; font-style: italic; padding: 24px 20px; }
+  footer { background: #23282e; color: #a7b0b8; text-align: center; padding: 26px 16px; font-size: 14px; line-height: 1.8; }
+  footer a { color: #ff6b1a; }
+  header { border-bottom: 5px solid #ff6b1a; }
+  @media (max-width: 600px) { .services, .services.strip { grid-template-columns: 1fr; } header h1 { font-size: 30px; } .callbar a { font-size: 22px; } }
+</style>
+</head>
+<body>
+<div class="preview">Preview concept &mdash; not the business&rsquo;s official site</div>
+<header>
+  <h1>JRI <span>Construction Services</span></h1>
+  <p>Delivery in Jacksonville, Florida</p>
+</header>
+<div class="wrap">
+  <section>
+    <h2>Our Services</h2>
+    <div class="services"><div class="card"><h3>Local Delivery</h3><p>Local deliveries handled quickly and carefully.</p></div><div class="card"><h3>Material Delivery</h3><p>Building and job-site materials delivered to you.</p></div><div class="card"><h3>Scheduled Deliveries</h3><p>Deliveries arranged around your schedule.</p></div><div class="card"><h3>Hauling Help</h3><p>Hauling help for loads big and small.</p></div></div>
+  </section>
+</div>
+<div class="callbar">
+  <p>Call us today</p>
+  <a href="tel:+19044125997">(904) 412-5997</a>
+</div>
+<div class="wrap">
+  <section>
+    <h2>Request a Quote</h2>
+    <form onsubmit="event.preventDefault(); document.getElementById('form-success').style.display='block'; this.reset();">
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" required>
+      <label for="phone">Phone</label>
+      <input id="phone" name="phone" type="tel">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+      <label for="msg">Delivery details &amp; what you need</label>
+      <textarea id="msg" name="message" rows="4" required></textarea>
+      <button type="submit">Send Request</button>
+      <div id="form-success">Thank you &mdash; your request has been received. We will be in touch soon.</div>
+    </form>
+  </section>
+</div>
+<div class="reviews">Customer reviews will appear here.</div>
+<footer>
+  Preview concept &mdash; not the business&rsquo;s official site<br>
+  JRI Construction Services &middot; 989 Celebrant Dr, Jacksonville, FL 32225<br>
+  Phone <a href="tel:+19044125997">(904) 412-5997</a> &middot; Email <a href="mailto:jriservicesfla@gmail.com">jriservicesfla@gmail.com</a>
+</footer>
+</body>
+</html>
