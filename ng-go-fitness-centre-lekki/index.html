@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GO Fitness Centre — Lekki, Lagos</title>
+<meta name="description" content="GO Fitness Centre in Lekki, Lagos. Rated 4.5 on Google from 231 reviews. A cool fitness house in Lekki with excellent equipment, premium service and instructors who do the job well.">
+<meta property="og:title" content="GO Fitness Centre — Lekki, Lagos">
+<meta property="og:description" content="GO Fitness Centre in Lekki, Lagos. Rated 4.5 on Google from 231 reviews. A cool fitness house in Lekki with excellent equipment, premium service and instructors who do the job well.">
+<meta property="og:type" content="website">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0d0d0d;--surface:#181818;--ink:#f5f5f5;--muted:#a9a9a9;
+--accent:#b8e62e;--accent-ink:#0d0d0d;--line:#2c2c2c;--radius:6px}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;line-height:1.6;
+font-size:17px;-webkit-text-size-adjust:100%}
+h1,h2,h3,.display{font-family:'Arial Black','Arial Narrow',Impact,sans-serif;line-height:1.12}
+a{color:var(--accent)}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+.previewbar{background:#111;color:#fff;text-align:center;font-size:13px;
+padding:9px 12px;letter-spacing:.02em}
+.previewbar b{color:#ffd84d}
+header.site{position:sticky;top:0;z-index:50;background:var(--surface);
+border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;gap:14px;min-height:64px}
+.brand{font-family:'Arial Black','Arial Narrow',Impact,sans-serif;font-weight:800;font-size:20px;letter-spacing:.01em;
+text-decoration:none;color:var(--ink);flex:1;white-space:nowrap;overflow:hidden;
+text-overflow:ellipsis}
+.brand span{color:var(--accent)}
+nav.main{display:none;gap:20px}
+nav.main a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:600}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);
+text-decoration:none;font-weight:700;padding:13px 22px;border-radius:6px;
+border:0;cursor:pointer;font-size:16px;min-height:48px;line-height:1.2}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.phone-link{font-weight:800;text-decoration:none;color:var(--ink);font-size:16px;
+white-space:nowrap}
+.hero{padding:56px 0 44px}
+.hero .badge{display:inline-block;background:var(--surface);border:1px solid var(--line);
+border-radius:999px;padding:7px 14px;font-size:14px;font-weight:700;margin-bottom:18px}
+.hero .badge .star{color:#e8a100}
+.hero h1{font-size:clamp(34px,7vw,58px);margin-bottom:16px;letter-spacing:-.01em}
+.hero p.lead{font-size:19px;color:var(--muted);max-width:620px;margin-bottom:24px}
+.hero .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+.hero-split .wrap{display:grid;gap:28px}
+.hero-photo{position:relative;color:#fff;padding:84px 0 64px;background-size:cover;
+background-position:center}
+.hero-photo::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.62),rgba(0,0,0,.55))}
+.hero-photo .wrap{position:relative}
+.hero-photo .badge{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.35);color:#fff}
+.hero-photo p.lead{color:rgba(255,255,255,.88)}
+.hero-photo .btn.ghost{color:#fff;border-color:#fff}
+.hero-type{padding:72px 0 56px}
+.hero-type h1{font-size:clamp(46px,11vw,96px);text-transform:uppercase;letter-spacing:-.02em}
+.hero-type h1 em{font-style:normal;color:var(--accent)}
+.hero-img{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.hero-img img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.trust{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid var(--line);
+border-bottom:1px solid var(--line);background:var(--surface)}
+.trust div{flex:1 1 140px;padding:18px 16px;text-align:center;border-right:1px solid var(--line)}
+.trust div:last-child{border-right:0}
+.trust b{display:block;font-size:24px;font-family:'Arial Black','Arial Narrow',Impact,sans-serif}
+.trust span{font-size:13px;color:var(--muted)}
+section{padding:52px 0}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+color:var(--accent);margin-bottom:10px}
+h2{font-size:clamp(26px,5vw,36px);margin-bottom:12px}
+.sec-sub{color:var(--muted);max-width:640px;margin-bottom:28px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+padding:22px}
+.card .num{font-family:'Arial Black','Arial Narrow',Impact,sans-serif;font-size:13px;font-weight:800;color:var(--accent);
+letter-spacing:.1em}
+.card h3{font-size:19px;margin:8px 0 6px}
+.card p{font-size:15px;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+figure.gal{border-radius:var(--radius);overflow:hidden;background:var(--surface);
+border:1px solid var(--line)}
+figure.gal img{width:100%;aspect-ratio:4/3;object-fit:cover}
+figure.gal figcaption{padding:10px 12px;font-size:12.5px;color:var(--muted)}
+.review-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.review{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+padding:22px}
+.review .stars{color:#e8a100;font-size:18px;letter-spacing:2px}
+.review blockquote{font-size:16px;margin:10px 0 14px}
+.review footer{font-size:14px;color:var(--muted)}
+.review footer b{color:var(--ink)}
+.rating-band{background:var(--surface);border:1px solid var(--line);
+border-radius:var(--radius);padding:28px;text-align:center}
+.rating-band .big{font-family:'Arial Black','Arial Narrow',Impact,sans-serif;font-size:44px;font-weight:800}
+.rating-band .big .star{color:#e8a100}
+.rating-band p{color:var(--muted);margin-top:6px}
+details.faq{background:var(--surface);border:1px solid var(--line);
+border-radius:var(--radius);margin-bottom:10px;padding:18px 20px}
+details.faq summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";float:right;color:var(--accent);font-size:22px;line-height:1}
+details.faq[open ] summary::after{content:"–"}
+details.faq p{margin-top:10px;color:var(--muted);font-size:16px}
+.cta-band{background:var(--accent);color:var(--accent-ink);border-radius:var(--radius);
+padding:36px 28px}
+.cta-band h2{margin-bottom:8px}
+.cta-band p{opacity:.85;margin-bottom:20px;max-width:560px}
+.cta-band .phone-big{display:block;font-family:'Arial Black','Arial Narrow',Impact,sans-serif;font-size:clamp(26px,6vw,40px);
+font-weight:800;color:var(--accent-ink);text-decoration:none;margin-bottom:22px}
+form.quote{background:var(--surface);color:var(--ink);border-radius:var(--radius);
+padding:24px;margin-top:24px}
+form.quote label{display:block;font-weight:700;font-size:14px;margin:14px 0 6px}
+form.quote label:first-child{margin-top:0}
+form.quote input,form.quote select,form.quote textarea{width:100%;padding:13px 14px;
+font-size:16px;border:1px solid var(--line);border-radius:10px;background:var(--bg);
+color:var(--ink);font-family:inherit}
+form.quote textarea{min-height:96px;resize:vertical}
+form.quote .err{color:#b3261e;font-size:13px;min-height:16px;display:block}
+.form-ok{display:none;background:#e7f6ec;border:1px solid #9ed6ae;color:#14532d;
+border-radius:var(--radius);padding:22px;margin-top:24px}
+.form-ok h3{margin-bottom:6px}
+footer.site{background:#111;color:#bbb;padding:40px 0 28px;font-size:15px}
+footer.site h3{color:#fff;font-size:19px;margin-bottom:8px}
+footer.site a{color:#fff}
+footer.site .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+footer.site .fine{margin-top:28px;padding-top:18px;border-top:1px solid #333;
+font-size:13px;color:#888}
+.sticky-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;
+background:var(--surface);border-top:1px solid var(--line);padding:10px 12px;gap:10px}
+.sticky-call a{flex:1;text-align:center}
+body{padding-bottom:68px}
+@media(min-width:760px){
+  nav.main{display:flex}
+  .hero-split .wrap{grid-template-columns:1.05fr .95fr;align-items:center}
+  .sticky-call{display:none}
+  body{padding-bottom:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<div class="previewbar"><b>Preview concept</b> — not the business’s official site</div>
+<header class="site"><div class="wrap"><a class="brand" href="#top">GO &lt;span&gt;FITNESS&lt;/span&gt; CENTRE</a><nav class="main"><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav><a class="phone-link" href="tel:+2349030003221">0903 000 3221</a><a class="btn" href="#contact">Get a quote</a></div></header>
+<main>
+<section class="hero hero-type"><div class="wrap"><span class="badge"><span class="star">★</span> 4.5 rated 231 Google reviews<h1>Train &lt;em&gt;hard.&lt;/em&gt; Feel &lt;em&gt;strong.&lt;/em&gt;</h1><p class="lead">A cool fitness house in Lekki with excellent equipment, premium service and instructors who do the job well.</p><div class="cta-row"><a class="btn" href="tel:+2349030003221">Call 0903 000 3221</a><a class="btn ghost" href="#contact">Get a quote</a></div></div></section>
+<div class="trust"><div><b>4.5 ★</b><span>Google rating</span></div><div><b>231</b><span>Google reviews</span></div><div><b>Lekki</b><span>Ikate-Elegushi</span></div><div><b>Premium</b><span>Service &amp; equipment</span></div></div><section id="services"><div class="wrap"><p class="eyebrow">Train with us</p><h2>Everything you need to train</h2><p class="sec-sub">Strength, cardio, coaching and classes — in one close-knit fitness house.</p><div class="cards"><div class="card"><span class="num">01</span><h3>Strength training</h3><p>Free weights and machines for building real strength.</p></div><div class="card"><span class="num">02</span><h3>Cardio zone</h3><p>Treadmills, bikes and cardio equipment for endurance and fitness.</p></div><div class="card"><span class="num">03</span><h3>Personal coaching</h3><p>One-to-one guidance from instructors who know their work.</p></div><div class="card"><span class="num">04</span><h3>Group classes</h3><p>Train together, push each other, stay consistent.</p></div><div class="card"><span class="num">05</span><h3>Fitness assessments</h3><p>Know where you are starting from so you can track real progress.</p></div><div class="card"><span class="num">06</span><h3>HMO memberships</h3><p>Members have joined through their HMO — call us to check what your plan covers.</p></div></div></div></section><section id="reviews"><div class="wrap"><p class="eyebrow">What guests say</p><h2>What members say</h2><p class="sec-sub">Real reviews from Google — 4.5 rated from 231 reviews.</p><div class="review-grid"><article class="review"><blockquote>“I just started this gym via an HMO, and it seems to be like a close knitted circle…”</blockquote><footer><b>Omoghene</b> · Google review</footer></article><article class="review"><blockquote>“Simply put, it was exceptional. I really had a nice time and the gym instructor really did well”</blockquote><footer><b>Trust</b> · Google review</footer></article><article class="review"><blockquote>“Go fitness center is a cool fitness House where you are assured of premium service whenever you are here, everything here are cool and equipments are excellent.”</blockquote><footer><b>Obed</b> · Google review</footer></article></div></div></section><section><div class="wrap"><p class="eyebrow">Take a look</p><h2>The gym floor</h2><p class="sec-sub">Excellent equipment, a cool space, and instructors who do the job well.</p><div class="gallery"><figure class="gal"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=80" alt="Strength training with weights" loading="lazy"><figcaption>Illustrative image — not the business’s own work</figcaption></figure><figure class="gal"><img src="https://images.unsplash.com/photo-1571902943202-507ec2618e38?auto=format&fit=crop&w=1200&q=80" alt="Training in a dark gym" loading="lazy"><figcaption>Illustrative image — not the business’s own work</figcaption></figure></div></div></section><section id="faq"><div class="wrap"><p class="eyebrow">Good to know</p><h2>Frequently asked questions</h2><p class="sec-sub">Straight answers to the questions we hear most.</p><details class="faq"><summary>Can I try the gym before joining?</summary><p>Yes — call us or send a request and we will arrange a visit so you can see the gym and how it works.</p></details><details class="faq"><summary>Do you offer personal training?</summary><p>Yes. Our instructors work one-to-one with members who want guided training.</p></details><details class="faq"><summary>What should I bring for a session?</summary><p>Comfortable training clothes, trainers and a water bottle. We will advise you on anything else when you visit.</p></details><details class="faq"><summary>Can I join through my HMO?</summary><p>Members have joined through their HMO. Call us with your plan details and we will check what it covers.</p></details><details class="faq"><summary>Do you run group classes?</summary><p>Yes, we run group sessions alongside open gym training. Ask us about the current class schedule.</p></details></div></section><section id="contact"><div class="wrap"><div class="cta-band"><p class="eyebrow" style="color:var(--accent-ink);opacity:.8">Start training</p><h2>Come and train at GO Fitness</h2><p>Call us or send a request — we will show you around and help you get started.</p><a class="phone-big" href="tel:+2349030003221">0903 000 3221</a><a class="btn" style="background:var(--accent-ink);color:var(--accent)" href="tel:+2349030003221">Call now</a><form class="quote" id="quote-form" novalidate><label for="q-name">Your name</label><input id="q-name" name="name" type="text" autocomplete="name" placeholder="Your full name"><span class="err" id="err-name"></span><label for="q-phone">Phone number</label><input id="q-phone" name="phone" type="tel" autocomplete="tel" placeholder="Your phone number"><span class="err" id="err-phone"></span><label for="q-service">What do you need?</label><select id="q-service" name="service"><option>Strength training</option><option>Cardio zone</option><option>Personal coaching</option><option>Group classes</option><option>Fitness assessments</option><option>HMO memberships</option></select><label for="q-message">Tell us more</label><textarea id="q-message" name="message" placeholder="Tell us what you need and the best time to reach you."></textarea><div style="margin-top:18px"><button class="btn" type="submit" style="width:100%">Send my request</button></div></form><div class="form-ok" id="form-ok"><h3>Request received</h3><p>Thank you — your request has been noted. We will call you back shortly to confirm the details.</p></div></div></div></section>
+</main>
+<footer class="site"><div class="wrap"><div class="cols"><div><h3>GO Fitness Centre</h3><p>Fitness centre in Ikate-Elegushi, Lekki, Lagos.</p><p>Lekki, Lagos</p></div><div><h3>Contact</h3><p>Phone: <a href="tel:+2349030003221">0903 000 3221</a></p><p>Instagram: <a href="https://www.instagram.com/gofitnessng" target="_blank" rel="noopener">@gofitnessng</a></p></div><div><h3>Visit us</h3><p>19 Kusenla Rd, Ikate-Elegushi, Lekki</p><p>Serving Lekki and the wider Lagos area.</p></div></div><p class="fine">Preview concept — not the business’s official site · GO Fitness Centre</p></div></footer>
+<div class="sticky-call"><a class="btn" href="tel:+2349030003221">Call 0903 000 3221</a><a class="btn ghost" href="#contact">Get a quote</a></div>
+
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var form=document.getElementById('quote-form');
+  if(!form)return;
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var ok=true;
+    var name=document.getElementById('q-name');
+    var phone=document.getElementById('q-phone');
+    var msg=document.getElementById('q-message');
+    var en=document.getElementById('err-name');
+    var ep=document.getElementById('err-phone');
+    en.textContent='';ep.textContent='';
+    if(!name.value.trim()){en.textContent='Please enter your name.';ok=false;}
+    if(!phone.value.trim()){ep.textContent='Please enter your phone number.';ok=false;}
+    if(!ok)return;
+    form.style.display='none';
+    document.getElementById('form-ok').style.display='block';
+    document.getElementById('form-ok').scrollIntoView({behavior:'smooth',block:'center'});
+  });
+});
+</script>
+
+</body>
+</html>
