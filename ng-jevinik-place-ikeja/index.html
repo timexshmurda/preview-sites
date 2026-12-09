@@ -4,103 +4,94 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jevinik Place — Ikeja, Lagos</title>
-<meta name="description" content="A neat, welcoming restaurant on Isaac John Street — sizeable portions, prompt service and a good parking lot with no congestion. Rated 4.2 out of 5 on Google from 5,123 reviews. 21 Isaac John St, Ikeja GRA, Ikeja 101233, Lagos, Nigeria">
+<meta name="description" content="Jevinik Place on Isaac John Street, Ikeja GRA — neat dining room, sizeable portions, prompt service. Rated 4.2 out of 5 on Google from 5,123 reviews.">
 <meta property="og:title" content="Jevinik Place — Ikeja, Lagos">
-<meta property="og:description" content="A neat, welcoming restaurant on Isaac John Street — sizeable portions, prompt service and a good parking lot with no congestion.">
+<meta property="og:description" content="Good food, generous portions, in the heart of Ikeja GRA.">
 <style>
-:root{--bg:#171310;--surface:#221b16;--ink:#f5ecdc;--muted:#b3a58f;--accent:#c9a227;--aink:#1c150a;--hero-bg:#171310;--hero-ink:#f5ecdc;--card:#241d17}
+:root{--bg:#14100c;--surface:#1e1712;--ink:#f6eeda;--muted:#b8a888;--accent:#c9a227;--aink:#1c150a;--card:#241c14;--line:rgba(201,162,39,.35)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:'Segoe UI', system-ui, -apple-system, sans-serif;line-height:1.6;font-size:17px}
-h1,h2,h3{font-family:Georgia, 'Times New Roman', serif;line-height:1.15}
-h2{font-size:1.6rem;margin-bottom:1rem}
-section{padding:2.2rem 1.2rem;max-width:960px;margin:0 auto}
+body{background:var(--bg);color:var(--ink);font-family:'Segoe UI',system-ui,-apple-system,sans-serif;line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1.12}
+h2{font-size:clamp(1.7rem,4.5vw,2.4rem);margin-bottom:.4rem}
+.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:.72rem;font-weight:700;color:var(--accent);margin-bottom:.7rem}
+section{padding:3rem 1.2rem;max-width:1080px;margin:0 auto}
 a{color:var(--accent)}
-img{max-width:100%;display:block;border-radius:10px}
+img{max-width:100%;display:block}
 .preview-bar{background:var(--accent);color:var(--aink);text-align:center;font-size:.85rem;font-weight:700;padding:.55rem .8rem}
-header.site{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid rgba(128,128,128,.35)}
-.nav{max-width:960px;margin:0 auto;padding:.7rem 1.2rem;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
-.brand{font-family:Georgia, 'Times New Roman', serif;font-weight:700;font-size:1.15rem;text-decoration:none;color:var(--ink)}
-.nav-links{display:flex;gap:1rem;margin-left:auto;flex-wrap:wrap}
+header.site{position:sticky;top:0;z-index:30;background:rgba(20,16,12,.96);border-bottom:1px solid var(--line)}
+.nav{max-width:1080px;margin:0 auto;padding:.7rem 1.2rem;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.brand{font-family:Georgia,serif;font-weight:700;font-size:1.25rem;text-decoration:none;color:var(--ink);font-style:italic}
+.nav-links{display:flex;gap:1.1rem;margin-left:auto;flex-wrap:wrap}
 .nav-links a{color:var(--ink);text-decoration:none;font-size:.95rem}
-.btn{display:inline-block;background:var(--accent);color:var(--aink);font-weight:700;text-decoration:none;padding:.8rem 1.4rem;border-radius:8px;border:0;cursor:pointer;font-size:1rem;min-height:44px}
-.btn-ghost{background:transparent;color:var(--hero-ink);border:2px solid currentColor}
-.hero{padding:0;max-width:none}
-.hero-photo{background-size:cover;background-position:center;min-height:70vh;display:flex;align-items:flex-end}
-.hero-shade{background:linear-gradient(transparent,rgba(0,0,0,.78));padding:3rem 1.2rem 2.2rem;width:100%;color:#fff}
-.hero-shade .lead{color:#f0e9dc}
-.hero-split{display:grid;grid-template-columns:1fr;gap:1.5rem;background:var(--hero-bg);color:var(--hero-ink);padding:2.5rem 1.2rem}
-.hero-type{background:var(--hero-bg);color:var(--hero-ink);padding:2.5rem 1.2rem}
-.hero-type h1{font-size:clamp(2.6rem,9vw,4.5rem)}
-.hero-split h1,.hero-photo h1{font-size:clamp(2rem,7vw,3.2rem)}
-.kicker{text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;font-weight:700;color:var(--accent);margin-bottom:.6rem}
-.hero-photo .kicker{color:#e8c877}
-.lead{font-size:1.15rem;margin:.8rem 0 1.2rem;max-width:34rem}
-.rating-badge{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);display:inline-block;padding:.5rem .9rem;border-radius:8px;margin-bottom:1.2rem}
-.hero-split .rating-badge,.hero-type .rating-badge{background:rgba(255,255,255,.08)}
+.btn{display:inline-block;background:var(--accent);color:var(--aink);font-weight:700;text-decoration:none;padding:.85rem 1.7rem;border-radius:999px;border:0;cursor:pointer;font-size:1rem;min-height:44px}
+.btn-ghost{background:transparent;color:#fff;border:2px solid #fff}
+.hero{padding:0;max-width:none;position:relative}
+.hero-photo{background-size:cover;background-position:center;min-height:92vh;display:flex;align-items:flex-end}
+.hero-shade{background:linear-gradient(transparent,rgba(0,0,0,.82));padding:4rem 1.2rem 3rem;width:100%}
+.hero-inner{max-width:1080px;margin:0 auto}
+.hero h1{font-size:clamp(2.4rem,8vw,4.4rem);color:#fff;max-width:16ch}
+.hero .lead{font-size:1.2rem;color:#f0e9dc;max-width:36rem;margin:1rem 0 1.4rem}
+.rating-badge{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);padding:.55rem 1rem;border-radius:999px;margin-bottom:1.4rem;color:#fff}
 .rb-stars{color:#f5b301;font-weight:800}
 .hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
-.hero-media img{width:100%}
-.hero-media-wide{margin-top:1.8rem}
-.img-note{font-size:.8rem;color:var(--muted);margin-top:.4rem}
-.img-note-hero{max-width:960px;margin:.4rem auto 0;padding:0 1.2rem}
-.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;text-align:center;padding:1.4rem 1.2rem;border-bottom:1px solid rgba(128,128,128,.3)}
-.trust strong{display:block;font-size:1.4rem;color:var(--accent)}
+.img-note{font-size:.78rem;color:var(--muted);margin-top:.45rem}
+.hero-note{max-width:1080px;margin:.5rem auto 0;padding:0 1.2rem}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;text-align:center;padding:1.6rem 1.2rem;border-bottom:1px solid var(--line)}
+.trust strong{display:block;font-size:1.5rem;color:var(--accent);font-family:Georgia,serif}
 .trust span{font-size:.85rem;color:var(--muted)}
-.about p{font-size:1.15rem;max-width:40rem}
-.svc-grid{display:grid;grid-template-columns:1fr;gap:1rem}
-.svc{background:var(--card);border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1.2rem}
-.svc h3{margin-bottom:.35rem;font-size:1.15rem}
-.svc p{color:var(--muted);font-size:.98rem}
-.s-num{display:block;font-size:1.6rem;font-weight:800;color:var(--accent);margin-bottom:.3rem}
-.route-grid{display:grid;grid-template-columns:1fr;gap:1rem}
-.route{background:var(--card);border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1.2rem;text-decoration:none;color:var(--ink)}
-.route h3{margin-bottom:.35rem}
-.route p{color:var(--muted);font-size:.98rem}
-.tick-list{list-style:none}
-.tick-list li{padding:.55rem 0 .55rem 1.8rem;position:relative;border-bottom:1px solid rgba(128,128,128,.2)}
-.tick-list li:before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
-.band{font-size:1.3rem;margin-bottom:1rem}
-.band strong{color:var(--accent)}
-.rev-grid{display:grid;grid-template-columns:1fr;gap:1rem}
-.review{background:var(--card);border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1.2rem}
-.review blockquote{font-size:1.05rem;margin-bottom:.7rem}
-.r-stars{color:#f5b301;letter-spacing:.15em;margin-bottom:.4rem}
+.dish-grid{display:grid;grid-template-columns:1fr;gap:1.2rem;margin-top:1.6rem}
+.dish{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.dish img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.dish-body{padding:1.1rem 1.2rem 1.3rem}
+.dish-body h3{font-size:1.25rem;margin-bottom:.3rem}
+.dish-body p{color:var(--muted);font-size:.97rem}
+.dish-price{color:var(--accent);font-weight:800;font-size:1.1rem;margin-top:.55rem}
+.section-sub{color:var(--muted);max-width:38rem;margin-bottom:.5rem}
+.rev-band{background:var(--surface);max-width:none}
+.rev-band .inner{max-width:1080px;margin:0 auto}
+.rev-grid{display:grid;grid-template-columns:1fr;gap:1.1rem;margin-top:1.6rem}
+.review{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.4rem}
+.review blockquote{font-family:Georgia,serif;font-style:italic;font-size:1.12rem;line-height:1.55;margin-bottom:.9rem}
+.r-stars{color:#f5b301;letter-spacing:.15em;margin-bottom:.5rem}
 .r-name{font-weight:700}
 .r-src{font-size:.85rem;color:var(--muted)}
-.gallery{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-.g-item img{aspect-ratio:4/3;object-fit:cover;width:100%}
-.g-item figcaption{font-size:.8rem;color:var(--muted);margin-top:.35rem}
-.faq-list details{background:var(--card);border:1px solid rgba(128,128,128,.25);border-radius:10px;padding:1rem 1.2rem;margin-bottom:.7rem}
-.faq-list summary{cursor:pointer;font-weight:700;font-size:1.02rem}
+.rated{text-align:center;padding:4rem 1.2rem}
+.rated h2{font-size:clamp(2.2rem,7vw,3.6rem);font-style:italic}
+.rated p{color:var(--muted);max-width:34rem;margin:1rem auto 0}
+.gal-strip{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.6rem}
+.gal-strip img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+.gal-strip figure figcaption{font-size:.78rem;color:var(--muted);margin-top:.35rem}
+.visit{display:grid;gap:1.4rem}
+.visit-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.5rem}
+.visit-card h3{margin-bottom:.5rem}
+.visit-card p{color:var(--muted)}
+.faq-list details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1.2rem;margin-bottom:.7rem}
+.faq-list summary{cursor:pointer;font-weight:700}
 .faq-list p{margin-top:.6rem;color:var(--muted)}
-.cta-band{background:var(--hero-bg);color:var(--hero-ink);max-width:none}
-.cta-band .btn-ghost{color:var(--hero-ink)}
-.cta-band form{max-width:480px;margin-top:1.4rem;display:grid;gap:.4rem}
+.cta-band{background:var(--surface);max-width:none}
+.cta-band .inner{max-width:680px;margin:0 auto}
+.cta-band form{margin-top:1.4rem;display:grid;gap:.45rem}
 .cta-band label{font-weight:600;font-size:.95rem}
-.cta-band input,.cta-band textarea{width:100%;padding:.75rem;border-radius:8px;border:1px solid rgba(128,128,128,.5);font:inherit;background:#fff;color:#111}
+.cta-band input,.cta-band textarea,.cta-band select{width:100%;padding:.75rem;border-radius:8px;border:1px solid rgba(128,128,128,.5);font:inherit;background:#fff;color:#111}
 .cta-band .btn{margin-top:.6rem;justify-self:start}
 .form-err{color:#ffb4a2;font-weight:600}
 .form-ok{color:#8ee6a0;font-weight:700;margin-top:1rem}
-footer{background:var(--bg);border-top:1px solid rgba(128,128,128,.35);padding:2rem 1.2rem}
-.foot-inner{max-width:960px;margin:0 auto;display:grid;gap:1.2rem}
+.sticky-book{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--accent);color:var(--aink);text-align:center;font-weight:800;letter-spacing:.08em;text-decoration:none;padding:1rem;font-size:1.05rem}
+body{padding-bottom:3.4rem}
+footer{border-top:1px solid var(--line);padding:2.2rem 1.2rem 3rem}
+.foot-inner{max-width:1080px;margin:0 auto;display:grid;gap:1.2rem}
 footer h3{margin-bottom:.4rem}
 footer p{color:var(--muted);font-size:.95rem}
-.foot-mark{font-size:.85rem;border-top:1px solid rgba(128,128,128,.3);padding-top:1rem}
+.foot-mark{font-size:.85rem;border-top:1px solid var(--line);padding-top:1rem}
 @media(min-width:640px){
-  .svc-grid{grid-template-columns:repeat(2,1fr)}
-  .rev-grid{grid-template-columns:repeat(2,1fr)}
-  .route-grid{grid-template-columns:repeat(3,1fr)}
-  .hero-split{grid-template-columns:1.1fr .9fr;align-items:center}
-  .gallery{grid-template-columns:repeat(2,1fr)}
+  .dish-grid{grid-template-columns:repeat(2,1fr)}
+  .rev-grid{grid-template-columns:repeat(3,1fr)}
+  .gal-strip{grid-template-columns:repeat(3,1fr)}
+  .visit{grid-template-columns:1fr 1fr}
   .foot-inner{grid-template-columns:1fr 1fr}
 }
-@media(min-width:900px){
-  .svc-grid{grid-template-columns:repeat(3,1fr)}
-  .rev-grid{grid-template-columns:repeat(3,1fr)}
-  .gallery{grid-template-columns:repeat(4,1fr)}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(min-width:900px){.dish-grid{grid-template-columns:repeat(3,1fr)}}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 </style>
 </head>
@@ -110,43 +101,84 @@ footer p{color:var(--muted);font-size:.95rem}
   <nav class="nav" aria-label="Main">
     <a class="brand" href="#top">Jevinik Place</a>
     <div class="nav-links">
-      <a href="#services">Services</a>
+      <a href="#dishes">Signature dishes</a>
       <a href="#reviews">Reviews</a>
-      <a href="#faq">FAQ</a>
+      <a href="#visit">Visit us</a>
       <a href="tel:+2347015863685">+234 701 586 3685</a>
     </div>
-    <a class="btn" href="#quote">Book a table</a>
+    <a class="btn" href="#quote">Book a Table</a>
   </nav>
 </header>
 <main id="top">
-<section class="hero hero-photo" style="background-image:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80')">
-      <div class="hero-shade">
-        <p class="kicker">Restaurant · Ikeja GRA</p>
-        <h1>Good food, generous portions, in the heart of Ikeja GRA.</h1>
-        <p class="lead">A neat, welcoming restaurant on Isaac John Street — sizeable portions, prompt service and a good parking lot with no congestion.</p>
-        <p class="rating-badge"><span class="rb-stars">4.2★</span> 4.2 out of 5 on Google · 5,123 Google reviews</p>
-        <div class="hero-cta"><a class="btn" href="tel:+2347015863685">Call +234 701 586 3685</a><a class="btn btn-ghost" href="#quote">Book a table</a></div>
-      </div>
-    </section>
-    <p class="img-note img-note-hero">Illustrative image — not the business’s own work</p>
+<section class="hero">
+  <div class="hero-photo" style="background-image:url('https://chowdeck.com/store/_next/image?url=https%3A%2F%2Ffiles.chowdeck.com%2Ffit-in%2F1200x675%2Fimages%2Fhpwwzzmtgxaq5exnj5yu%2F1686007922.png&w=1080&q=75')">
+    <div class="hero-shade"><div class="hero-inner">
+      <p class="eyebrow">Restaurant · Ikeja GRA</p>
+      <h1>The art of good Nigerian cooking.</h1>
+      <p class="lead">A neat, welcoming restaurant on Isaac John Street — sizeable portions, prompt service and a good parking lot with no congestion.</p>
+      <p class="rating-badge"><span class="rb-stars">★★★★☆</span> 4.2 out of 5 · 5,123 Google reviews</p>
+      <div class="hero-cta"><a class="btn" href="#quote">Book a Table →</a><a class="btn btn-ghost" href="tel:+2347015863685">Call Us for Reservation</a></div>
+    </div></div>
+  </div>
+  <p class="img-note hero-note">Photo from chowdeck.com — Fried rice at Jevinik Place</p>
+</section>
 <section class="trust" aria-label="At a glance">
-      <div><strong>4.2★</strong><span>Google rating</span></div>
-      <div><strong>5,123</strong><span>Google reviews</span></div>
-      <div><strong>Ikeja</strong><span>Lagos</span></div>
-    </section>
-<section class="about"><p>A restaurant in Ikeja GRA with an impressively neat dining room, sizeable portions and great, prompt service.</p></section>
-<section id="services"><h2>From the menu</h2><div class="svc-grid"><article class="svc"><h3>Nigerian classics</h3><p>The soups and dishes you know, cooked properly — including afang soup.</p></article><article class="svc"><h3>Soups &amp; stews</h3><p>Rich, well-seasoned soups and stews.</p></article><article class="svc"><h3>Grills &amp; barbecue</h3><p>Grilled meats and fish, served hot.</p></article><article class="svc"><h3>Rice &amp; pasta dishes</h3><p>Rice and pasta dishes in generous portions.</p></article><article class="svc"><h3>Breakfast &amp; light bites</h3><p>Lighter plates for a quick meal.</p></article><article class="svc"><h3>Drinks &amp; refreshments</h3><p>Cold drinks and refreshments with your meal.</p></article></div></section>
-<section id="reviews"><h2>What customers say on Google</h2><p class="band"><strong>4.2★</strong> from 5,123 Google reviews</p><div class="rev-grid"><article class="review"><blockquote>“Good parking lot. No congestion or being blocked in. Conducive and welcoming ambience into the Complex (air conditioned stairway)… Clean environment. Great and prompt service.”</blockquote><div class="r-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="r-name">Clustr S</p><p class="r-src">Google review</p></article><article class="review"><blockquote>“The restaurant is impressively neat. I enjoyed the sizeable portions too.”</blockquote><div class="r-stars" aria-label="4 out of 5 stars">★★★★☆</div><p class="r-name">Bukola F</p><p class="r-src">Google review</p></article><article class="review"><blockquote>“I wonder when Jevinik fell off… I had afang soup and it was soooo spicy.”</blockquote><div class="r-stars" aria-label="3 out of 5 stars">★★★☆☆</div><p class="r-name">Me M</p><p class="r-src">Google review</p></article></div></section>
-<section id="gallery"><h2>Take a look</h2><div class="gallery"><figure class="g-item"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80" alt="Warm restaurant interior with tables set" loading="lazy"><figcaption>Illustrative image — not the business’s own work</figcaption></figure><figure class="g-item"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80" alt="Plated dish in a fine dining setting" loading="lazy"><figcaption>Illustrative image — not the business’s own work</figcaption></figure><figure class="g-item"><img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80" alt="Restaurant table with food and drinks" loading="lazy"><figcaption>Illustrative image — not the business’s own work</figcaption></figure><figure class="g-item"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80" alt="Freshly prepared food on a plate" loading="lazy"><figcaption>Illustrative image — not the business’s own work</figcaption></figure></div></section>
-<section id="faq"><h2>Questions, answered</h2><div class="faq-list"><details><summary>Where is Jevinik Place?</summary><p>We are at 21 Isaac John Street, Ikeja GRA, Ikeja, Lagos.</p></details><details><summary>Is there parking?</summary><p>Yes — guests praise the good parking lot, with no congestion and nobody blocked in.</p></details><details><summary>Do you serve Nigerian food?</summary><p>Yes, Nigerian classics are on the menu, including soups like afang.</p></details><details><summary>Is it good for family meals?</summary><p>Yes — the restaurant is neat and welcoming, and portions are sizeable.</p></details><details><summary>Can I book a table?</summary><p>Yes, call the number on this page to book.</p></details><details><summary>Is the restaurant air conditioned?</summary><p>Guests tell us the complex is air conditioned and the ambience is conducive and welcoming.</p></details></div></section>
+  <div><strong>4.2★</strong><span>Google rating</span></div>
+  <div><strong>5,123</strong><span>Google reviews</span></div>
+  <div><strong>Ikeja GRA</strong><span>21 Isaac John St</span></div>
+</section>
+<section id="dishes">
+  <p class="eyebrow">Our menu</p>
+  <h2>Signature dishes</h2>
+  <p class="section-sub">From the Jevinik kitchen — soups, rice and grills, in the generous portions guests keep coming back for. Prices from the restaurant’s own delivery menu.</p>
+  <div class="dish-grid"><article class="dish"><img src="https://chowdeck.com/store/_next/image?url=https%3A%2F%2Ffiles.chowdeck.com%2Ffit-in%2F1200x675%2Fimages%2Fzj5wznxzvzkovcphiaaq%2F1686036877.png&w=1200&q=75" alt="Pepper chicken at Jevinik Place" loading="lazy"><div class="dish-body"><h3>Pepper chicken</h3><p>Chicken pieces in a rich red pepper sauce, a Jevinik favourite.</p><p class="dish-price">₦5,062</p><p class="img-note">Photo from chowdeck.com</p></div></article><article class="dish"><img src="https://chowdeck.com/store/_next/image?url=https%3A%2F%2Ffiles.chowdeck.com%2Ffit-in%2F1200x675%2Fimages%2Fdueli3vcfdmxtzshkmgb%2F1686038956.png&w=1080&q=75" alt="Efo riro at Jevinik Place" loading="lazy"><div class="dish-body"><h3>Efo riro</h3><p>Leafy green soup with ponmo, cooked the proper Lagos way.</p><p class="img-note">Photo from chowdeck.com</p></div></article><article class="dish"><img src="https://chowdeck.com/store/_next/image?url=https%3A%2F%2Ffiles.chowdeck.com%2Ffit-in%2F1200x675%2Fimages%2Fouhwqinfgstbt0ahkybu%2F1686038189.png&w=640&q=75" alt="Snail soup at Jevinik Place" loading="lazy"><div class="dish-body"><h3>Snail soup</h3><p>Green vegetable soup with snails — deep, leafy and full of flavour.</p><p class="dish-price">₦3,977.5</p><p class="img-note">Photo from chowdeck.com</p></div></article><article class="dish"><img src="https://chowdeck.com/store/_next/image?url=https%3A%2F%2Ffiles.chowdeck.com%2Ffit-in%2F1200x675%2Fimages%2Fhpwwzzmtgxaq5exnj5yu%2F1686007922.png&w=1080&q=75" alt="Fried rice at Jevinik Place" loading="lazy"><div class="dish-body"><h3>Fried rice</h3><p>Plated fried rice, one of the house staples.</p><p class="dish-price">₦2,365</p><p class="img-note">Photo from chowdeck.com</p></div></article><article class="dish"><img src="https://chowdeck.com/store/_next/image?url=https%3A%2F%2Ffiles.chowdeck.com%2Ffit-in%2F1200x675%2Fimages%2Fztyq1oxrh1fkaah1ylbh%2F1686038393.png&w=750&q=75" alt="Fish &amp; shrimp stew at Jevinik Place" loading="lazy"><div class="dish-body"><h3>Fish &amp; shrimp stew</h3><p>Fish and shrimp in tomato sauce, served hot.</p><p class="img-note">Photo from chowdeck.com</p></div></article><article class="dish"><img src="https://jafi.ai/api/business-photo/14997/1759592673209_unnamed__3__1759592673209.webp" alt="Fries &amp; grilled chicken at Jevinik Place" loading="lazy"><div class="dish-body"><h3>Fries &amp; grilled chicken</h3><p>Golden fries with grilled chicken and onion rings.</p><p class="img-note">Photo from jafi.ai</p></div></article></div>
+</section>
+<section class="rev-band" id="reviews"><div class="inner">
+  <p class="eyebrow">What our guests say</p>
+  <h2>Rated delicious by Lagos</h2>
+  <p class="section-sub">Real reviews from Google — 4.2 out of 5 from 5,123 reviews.</p>
+  <div class="rev-grid"><article class="review"><div class="r-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Good parking lot. No congestion or being blocked in. Conducive and welcoming ambience into the Complex (air conditioned stairway)… Clean environment. Great and prompt service.”</blockquote><p class="r-name">Clustr S</p><p class="r-src">Google review</p></article>
+<article class="review"><div class="r-stars" aria-label="4 out of 5 stars">★★★★☆</div><blockquote>“The restaurant is impressively neat. I enjoyed the sizeable portions too.”</blockquote><p class="r-name">Bukola F</p><p class="r-src">Google review</p></article>
+<article class="review"><div class="r-stars" aria-label="3 out of 5 stars">★★★☆☆</div><blockquote>“I wonder when Jevinik fell off… I had afang soup and it was soooo spicy.”</blockquote><p class="r-name">Me M</p><p class="r-src">Google review</p></article></div>
+</div></section>
+<section class="rated">
+  <p class="eyebrow">Jevinik Place</p>
+  <h2>“Good food, generous portions.”</h2>
+  <p>An impressively neat dining room in Ikeja GRA, with great, prompt service and a parking lot with no congestion.</p>
+</section>
+<section id="gallery">
+  <p class="eyebrow">Gallery</p>
+  <h2>Take a look inside</h2>
+  <div class="gal-strip">
+    <figure><img src="https://img1.digsty.com/FJF-jgBqUp8W2c-Rh1Fp8XJauRCV901DR8iTalQSHkQ/rs:fill:1500:1500:1/g:fp:0.5:0.5/czM6Ly9hcm91bmR1cy82Mi8xNzI2MjYwMDItNTg0MDJlZmUuanBn.jpg" alt="Dining room at Jevinik Place" loading="lazy"><figcaption>Photo from es.aroundus.com</figcaption></figure>
+    <figure><img src="https://www.whatsoninlagos.com/wp-content/uploads/2019/12/Jevinik.jpeg" alt="Restaurant dining room" loading="lazy"><figcaption>Photo from whatsoninlagos.com</figcaption></figure>
+    <figure><img src="https://www.tekedia.com/wp-content/uploads/2020/10/jevinik-768x433.png" alt="Jevinik Place building exterior" loading="lazy"><figcaption>Photo from tekedia.com</figcaption></figure>
+  </div>
+</section>
+<section id="visit">
+  <p class="eyebrow">Visit us</p>
+  <h2>Find us in Ikeja GRA</h2>
+  <div class="visit">
+    <div class="visit-card"><h3>Address</h3><p>21 Isaac John St, Ikeja GRA, Ikeja 101233, Lagos, Nigeria</p></div>
+    <div class="visit-card"><h3>Good to know</h3><p>Good parking lot with no congestion, air-conditioned complex, and a welcoming ambience from the moment you walk in.</p></div>
+  </div>
+</section>
+<section id="faq"><h2>Questions, answered</h2><div class="faq-list">
+<details><summary>Where is Jevinik Place?</summary><p>We are at 21 Isaac John Street, Ikeja GRA, Ikeja, Lagos.</p></details>
+<details><summary>Is there parking?</summary><p>Yes — guests praise the good parking lot, with no congestion and nobody blocked in.</p></details>
+<details><summary>Do you serve Nigerian food?</summary><p>Yes, Nigerian classics are on the menu, including soups like afang, oha and ogbono.</p></details>
+<details><summary>Is it good for family meals?</summary><p>Yes — the restaurant is neat and welcoming, and portions are sizeable.</p></details>
+<details><summary>Can I book a table?</summary><p>Yes, call +234 701 586 3685 or send a request through the form below.</p></details>
+</div></section>
 <section id="quote" class="cta-band">
-      <h2>Ready when you are</h2>
+      <h2>Book a table</h2>
       <p>Call us on <a href="tel:+2347015863685">+234 701 586 3685</a> or send a message below and we will get back to you.</p>
       <form id="quote-form" novalidate>
         <label for="q-name">Your name</label>
         <input id="q-name" name="name" type="text" autocomplete="name" required>
         <label for="q-phone">Your phone number</label>
         <input id="q-phone" name="phone" type="tel" autocomplete="tel" required>
+        <label for="q-need">What do you need?</label><select id="q-need" name="need"><option>Dine-in</option><option>Family meal</option><option>Group booking</option><option>Takeaway</option></select>
         <label for="q-msg">Your message</label>
         <textarea id="q-msg" name="message" rows="4" required></textarea>
         <p class="form-err" id="form-err" hidden>Please fill in your name, phone number and message.</p>
@@ -158,10 +190,11 @@ footer p{color:var(--muted);font-size:.95rem}
 <footer>
   <div class="foot-inner">
     <div><h3>Jevinik Place</h3><p>21 Isaac John St, Ikeja GRA, Ikeja 101233, Lagos, Nigeria</p><p>Ikeja, Lagos</p></div>
-    <div><h3>Contact</h3><p>Phone: <a href="tel:+2347015863685">+234 701 586 3685</a></p><p>Area: Ikeja, Lagos</p></div>
+    <div><h3>Contact</h3><p>Phone: <a href="tel:+2347015863685">+234 701 586 3685</a></p></div>
   </div>
   <div class="foot-inner"><p class="foot-mark">Preview concept — not the business’s official site</p></div>
 </footer>
+<a class="sticky-book" href="#quote">BOOK A TABLE</a>
 <script>
 (function(){
   var form=document.getElementById('quote-form');
