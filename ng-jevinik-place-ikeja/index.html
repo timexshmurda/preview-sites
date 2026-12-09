@@ -92,6 +92,31 @@ footer p{color:var(--muted);font-size:.95rem}
   .foot-inner{grid-template-columns:1fr 1fr}
 }
 @media(min-width:900px){.dish-grid{grid-template-columns:repeat(3,1fr)}}
+/* ---- motion: Jevinik animation demo, 2026-12-09 (CSS/JS only, no libraries) ---- */
+.hero-photo{overflow:hidden}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center;animation:kenburns 30s ease-in-out infinite alternate;will-change:transform}
+@keyframes kenburns{from{transform:scale(1) translateY(0)}to{transform:scale(1.14) translateY(-1.5%)}}
+.hero-shade{position:relative;z-index:1}
+.hero .eyebrow,.hero h1,.hero .lead,.hero .rating-badge,.hero .hero-cta{animation:heroIn .9s cubic-bezier(.2,.7,.2,1) both}
+.hero .eyebrow{animation-delay:.05s}
+.hero h1{animation-delay:.18s}
+.hero .lead{animation-delay:.32s}
+.hero .rating-badge{animation-delay:.46s}
+.hero .hero-cta{animation-delay:.6s}
+@keyframes heroIn{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease}
+.reveal.in{opacity:1;transform:none}
+.dish:hover,.review:hover,.gal-strip figure:hover,.visit-card:hover{transform:translateY(-6px);box-shadow:0 14px 30px rgba(0,0,0,.45)}
+.sticky-book{transform:translateY(110%);transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.sticky-book.show{transform:translateY(0)}
+.float-call{position:fixed;right:1rem;bottom:4.7rem;z-index:41;width:54px;height:54px;border-radius:50%;background:var(--accent);color:var(--aink);display:flex;align-items:center;justify-content:center;font-size:1.5rem;text-decoration:none;box-shadow:0 8px 22px rgba(0,0,0,.45)}
+.float-call::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--accent);opacity:0;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{transform:scale(.85);opacity:.7}70%{transform:scale(1.25);opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1!important;transform:none!important}
+  .sticky-book{transform:none!important}
+}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 </style>
 </head>
@@ -122,55 +147,55 @@ footer p{color:var(--muted);font-size:.95rem}
   </div>
   <p class="img-note hero-note">Photo from chowdeck.com — Fried rice at Jevinik Place</p>
 </section>
-<section class="trust" aria-label="At a glance">
-  <div><strong>4.2★</strong><span>Google rating</span></div>
-  <div><strong>5,123</strong><span>Google reviews</span></div>
-  <div><strong>Ikeja GRA</strong><span>21 Isaac John St</span></div>
+<section class="trust reveal" aria-label="At a glance">
+  <div class="reveal"><strong data-count="4.2" data-decimals="1" data-suffix="★">4.2★</strong><span>Google rating</span></div>
+  <div class="reveal"><strong data-count="5123">5,123</strong><span>Google reviews</span></div>
+  <div class="reveal"><strong>Ikeja GRA</strong><span>21 Isaac John St</span></div>
 </section>
-<section id="dishes">
+<section id="dishes" class="reveal">
   <p class="eyebrow">Our menu</p>
   <h2>Signature dishes</h2>
   <p class="section-sub">From the Jevinik kitchen — soups, rice and grills, in the generous portions guests keep coming back for. Prices from the restaurant’s own delivery menu.</p>
-  <div class="dish-grid"><article class="dish"><img src="https://chowdeck.com/store/_next/image?url=https%3A%2F%2Ffiles.chowdeck.com%2Ffit-in%2F1200x675%2Fimages%2Fzj5wznxzvzkovcphiaaq%2F1686036877.png&w=1200&q=75" alt="Pepper chicken at Jevinik Place" loading="lazy"><div class="dish-body"><h3>Pepper chicken</h3><p>Chicken pieces in a rich red pepper sauce, a Jevinik favourite.</p><p class="dish-price">₦5,062</p><p class="img-note">Photo from chowdeck.com</p></div></article><article class="dish"><img src="https://chowdeck.com/store/_next/image?url=https%3A%2F%2Ffiles.chowdeck.com%2Ffit-in%2F1200x675%2Fimages%2Fdueli3vcfdmxtzshkmgb%2F1686038956.png&w=1080&q=75" alt="Efo riro at Jevinik Place" loading="lazy"><div class="dish-body"><h3>Efo riro</h3><p>Leafy green soup with ponmo, cooked the proper Lagos way.</p><p class="img-note">Photo from chowdeck.com</p></div></article><article class="dish"><img src="https://chowdeck.com/store/_next/image?url=https%3A%2F%2Ffiles.chowdeck.com%2Ffit-in%2F1200x675%2Fimages%2Fouhwqinfgstbt0ahkybu%2F1686038189.png&w=640&q=75" alt="Snail soup at Jevinik Place" loading="lazy"><div class="dish-body"><h3>Snail soup</h3><p>Green vegetable soup with snails — deep, leafy and full of flavour.</p><p class="dish-price">₦3,977.5</p><p class="img-note">Photo from chowdeck.com</p></div></article><article class="dish"><img src="https://chowdeck.com/store/_next/image?url=https%3A%2F%2Ffiles.chowdeck.com%2Ffit-in%2F1200x675%2Fimages%2Fhpwwzzmtgxaq5exnj5yu%2F1686007922.png&w=1080&q=75" alt="Fried rice at Jevinik Place" loading="lazy"><div class="dish-body"><h3>Fried rice</h3><p>Plated fried rice, one of the house staples.</p><p class="dish-price">₦2,365</p><p class="img-note">Photo from chowdeck.com</p></div></article><article class="dish"><img src="https://chowdeck.com/store/_next/image?url=https%3A%2F%2Ffiles.chowdeck.com%2Ffit-in%2F1200x675%2Fimages%2Fztyq1oxrh1fkaah1ylbh%2F1686038393.png&w=750&q=75" alt="Fish &amp; shrimp stew at Jevinik Place" loading="lazy"><div class="dish-body"><h3>Fish &amp; shrimp stew</h3><p>Fish and shrimp in tomato sauce, served hot.</p><p class="img-note">Photo from chowdeck.com</p></div></article><article class="dish"><img src="https://jafi.ai/api/business-photo/14997/1759592673209_unnamed__3__1759592673209.webp" alt="Fries &amp; grilled chicken at Jevinik Place" loading="lazy"><div class="dish-body"><h3>Fries &amp; grilled chicken</h3><p>Golden fries with grilled chicken and onion rings.</p><p class="img-note">Photo from jafi.ai</p></div></article></div>
+  <div class="dish-grid"><article class="dish reveal"><img src="https://chowdeck.com/store/_next/image?url=https%3A%2F%2Ffiles.chowdeck.com%2Ffit-in%2F1200x675%2Fimages%2Fzj5wznxzvzkovcphiaaq%2F1686036877.png&w=1200&q=75" alt="Pepper chicken at Jevinik Place" loading="lazy"><div class="dish-body"><h3>Pepper chicken</h3><p>Chicken pieces in a rich red pepper sauce, a Jevinik favourite.</p><p class="dish-price">₦5,062</p><p class="img-note">Photo from chowdeck.com</p></div></article><article class="dish reveal"><img src="https://chowdeck.com/store/_next/image?url=https%3A%2F%2Ffiles.chowdeck.com%2Ffit-in%2F1200x675%2Fimages%2Fdueli3vcfdmxtzshkmgb%2F1686038956.png&w=1080&q=75" alt="Efo riro at Jevinik Place" loading="lazy"><div class="dish-body"><h3>Efo riro</h3><p>Leafy green soup with ponmo, cooked the proper Lagos way.</p><p class="img-note">Photo from chowdeck.com</p></div></article><article class="dish reveal"><img src="https://chowdeck.com/store/_next/image?url=https%3A%2F%2Ffiles.chowdeck.com%2Ffit-in%2F1200x675%2Fimages%2Fouhwqinfgstbt0ahkybu%2F1686038189.png&w=640&q=75" alt="Snail soup at Jevinik Place" loading="lazy"><div class="dish-body"><h3>Snail soup</h3><p>Green vegetable soup with snails — deep, leafy and full of flavour.</p><p class="dish-price">₦3,977.5</p><p class="img-note">Photo from chowdeck.com</p></div></article><article class="dish reveal"><img src="https://chowdeck.com/store/_next/image?url=https%3A%2F%2Ffiles.chowdeck.com%2Ffit-in%2F1200x675%2Fimages%2Fhpwwzzmtgxaq5exnj5yu%2F1686007922.png&w=1080&q=75" alt="Fried rice at Jevinik Place" loading="lazy"><div class="dish-body"><h3>Fried rice</h3><p>Plated fried rice, one of the house staples.</p><p class="dish-price">₦2,365</p><p class="img-note">Photo from chowdeck.com</p></div></article><article class="dish reveal"><img src="https://chowdeck.com/store/_next/image?url=https%3A%2F%2Ffiles.chowdeck.com%2Ffit-in%2F1200x675%2Fimages%2Fztyq1oxrh1fkaah1ylbh%2F1686038393.png&w=750&q=75" alt="Fish &amp; shrimp stew at Jevinik Place" loading="lazy"><div class="dish-body"><h3>Fish &amp; shrimp stew</h3><p>Fish and shrimp in tomato sauce, served hot.</p><p class="img-note">Photo from chowdeck.com</p></div></article><article class="dish reveal"><img src="https://jafi.ai/api/business-photo/14997/1759592673209_unnamed__3__1759592673209.webp" alt="Fries &amp; grilled chicken at Jevinik Place" loading="lazy"><div class="dish-body"><h3>Fries &amp; grilled chicken</h3><p>Golden fries with grilled chicken and onion rings.</p><p class="img-note">Photo from jafi.ai</p></div></article></div>
 </section>
-<section class="rev-band" id="reviews"><div class="inner">
+<section class="rev-band reveal" id="reviews"><div class="inner">
   <p class="eyebrow">What our guests say</p>
   <h2>Rated delicious by Lagos</h2>
   <p class="section-sub">Real reviews from Google — 4.2 out of 5 from 5,123 reviews.</p>
-  <div class="rev-grid"><article class="review"><div class="r-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Good parking lot. No congestion or being blocked in. Conducive and welcoming ambience into the Complex (air conditioned stairway)… Clean environment. Great and prompt service.”</blockquote><p class="r-name">Clustr S</p><p class="r-src">Google review</p></article>
-<article class="review"><div class="r-stars" aria-label="4 out of 5 stars">★★★★☆</div><blockquote>“The restaurant is impressively neat. I enjoyed the sizeable portions too.”</blockquote><p class="r-name">Bukola F</p><p class="r-src">Google review</p></article>
-<article class="review"><div class="r-stars" aria-label="3 out of 5 stars">★★★☆☆</div><blockquote>“I wonder when Jevinik fell off… I had afang soup and it was soooo spicy.”</blockquote><p class="r-name">Me M</p><p class="r-src">Google review</p></article></div>
+  <div class="rev-grid"><article class="review reveal"><div class="r-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Good parking lot. No congestion or being blocked in. Conducive and welcoming ambience into the Complex (air conditioned stairway)… Clean environment. Great and prompt service.”</blockquote><p class="r-name">Clustr S</p><p class="r-src">Google review</p></article>
+<article class="review reveal"><div class="r-stars" aria-label="4 out of 5 stars">★★★★☆</div><blockquote>“The restaurant is impressively neat. I enjoyed the sizeable portions too.”</blockquote><p class="r-name">Bukola F</p><p class="r-src">Google review</p></article>
+<article class="review reveal"><div class="r-stars" aria-label="3 out of 5 stars">★★★☆☆</div><blockquote>“I wonder when Jevinik fell off… I had afang soup and it was soooo spicy.”</blockquote><p class="r-name">Me M</p><p class="r-src">Google review</p></article></div>
 </div></section>
-<section class="rated">
+<section class="rated reveal">
   <p class="eyebrow">Jevinik Place</p>
   <h2>“Good food, generous portions.”</h2>
   <p>An impressively neat dining room in Ikeja GRA, with great, prompt service and a parking lot with no congestion.</p>
 </section>
-<section id="gallery">
+<section id="gallery" class="reveal">
   <p class="eyebrow">Gallery</p>
   <h2>Take a look inside</h2>
   <div class="gal-strip">
-    <figure><img src="https://img1.digsty.com/FJF-jgBqUp8W2c-Rh1Fp8XJauRCV901DR8iTalQSHkQ/rs:fill:1500:1500:1/g:fp:0.5:0.5/czM6Ly9hcm91bmR1cy82Mi8xNzI2MjYwMDItNTg0MDJlZmUuanBn.jpg" alt="Dining room at Jevinik Place" loading="lazy"><figcaption>Photo from es.aroundus.com</figcaption></figure>
-    <figure><img src="https://www.whatsoninlagos.com/wp-content/uploads/2019/12/Jevinik.jpeg" alt="Restaurant dining room" loading="lazy"><figcaption>Photo from whatsoninlagos.com</figcaption></figure>
-    <figure><img src="https://www.tekedia.com/wp-content/uploads/2020/10/jevinik-768x433.png" alt="Jevinik Place building exterior" loading="lazy"><figcaption>Photo from tekedia.com</figcaption></figure>
+    <figure class="reveal"><img src="https://img1.digsty.com/FJF-jgBqUp8W2c-Rh1Fp8XJauRCV901DR8iTalQSHkQ/rs:fill:1500:1500:1/g:fp:0.5:0.5/czM6Ly9hcm91bmR1cy82Mi8xNzI2MjYwMDItNTg0MDJlZmUuanBn.jpg" alt="Dining room at Jevinik Place" loading="lazy"><figcaption>Photo from es.aroundus.com</figcaption></figure>
+    <figure class="reveal"><img src="https://www.whatsoninlagos.com/wp-content/uploads/2019/12/Jevinik.jpeg" alt="Restaurant dining room" loading="lazy"><figcaption>Photo from whatsoninlagos.com</figcaption></figure>
+    <figure class="reveal"><img src="https://www.tekedia.com/wp-content/uploads/2020/10/jevinik-768x433.png" alt="Jevinik Place building exterior" loading="lazy"><figcaption>Photo from tekedia.com</figcaption></figure>
   </div>
 </section>
-<section id="visit">
+<section id="visit" class="reveal">
   <p class="eyebrow">Visit us</p>
   <h2>Find us in Ikeja GRA</h2>
   <div class="visit">
-    <div class="visit-card"><h3>Address</h3><p>21 Isaac John St, Ikeja GRA, Ikeja 101233, Lagos, Nigeria</p></div>
-    <div class="visit-card"><h3>Good to know</h3><p>Good parking lot with no congestion, air-conditioned complex, and a welcoming ambience from the moment you walk in.</p></div>
+    <div class="visit-card reveal"><h3>Address</h3><p>21 Isaac John St, Ikeja GRA, Ikeja 101233, Lagos, Nigeria</p></div>
+    <div class="visit-card reveal"><h3>Good to know</h3><p>Good parking lot with no congestion, air-conditioned complex, and a welcoming ambience from the moment you walk in.</p></div>
   </div>
 </section>
-<section id="faq"><h2>Questions, answered</h2><div class="faq-list">
-<details><summary>Where is Jevinik Place?</summary><p>We are at 21 Isaac John Street, Ikeja GRA, Ikeja, Lagos.</p></details>
-<details><summary>Is there parking?</summary><p>Yes — guests praise the good parking lot, with no congestion and nobody blocked in.</p></details>
-<details><summary>Do you serve Nigerian food?</summary><p>Yes, Nigerian classics are on the menu, including soups like afang, oha and ogbono.</p></details>
-<details><summary>Is it good for family meals?</summary><p>Yes — the restaurant is neat and welcoming, and portions are sizeable.</p></details>
-<details><summary>Can I book a table?</summary><p>Yes, call +234 701 586 3685 or send a request through the form below.</p></details>
+<section id="faq" class="reveal"><h2>Questions, answered</h2><div class="faq-list">
+<details class="reveal"><summary>Where is Jevinik Place?</summary><p>We are at 21 Isaac John Street, Ikeja GRA, Ikeja, Lagos.</p></details>
+<details class="reveal"><summary>Is there parking?</summary><p>Yes — guests praise the good parking lot, with no congestion and nobody blocked in.</p></details>
+<details class="reveal"><summary>Do you serve Nigerian food?</summary><p>Yes, Nigerian classics are on the menu, including soups like afang, oha and ogbono.</p></details>
+<details class="reveal"><summary>Is it good for family meals?</summary><p>Yes — the restaurant is neat and welcoming, and portions are sizeable.</p></details>
+<details class="reveal"><summary>Can I book a table?</summary><p>Yes, call +234 701 586 3685 or send a request through the form below.</p></details>
 </div></section>
-<section id="quote" class="cta-band">
+<section id="quote" class="cta-band reveal">
       <h2>Book a table</h2>
       <p>Call us on <a href="tel:+2347015863685">+234 701 586 3685</a> or send a message below and we will get back to you.</p>
       <form id="quote-form" novalidate>
@@ -195,6 +220,7 @@ footer p{color:var(--muted);font-size:.95rem}
   <div class="foot-inner"><p class="foot-mark">Preview concept — not the business’s official site</p></div>
 </footer>
 <a class="sticky-book" href="#quote">BOOK A TABLE</a>
+<a class="float-call" href="tel:+2347015863685" aria-label="Call Jevinik Place">☎</a>
 <script>
 (function(){
   var form=document.getElementById('quote-form');
@@ -208,6 +234,50 @@ footer p{color:var(--muted);font-size:.95rem}
     if(!name||!phone||!msg){err.hidden=false;ok.hidden=true;return;}
     err.hidden=true;ok.hidden=false;form.reset();
   });
+})();
+</script>
+<script>
+(function(){
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* Ken Burns hero: move the inline background onto an inner div we can scale */
+  var hp=document.querySelector('.hero-photo');
+  if(hp){var bg=hp.style.backgroundImage;if(bg){var d=document.createElement('div');d.className='hero-bg';d.style.backgroundImage=bg;hp.style.backgroundImage='';hp.insertBefore(d,hp.firstChild);}}
+  /* stagger sibling cards slightly */
+  document.querySelectorAll('.dish-grid,.rev-grid,.gal-strip,.trust,.faq-list,.visit').forEach(function(p){
+    Array.prototype.forEach.call(p.children,function(c,i){c.style.transitionDelay=(i*90)+'ms';});
+  });
+  /* animated counters in the trust strip */
+  function runCounters(){
+    document.querySelectorAll('[data-count]').forEach(function(el){
+      var target=parseFloat(el.getAttribute('data-count'));
+      var dec=parseInt(el.getAttribute('data-decimals')||'0',10);
+      var suf=el.getAttribute('data-suffix')||'';
+      function fmt(v){return dec?v.toFixed(dec):Math.round(v).toLocaleString('en-US');}
+      if(reduce){el.textContent=fmt(target)+suf;return;}
+      var start=null,dur=1400;
+      function step(ts){if(!start)start=ts;var p=Math.min((ts-start)/dur,1);var e=1-Math.pow(1-p,3);el.textContent=fmt(target*e)+suf;if(p<1)requestAnimationFrame(step);}
+      requestAnimationFrame(step);
+    });
+  }
+  /* sticky BOOK A TABLE bar slides up after the hero */
+  var bar=document.querySelector('.sticky-book');
+  function onScroll(){if(!bar)return;var hero=document.querySelector('.hero');var y=hero?hero.offsetHeight*0.7:400;bar.classList.toggle('show',window.scrollY>y);}
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+  /* scroll reveals */
+  var reveals=document.querySelectorAll('.reveal');
+  if(reduce||!('IntersectionObserver' in window)){
+    reveals.forEach(function(el){el.classList.add('in');el.style.transitionDelay='';});
+    runCounters();return;
+  }
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);setTimeout(function(){en.target.style.transitionDelay='';},900);}
+    });
+  },{threshold:0.12,rootMargin:'0px 0px -8% 0px'});
+  reveals.forEach(function(el){io.observe(el);});
+  var trust=document.querySelector('.trust');
+  if(trust){var tio=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){runCounters();tio.disconnect();}});},{threshold:0.4});tio.observe(trust);}
 })();
 </script>
 </body>
