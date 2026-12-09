@@ -4,167 +4,203 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OKART Interiors — Oke-Ado, Ibadan</title>
-<meta name="description" content="Furniture and interior styling on Liberty Stadium Road, Oke-Ado — thoughtful pieces and considered rooms, made for Ibadan homes. Rated 4.3 out of 5 on Google from 63 reviews. 52 Liberty Stadium Road, Oke-Ado, Ibadan 200252, Oyo">
-<meta property="og:title" content="OKART Interiors — Oke-Ado, Ibadan">
-<meta property="og:description" content="Furniture and interior styling on Liberty Stadium Road, Oke-Ado — thoughtful pieces and considered rooms, made for Ibadan homes.">
+<meta name="description" content="OKART Interiors in Oke-Ado, Ibadan — rated 4.3 out of 5 on Google from 63 reviews. 52 Liberty Stadium Road, Oke-Ado, Ibadan 200252, Oyo">
+<meta property="og:title" content="OKART Interiors — Oke-Ado">
+<meta property="og:description" content="OKART Interiors in Oke-Ado, Ibadan — rated 4.3 out of 5 on Google from 63 reviews. 52 Liberty Stadium Road, Oke-Ado, Ibadan 200252, Oyo">
 <style>
-:root{--bg:#1c1a17;--surface:#262220;--ink:#f2ece1;--muted:#b0a48f;--accent:#b08d57;--aink:#1c1a17;--hero-bg:#1c1a17;--hero-ink:#f2ece1;--card:#2a2521}
+:root{--bg:#f4f1e8;--surface:#ffffff;--ink:#22301f;--muted:#5f705c;--accent:#4a7c59;--aink:#ffffff;--card:#fbfaf5;--line:rgba(74,124,89,.30);--radius:14px;--maxw:1080px;--head:Georgia,'Times New Roman',serif;--body:'Segoe UI',system-ui,-apple-system,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:'Segoe UI', system-ui, -apple-system, sans-serif;line-height:1.6;font-size:17px}
-h1,h2,h3{font-family:'Palatino Linotype', Palatino, Georgia, serif;line-height:1.15}
-h2{font-size:1.6rem;margin-bottom:1rem}
-section{padding:2.2rem 1.2rem;max-width:960px;margin:0 auto}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:var(--head);line-height:1.15}
+h2{font-size:clamp(1.6rem,4.5vw,2.3rem);margin-bottom:.5rem}
+h3{font-size:1.2rem}
+.eyebrow{text-transform:uppercase;letter-spacing:.2em;font-size:.72rem;font-weight:700;color:var(--accent);margin-bottom:.7rem}
+section{padding:2.8rem 1.2rem;max-width:var(--maxw);margin:0 auto}
 a{color:var(--accent)}
-img{max-width:100%;display:block;border-radius:10px}
+img{max-width:100%;display:block}
 .preview-bar{background:var(--accent);color:var(--aink);text-align:center;font-size:.85rem;font-weight:700;padding:.55rem .8rem}
-header.site{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid rgba(128,128,128,.35)}
-.nav{max-width:960px;margin:0 auto;padding:.7rem 1.2rem;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
-.brand{font-family:'Palatino Linotype', Palatino, Georgia, serif;font-weight:700;font-size:1.15rem;text-decoration:none;color:var(--ink)}
+header.site{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav{max-width:var(--maxw);margin:0 auto;padding:.7rem 1.2rem;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.brand{font-family:var(--head);font-weight:700;font-size:1.2rem;text-decoration:none;color:var(--ink)}
 .nav-links{display:flex;gap:1rem;margin-left:auto;flex-wrap:wrap}
 .nav-links a{color:var(--ink);text-decoration:none;font-size:.95rem}
-.btn{display:inline-block;background:var(--accent);color:var(--aink);font-weight:700;text-decoration:none;padding:.8rem 1.4rem;border-radius:8px;border:0;cursor:pointer;font-size:1rem;min-height:44px}
-.btn-ghost{background:transparent;color:var(--hero-ink);border:2px solid currentColor}
-.hero{padding:0;max-width:none}
-.hero-photo{background-size:cover;background-position:center;min-height:70vh;display:flex;align-items:flex-end}
-.hero-shade{background:linear-gradient(transparent,rgba(0,0,0,.78));padding:3rem 1.2rem 2.2rem;width:100%;color:#fff}
-.hero-shade .lead{color:#f0e9dc}
-.hero-split{display:grid;grid-template-columns:1fr;gap:1.5rem;background:var(--hero-bg);color:var(--hero-ink);padding:2.5rem 1.2rem}
-.hero-type{background:var(--hero-bg);color:var(--hero-ink);padding:2.5rem 1.2rem}
-.hero-type h1{font-size:clamp(2.6rem,9vw,4.5rem)}
-.hero-split h1,.hero-photo h1{font-size:clamp(2rem,7vw,3.2rem)}
-.kicker{text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;font-weight:700;color:var(--accent);margin-bottom:.6rem}
-.hero-photo .kicker{color:#e8c877}
-.lead{font-size:1.15rem;margin:.8rem 0 1.2rem;max-width:34rem}
-.rating-badge{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);display:inline-block;padding:.5rem .9rem;border-radius:8px;margin-bottom:1.2rem}
-.hero-split .rating-badge,.hero-type .rating-badge{background:rgba(255,255,255,.08)}
-.rb-stars{color:#f5b301;font-weight:800}
+.btn{display:inline-block;background:var(--accent);color:var(--aink);font-weight:700;text-decoration:none;padding:.85rem 1.7rem;border-radius:999px;border:0;cursor:pointer;font-size:1rem;min-height:44px}
+.btn-ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.img-note{font-size:.78rem;color:var(--muted);margin-top:.45rem}
+.rating-badge{display:inline-block;background:var(--card);border:1px solid var(--line);padding:.55rem 1rem;border-radius:999px;margin-bottom:1.2rem}
+.rb-stars{color:#e8a100;font-weight:800}
+.lead{font-size:1.15rem;color:var(--muted);max-width:38rem;margin:.9rem 0 1.3rem}
+/* hero variants */
+.hero-bleed{padding:0;max-width:none;position:relative}
+.hero-bleed .hero-photo{background-size:cover;background-position:center;min-height:88vh;display:flex;align-items:flex-end}
+.hero-bleed .hero-shade{background:linear-gradient(transparent,rgba(0,0,0,.8));padding:4rem 1.2rem 3rem;width:100%}
+.hero-bleed .hero-inner{max-width:var(--maxw);margin:0 auto}
+.hero-bleed h1{font-size:clamp(2.3rem,7.5vw,4.2rem);color:#fff;max-width:16ch}
+.hero-bleed .lead{color:#f0e9dc}
+.hero-bleed .rating-badge{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3);color:#fff}
+.hero-split{display:grid;gap:1.6rem;align-items:center}
+.hero-split img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)}
+.hero-split h1{font-size:clamp(2.1rem,6vw,3.4rem)}
+.hero-center{text-align:center}
+.hero-center h1{font-size:clamp(2.2rem,7vw,3.8rem);max-width:20ch;margin:0 auto}
+.hero-center .lead{margin-left:auto;margin-right:auto}
+.hero-center img{width:100%;aspect-ratio:16/8;object-fit:cover;border-radius:var(--radius);margin-top:1.6rem}
+.hero-mosaic{padding-bottom:0}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.mosaic img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)}
+.mosaic img.big{grid-row:span 2;aspect-ratio:auto;height:100%}
+.hero-copy{text-align:center;padding-top:1.8rem}
+.hero-copy h1{font-size:clamp(2.1rem,6.5vw,3.6rem);max-width:22ch;margin:0 auto}
+.hero-copy .lead{margin-left:auto;margin-right:auto}
+.hero-band{max-width:none;background:var(--accent);color:var(--aink);text-align:center;padding:3.2rem 1.2rem}
+.hero-band h1{font-size:clamp(2.1rem,6.5vw,3.6rem);max-width:22ch;margin:0 auto}
+.hero-band .lead{color:var(--aink);opacity:.85;margin-left:auto;margin-right:auto}
+.hero-band .rating-badge{background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.35);color:var(--aink)}
 .hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
-.hero-media img{width:100%}
-.hero-media-wide{margin-top:1.8rem}
-.img-note{font-size:.8rem;color:var(--muted);margin-top:.4rem}
-.img-note-hero{max-width:960px;margin:.4rem auto 0;padding:0 1.2rem}
-.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;text-align:center;padding:1.4rem 1.2rem;border-bottom:1px solid rgba(128,128,128,.3)}
-.trust strong{display:block;font-size:1.4rem;color:var(--accent)}
+.hero-center .hero-cta,.hero-band .hero-cta,.hero-copy .hero-cta{justify-content:center}
+/* sections */
+.trust{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;text-align:center;padding:1.6rem 1.2rem;border-bottom:1px solid var(--line)}
+.trust strong{display:block;font-size:1.5rem;color:var(--accent);font-family:var(--head)}
 .trust span{font-size:.85rem;color:var(--muted)}
-.about p{font-size:1.15rem;max-width:40rem}
-.svc-grid{display:grid;grid-template-columns:1fr;gap:1rem}
-.svc{background:var(--card);border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1.2rem}
-.svc h3{margin-bottom:.35rem;font-size:1.15rem}
-.svc p{color:var(--muted);font-size:.98rem}
-.s-num{display:block;font-size:1.6rem;font-weight:800;color:var(--accent);margin-bottom:.3rem}
-.route-grid{display:grid;grid-template-columns:1fr;gap:1rem}
-.route{background:var(--card);border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1.2rem;text-decoration:none;color:var(--ink)}
-.route h3{margin-bottom:.35rem}
-.route p{color:var(--muted);font-size:.98rem}
-.tick-list{list-style:none}
-.tick-list li{padding:.55rem 0 .55rem 1.8rem;position:relative;border-bottom:1px solid rgba(128,128,128,.2)}
-.tick-list li:before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
-.band{font-size:1.3rem;margin-bottom:1rem}
-.band strong{color:var(--accent)}
-.rev-grid{display:grid;grid-template-columns:1fr;gap:1rem}
-.review{background:var(--card);border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1.2rem}
-.review blockquote{font-size:1.05rem;margin-bottom:.7rem}
-.r-stars{color:#f5b301;letter-spacing:.15em;margin-bottom:.4rem}
+.section-sub{color:var(--muted);max-width:38rem;margin-bottom:.5rem}
+.item-grid{display:grid;grid-template-columns:1fr;gap:1.2rem;margin-top:1.6rem}
+.item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.item img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.item-body{padding:1.1rem 1.2rem 1.3rem}
+.item-body h3{margin-bottom:.3rem}
+.item-body p{color:var(--muted);font-size:.97rem}
+.item-price{color:var(--accent);font-weight:800;font-size:1.1rem;margin-top:.55rem}
+.item-num{font-family:var(--head);font-size:1.6rem;color:var(--accent)}
+.item-list{margin-top:1.6rem;display:grid;gap:1rem}
+.item-row{display:grid;grid-template-columns:96px 1fr;gap:1rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem;align-items:center}
+.item-row img{width:96px;height:96px;object-fit:cover;border-radius:calc(var(--radius) - 4px)}
+.item-row h3{margin-bottom:.2rem}
+.item-row p{color:var(--muted);font-size:.95rem}
+.spot{display:grid;gap:1.4rem;align-items:center;margin-top:2.2rem}
+.spot img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)}
+.spot h3{font-size:1.5rem;margin-bottom:.5rem}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.6rem}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem}
+.tile h3{margin-bottom:.35rem}
+.tile p{color:var(--muted);font-size:.95rem}
+.tile .tile-ico{font-size:1.8rem;display:block;margin-bottom:.5rem}
+.story{display:grid;gap:1.4rem;align-items:center}
+.story img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)}
+.rev-band{background:var(--surface);max-width:none}
+.rev-band .inner{max-width:var(--maxw);margin:0 auto}
+.rev-grid{display:grid;grid-template-columns:1fr;gap:1.1rem;margin-top:1.6rem}
+.review{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.review blockquote{font-family:var(--head);font-style:italic;font-size:1.08rem;line-height:1.55;margin-bottom:.9rem}
+.r-stars{color:#e8a100;letter-spacing:.15em;margin-bottom:.5rem}
 .r-name{font-weight:700}
 .r-src{font-size:.85rem;color:var(--muted)}
-.gallery{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-.g-item img{aspect-ratio:4/3;object-fit:cover;width:100%}
-.g-item figcaption{font-size:.8rem;color:var(--muted);margin-top:.35rem}
-.faq-list details{background:var(--card);border:1px solid rgba(128,128,128,.25);border-radius:10px;padding:1rem 1.2rem;margin-bottom:.7rem}
-.faq-list summary{cursor:pointer;font-weight:700;font-size:1.02rem}
+.gal-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.6rem}
+.gal-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)}
+.gal-grid figure figcaption{font-size:.78rem;color:var(--muted);margin-top:.35rem}
+.gal-strip{display:flex;gap:1rem;overflow-x:auto;margin-top:1.6rem;padding-bottom:.6rem;scroll-snap-type:x mandatory}
+.gal-strip figure{flex:0 0 78%;scroll-snap-align:start}
+.gal-strip img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)}
+.gal-strip figcaption{font-size:.78rem;color:var(--muted);margin-top:.35rem}
+.visit{display:grid;gap:1.4rem}
+.visit-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.visit-card h3{margin-bottom:.5rem}
+.visit-card p{color:var(--muted)}
+.faq-list details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1.2rem;margin-bottom:.7rem}
+.faq-list summary{cursor:pointer;font-weight:700}
 .faq-list p{margin-top:.6rem;color:var(--muted)}
-.cta-band{background:var(--hero-bg);color:var(--hero-ink);max-width:none}
-.cta-band .btn-ghost{color:var(--hero-ink)}
-.cta-band form{max-width:480px;margin-top:1.4rem;display:grid;gap:.4rem}
+.cta-band{background:var(--surface);max-width:none}
+.cta-inner{max-width:680px;margin:0 auto}
+.cta-band form{margin-top:1.4rem;display:grid;gap:.45rem}
 .cta-band label{font-weight:600;font-size:.95rem}
-.cta-band input,.cta-band textarea{width:100%;padding:.75rem;border-radius:8px;border:1px solid rgba(128,128,128,.5);font:inherit;background:#fff;color:#111}
+.cta-band input,.cta-band textarea,.cta-band select{width:100%;padding:.75rem;border-radius:8px;border:1px solid rgba(128,128,128,.5);font:inherit;background:#fff;color:#111}
 .cta-band .btn{margin-top:.6rem;justify-self:start}
-.form-err{color:#ffb4a2;font-weight:600}
-.form-ok{color:#8ee6a0;font-weight:700;margin-top:1rem}
-footer{background:var(--bg);border-top:1px solid rgba(128,128,128,.35);padding:2rem 1.2rem}
-.foot-inner{max-width:960px;margin:0 auto;display:grid;gap:1.2rem}
+.form-err{color:#b3261e;font-weight:600}
+.form-ok{color:#1d7a33;font-weight:700;margin-top:1rem}
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--accent);color:var(--aink);text-align:center;font-weight:800;letter-spacing:.06em;text-decoration:none;padding:1rem;font-size:1.05rem}
+body.has-sticky{padding-bottom:3.4rem}
+.wa-float{position:fixed;right:1rem;bottom:1.2rem;z-index:40;background:#25d366;color:#fff;font-weight:700;text-decoration:none;padding:.8rem 1.2rem;border-radius:999px;box-shadow:0 4px 18px rgba(0,0,0,.3)}
+body.has-sticky .wa-float{bottom:4.6rem}
+footer{border-top:1px solid var(--line);padding:2.2rem 1.2rem 3rem}
+.foot-inner{max-width:var(--maxw);margin:0 auto;display:grid;gap:1.2rem}
 footer h3{margin-bottom:.4rem}
 footer p{color:var(--muted);font-size:.95rem}
-.foot-mark{font-size:.85rem;border-top:1px solid rgba(128,128,128,.3);padding-top:1rem}
+.foot-mark{font-size:.85rem;border-top:1px solid var(--line);padding-top:1rem}
 @media(min-width:640px){
-  .svc-grid{grid-template-columns:repeat(2,1fr)}
-  .rev-grid{grid-template-columns:repeat(2,1fr)}
-  .route-grid{grid-template-columns:repeat(3,1fr)}
-  .hero-split{grid-template-columns:1.1fr .9fr;align-items:center}
-  .gallery{grid-template-columns:repeat(2,1fr)}
-  .foot-inner{grid-template-columns:1fr 1fr}
-}
-@media(min-width:900px){
-  .svc-grid{grid-template-columns:repeat(3,1fr)}
+  .trust{grid-template-columns:repeat(4,1fr)}
+  .item-grid{grid-template-columns:repeat(2,1fr)}
   .rev-grid{grid-template-columns:repeat(3,1fr)}
-  .gallery{grid-template-columns:repeat(4,1fr)}
+  .gal-grid{grid-template-columns:repeat(3,1fr)}
+  .visit{grid-template-columns:1fr 1fr}
+  .foot-inner{grid-template-columns:1fr 1fr}
+  .hero-split{grid-template-columns:1fr 1fr}
+  .spot:nth-child(odd){grid-template-columns:1.1fr 1fr}
+  .spot:nth-child(even){grid-template-columns:1fr 1.1fr}
+  .spot:nth-child(even) img{order:2}
+  .story{grid-template-columns:1fr 1fr}
+  .tiles{grid-template-columns:repeat(3,1fr)}
+  .gal-strip figure{flex-basis:44%}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(min-width:900px){.item-grid.cols3{grid-template-columns:repeat(3,1fr)}}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 </style>
 </head>
-<body>
+<body class="">
 <div class="preview-bar">Preview concept — not the business’s official site</div>
 <header class="site">
   <nav class="nav" aria-label="Main">
     <a class="brand" href="#top">OKART Interiors</a>
-    <div class="nav-links">
-      <a href="#services">Services</a>
-      <a href="#reviews">Reviews</a>
-      <a href="#faq">FAQ</a>
-      <a href="tel:+2349090643748">+2349090643748</a>
-    </div>
-    <a class="btn" href="#quote">Get a quote</a>
+    <div class="nav-links"><a href="#services">Catalogue</a><a href="#reviews">Reviews</a><a href="#visit">Visit us</a><a href="tel:+2349090643748">+2349090643748</a></div>
+    <a class="btn" href="#quote">Visit the showroom</a>
   </nav>
 </header>
 <main id="top">
-<section class="hero hero-photo" style="background-image:url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=80')">
-      <div class="hero-shade">
-        <p class="kicker">Interiors · Oke-Ado, Ibadan</p>
-        <h1>Interiors that turn a house into a home.</h1>
-        <p class="lead">Furniture and interior styling on Liberty Stadium Road, Oke-Ado — thoughtful pieces and considered rooms, made for Ibadan homes.</p>
-        <p class="rating-badge"><span class="rb-stars">4.3★</span> 4.3 out of 5 on Google · 63 Google reviews</p>
-        <div class="hero-cta"><a class="btn" href="tel:+2349090643748">Call +2349090643748</a><a class="btn btn-ghost" href="#quote">Get a quote</a></div>
-      </div>
-    </section>
-    <p class="img-note img-note-hero">Illustrative image — not the business’s own work</p>
-<section class="trust" aria-label="At a glance">
-      <div><strong>4.3★</strong><span>Google rating</span></div>
-      <div><strong>63</strong><span>Google reviews</span></div>
-      <div><strong>Oke-Ado</strong><span>Ibadan</span></div>
-    </section>
-<section class="about"><p>An interiors business in Oke-Ado, Ibadan, rated by customers on Google — furniture and styling for homes across the city.</p></section>
-<section id="reviews" class="band-section"><h2>Rated by our customers</h2><p class="band"><strong>4.3★</strong> from 63 Google reviews</p><p>Our Google rating comes from real customer reviews. Call us and see for yourself.</p></section>
-<section id="services"><h2>What we do</h2><div class="svc-grid"><article class="svc"><span class="s-num">01</span><h3>Living room furniture</h3><p>Sofas, chairs and tables for the room you live in most.</p></article><article class="svc"><span class="s-num">02</span><h3>Bedroom furniture</h3><p>Beds, wardrobes and storage for restful bedrooms.</p></article><article class="svc"><span class="s-num">03</span><h3>Dining sets</h3><p>Dining tables and chairs for family meals.</p></article><article class="svc"><span class="s-num">04</span><h3>Office furniture</h3><p>Desks and seating for home offices and workplaces.</p></article><article class="svc"><span class="s-num">05</span><h3>Interior styling</h3><p>Help pulling a room together, piece by piece.</p></article><article class="svc"><span class="s-num">06</span><h3>Custom pieces &amp; fittings</h3><p>Pieces made and fitted to your space — ask us about your room.</p></article></div></section>
-<section id="gallery"><h2>Take a look</h2><div class="gallery"><figure class="g-item"><img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=80" alt="Luxury living room interior" loading="lazy"><figcaption>Illustrative image — not the business’s own work</figcaption></figure><figure class="g-item"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=80" alt="Modern living room with sofa" loading="lazy"><figcaption>Illustrative image — not the business’s own work</figcaption></figure><figure class="g-item"><img src="https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=1200&q=80" alt="Styled interior with furniture" loading="lazy"><figcaption>Illustrative image — not the business’s own work</figcaption></figure><figure class="g-item"><img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=1200&q=80" alt="Warm modern interior" loading="lazy"><figcaption>Illustrative image — not the business’s own work</figcaption></figure></div></section>
-<section id="faq"><h2>Questions, answered</h2><div class="faq-list"><details><summary>Where is OKART Interiors?</summary><p>We are at 52 Liberty Stadium Road, Oke-Ado, Ibadan, Oyo.</p></details><details><summary>Do you deliver in Ibadan?</summary><p>Yes — call us with your area and we will confirm delivery for your order.</p></details><details><summary>Do you offer interior design help?</summary><p>Yes, interior styling is part of what we do. Call us to talk through your room.</p></details><details><summary>Can I order custom pieces?</summary><p>Yes — ask us about pieces made and fitted to your space.</p></details><details><summary>Can I visit a showroom?</summary><p>Yes, visit us on Liberty Stadium Road, Oke-Ado, and see the range in person.</p></details><details><summary>What kind of furniture do you carry?</summary><p>Living room, bedroom, dining and office furniture, plus interior styling.</p></details></div></section>
-<section id="quote" class="cta-band">
-      <h2>Ready when you are</h2>
+<section class="hero-split"><div><p class="eyebrow">Interiors &amp; furniture · Oke-Ado, Ibadan</p><h1>OKART Interiors</h1>
+<p class="lead">Interiors that fit your home.</p><p class="rating-badge"><span class="rb-stars">★★★★☆</span> 4.3 out of 5 · 63 Google reviews</p><div class="hero-cta"><a class="btn" href="#quote">Visit the showroom</a><a class="btn btn-ghost" href="tel:+2349090643748">Call +2349090643748</a></div></div><div><img src="https://lh5.googleusercontent.com/p/AF1QipM2ZZpaB_kEpVMDTSBkzfzXkFxNadDD4EpdpWeX" alt="OKART Interiors" loading="eager"><p class="img-note">Photo from the business’s Google listing</p></div></section>
+<section><div class="story"><div>
+<p class="eyebrow">About us</p><h2>Furniture and interiors, one roof</h2>
+<p style="margin-top:.8rem">OKART Interiors is the Ibadan interiors and furniture house on Liberty Stadium Road — leather seating sets, built-in wardrobes and interiors made for the home.</p></div>
+<div><img src="https://lh5.googleusercontent.com/p/AF1QipOTJimghjTy3c46pOdDhKssCAK8oBmlLvUYddzn" alt="OKART Interiors" loading="lazy"><p class="img-note">Photo from the business’s Google listing</p></div></div></section><section id="services"><p class="eyebrow">In the showroom</p>
+<h2>The catalogue</h2><p class="section-sub"></p>
+<div class="item-list"><article class="item-row"><img src="https://lh5.googleusercontent.com/p/AF1QipM2ZZpaB_kEpVMDTSBkzfzXkFxNadDD4EpdpWeX" alt="Leather seating sets" loading="lazy"><div><h3>Leather seating sets</h3><p>Matching dark brown leather seating, arranged for the living room.</p></div></article><article class="item-row"><img src="https://lh5.googleusercontent.com/p/AF1QipOTJimghjTy3c46pOdDhKssCAK8oBmlLvUYddzn" alt="Built-in wardrobes" loading="lazy"><div><h3>Built-in wardrobes</h3><p>Wardrobes with real storage — open them and see the layout.</p></div></article><article class="item-row"><img src="https://www.furnitureinfashion.net/blog/wp-content/uploads/2026/04/furniture-sofas-and-couches.jpg" alt="Interiors" loading="lazy"><div><h3>Interiors</h3><p>Modern interiors and decor for the whole home.</p></div></article><article class="item-row"><div></div><div><h3>Custom pieces</h3><p>Pieces made for your space — talk to us about the room.</p></div></article></div></section><section><p class="eyebrow">Take a look</p>
+<h2>Inside OKART</h2><div class="gal-grid"><figure><img src="https://lh5.googleusercontent.com/p/AF1QipM2ZZpaB_kEpVMDTSBkzfzXkFxNadDD4EpdpWeX" alt="OKART Interiors" loading="lazy"><figcaption>Photo from the business’s Google listing</figcaption></figure><figure><img src="https://lh5.googleusercontent.com/p/AF1QipOTJimghjTy3c46pOdDhKssCAK8oBmlLvUYddzn" alt="OKART Interiors" loading="lazy"><figcaption>Photo from the business’s Google listing</figcaption></figure><figure><img src="https://www.furnitureinfashion.net/blog/wp-content/uploads/2026/04/furniture-sofas-and-couches.jpg" alt="OKART Interiors" loading="lazy"><figcaption>Illustrative image — not the business&#x27;s own work</figcaption></figure></div></section><div class="trust"><div><strong>4.3★</strong><span>Google rating</span></div><div><strong>63</strong><span>Google reviews</span></div><div><strong>Oke-Ado</strong><span>Ibadan</span></div><div><strong>Interiors</strong><span>&amp; furniture</span></div></div><section id="reviews"><p class="eyebrow">What people say</p><h2>Reviews from Google</h2>
+<p class="section-sub">Real reviews from Google — 4.3 out of 5 from 63 reviews. Shown exactly as published.</p>
+<div class="rev-grid"></div></section><section id="visit"><p class="eyebrow">Visit us</p><h2>Find us in Oke-Ado</h2>
+<div class="visit"><div class="visit-card"><h3>Address</h3><p>52 Liberty Stadium Road, Oke-Ado, Ibadan 200252, Oyo</p><p>Oke-Ado, Ibadan</p></div>
+<div class="visit-card"><h3>Good to know</h3><p>Find us at 52 Liberty Stadium Road, Oke-Ado, Ibadan.</p></div></div></section><section id="faq"><h2>Questions, answered</h2><div class="faq-list">
+<details><summary>Do you deliver?</summary><p>Yes, delivery is available — ask when you order.</p></details>
+<details><summary>Can I see pieces before buying?</summary><p>Yes — visit the showroom and see everything in person.</p></details>
+<details><summary>Is there a warranty?</summary><p>Ask about the warranty on the piece you choose — terms vary by item.</p></details>
+<details><summary>How do I order?</summary><p>Call +2349090643748 or send a request through the form below.</p></details>
+</div></section><section id="quote" class="cta-band"><div class="cta-inner">
+      <h2>Visit the showroom</h2>
       <p>Call us on <a href="tel:+2349090643748">+2349090643748</a> or send a message below and we will get back to you.</p>
       <form id="quote-form" novalidate>
         <label for="q-name">Your name</label>
         <input id="q-name" name="name" type="text" autocomplete="name" required>
         <label for="q-phone">Your phone number</label>
         <input id="q-phone" name="phone" type="tel" autocomplete="tel" required>
+        <label for="q-need">What do you need?</label><select id="q-need" name="need"><option>Seating set</option><option>Wardrobe</option><option>Interior design</option><option>General enquiry</option></select>
         <label for="q-msg">Your message</label>
         <textarea id="q-msg" name="message" rows="4" required></textarea>
         <p class="form-err" id="form-err" hidden>Please fill in your name, phone number and message.</p>
-        <button class="btn" type="submit">Get a quote</button>
+        <button class="btn" type="submit">Visit the showroom</button>
       </form>
       <p class="form-ok" id="form-ok" hidden>Thank you — your message has been received. We will get back to you soon.</p>
-    </section>
+    </div></section>
 </main>
 <footer>
   <div class="foot-inner">
     <div><h3>OKART Interiors</h3><p>52 Liberty Stadium Road, Oke-Ado, Ibadan 200252, Oyo</p><p>Oke-Ado, Ibadan</p></div>
-    <div><h3>Contact</h3><p>Phone: <a href="tel:+2349090643748">+2349090643748</a></p><p>Area: Oke-Ado, Ibadan</p></div>
+    <div><h3>Contact</h3><p>Phone: <a href="tel:+2349090643748">+2349090643748</a></p></div>
   </div>
   <div class="foot-inner"><p class="foot-mark">Preview concept — not the business’s official site</p></div>
 </footer>
+
 <script>
 (function(){
   var form=document.getElementById('quote-form');
+  if(!form) return;
   form.addEventListener('submit',function(e){
     e.preventDefault();
     var name=document.getElementById('q-name').value.trim();

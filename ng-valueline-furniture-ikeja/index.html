@@ -4,168 +4,206 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Valueline Furniture — Ikeja, Lagos</title>
-<meta name="description" content="Beautiful, well-made furniture on Obafemi Awolowo Way, Ikeja — stylish pieces, delivered as agreed, with a one-year warranty on purchases. Rated 4.8 out of 5 on Google from 54 reviews. 91/93 Obafemi Awolowo Way, Ikeja 101233, Lagos, Nigeria">
-<meta property="og:title" content="Valueline Furniture — Ikeja, Lagos">
-<meta property="og:description" content="Beautiful, well-made furniture on Obafemi Awolowo Way, Ikeja — stylish pieces, delivered as agreed, with a one-year warranty on purchases.">
+<meta name="description" content="Valueline Furniture in Ikeja, Lagos — rated 4.8 out of 5 on Google from 54 reviews. 91/93 Obafemi Awolowo Way, Ikeja 101233, Lagos, Nigeria">
+<meta property="og:title" content="Valueline Furniture — Ikeja">
+<meta property="og:description" content="Valueline Furniture in Ikeja, Lagos — rated 4.8 out of 5 on Google from 54 reviews. 91/93 Obafemi Awolowo Way, Ikeja 101233, Lagos, Nigeria">
 <style>
-:root{--bg:#faf6ef;--surface:#ffffff;--ink:#2e2622;--muted:#6f6259;--accent:#7a2e3f;--aink:#ffffff;--hero-bg:#3b2f2f;--hero-ink:#faf6ef;--card:#fffdf8}
+:root{--bg:#1d2b23;--surface:#26382d;--ink:#eef3ea;--muted:#a9bfa8;--accent:#d9b36c;--aink:#1d2b23;--card:#2c4034;--line:rgba(217,179,108,.30);--radius:14px;--maxw:1080px;--head:Georgia,'Times New Roman',serif;--body:'Segoe UI',system-ui,-apple-system,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:'Segoe UI', system-ui, -apple-system, sans-serif;line-height:1.6;font-size:17px}
-h1,h2,h3{font-family:Georgia, 'Times New Roman', serif;line-height:1.15}
-h2{font-size:1.6rem;margin-bottom:1rem}
-section{padding:2.2rem 1.2rem;max-width:960px;margin:0 auto}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:var(--head);line-height:1.15}
+h2{font-size:clamp(1.6rem,4.5vw,2.3rem);margin-bottom:.5rem}
+h3{font-size:1.2rem}
+.eyebrow{text-transform:uppercase;letter-spacing:.2em;font-size:.72rem;font-weight:700;color:var(--accent);margin-bottom:.7rem}
+section{padding:2.8rem 1.2rem;max-width:var(--maxw);margin:0 auto}
 a{color:var(--accent)}
-img{max-width:100%;display:block;border-radius:10px}
+img{max-width:100%;display:block}
 .preview-bar{background:var(--accent);color:var(--aink);text-align:center;font-size:.85rem;font-weight:700;padding:.55rem .8rem}
-header.site{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid rgba(128,128,128,.35)}
-.nav{max-width:960px;margin:0 auto;padding:.7rem 1.2rem;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
-.brand{font-family:Georgia, 'Times New Roman', serif;font-weight:700;font-size:1.15rem;text-decoration:none;color:var(--ink)}
+header.site{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav{max-width:var(--maxw);margin:0 auto;padding:.7rem 1.2rem;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.brand{font-family:var(--head);font-weight:700;font-size:1.2rem;text-decoration:none;color:var(--ink)}
 .nav-links{display:flex;gap:1rem;margin-left:auto;flex-wrap:wrap}
 .nav-links a{color:var(--ink);text-decoration:none;font-size:.95rem}
-.btn{display:inline-block;background:var(--accent);color:var(--aink);font-weight:700;text-decoration:none;padding:.8rem 1.4rem;border-radius:8px;border:0;cursor:pointer;font-size:1rem;min-height:44px}
-.btn-ghost{background:transparent;color:var(--hero-ink);border:2px solid currentColor}
-.hero{padding:0;max-width:none}
-.hero-photo{background-size:cover;background-position:center;min-height:70vh;display:flex;align-items:flex-end}
-.hero-shade{background:linear-gradient(transparent,rgba(0,0,0,.78));padding:3rem 1.2rem 2.2rem;width:100%;color:#fff}
-.hero-shade .lead{color:#f0e9dc}
-.hero-split{display:grid;grid-template-columns:1fr;gap:1.5rem;background:var(--hero-bg);color:var(--hero-ink);padding:2.5rem 1.2rem}
-.hero-type{background:var(--hero-bg);color:var(--hero-ink);padding:2.5rem 1.2rem}
-.hero-type h1{font-size:clamp(2.6rem,9vw,4.5rem)}
-.hero-split h1,.hero-photo h1{font-size:clamp(2rem,7vw,3.2rem)}
-.kicker{text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;font-weight:700;color:var(--accent);margin-bottom:.6rem}
-.hero-photo .kicker{color:#e8c877}
-.lead{font-size:1.15rem;margin:.8rem 0 1.2rem;max-width:34rem}
-.rating-badge{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);display:inline-block;padding:.5rem .9rem;border-radius:8px;margin-bottom:1.2rem}
-.hero-split .rating-badge,.hero-type .rating-badge{background:rgba(255,255,255,.08)}
-.rb-stars{color:#f5b301;font-weight:800}
+.btn{display:inline-block;background:var(--accent);color:var(--aink);font-weight:700;text-decoration:none;padding:.85rem 1.7rem;border-radius:999px;border:0;cursor:pointer;font-size:1rem;min-height:44px}
+.btn-ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.img-note{font-size:.78rem;color:var(--muted);margin-top:.45rem}
+.rating-badge{display:inline-block;background:var(--card);border:1px solid var(--line);padding:.55rem 1rem;border-radius:999px;margin-bottom:1.2rem}
+.rb-stars{color:#e8a100;font-weight:800}
+.lead{font-size:1.15rem;color:var(--muted);max-width:38rem;margin:.9rem 0 1.3rem}
+/* hero variants */
+.hero-bleed{padding:0;max-width:none;position:relative}
+.hero-bleed .hero-photo{background-size:cover;background-position:center;min-height:88vh;display:flex;align-items:flex-end}
+.hero-bleed .hero-shade{background:linear-gradient(transparent,rgba(0,0,0,.8));padding:4rem 1.2rem 3rem;width:100%}
+.hero-bleed .hero-inner{max-width:var(--maxw);margin:0 auto}
+.hero-bleed h1{font-size:clamp(2.3rem,7.5vw,4.2rem);color:#fff;max-width:16ch}
+.hero-bleed .lead{color:#f0e9dc}
+.hero-bleed .rating-badge{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3);color:#fff}
+.hero-split{display:grid;gap:1.6rem;align-items:center}
+.hero-split img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)}
+.hero-split h1{font-size:clamp(2.1rem,6vw,3.4rem)}
+.hero-center{text-align:center}
+.hero-center h1{font-size:clamp(2.2rem,7vw,3.8rem);max-width:20ch;margin:0 auto}
+.hero-center .lead{margin-left:auto;margin-right:auto}
+.hero-center img{width:100%;aspect-ratio:16/8;object-fit:cover;border-radius:var(--radius);margin-top:1.6rem}
+.hero-mosaic{padding-bottom:0}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.mosaic img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)}
+.mosaic img.big{grid-row:span 2;aspect-ratio:auto;height:100%}
+.hero-copy{text-align:center;padding-top:1.8rem}
+.hero-copy h1{font-size:clamp(2.1rem,6.5vw,3.6rem);max-width:22ch;margin:0 auto}
+.hero-copy .lead{margin-left:auto;margin-right:auto}
+.hero-band{max-width:none;background:var(--accent);color:var(--aink);text-align:center;padding:3.2rem 1.2rem}
+.hero-band h1{font-size:clamp(2.1rem,6.5vw,3.6rem);max-width:22ch;margin:0 auto}
+.hero-band .lead{color:var(--aink);opacity:.85;margin-left:auto;margin-right:auto}
+.hero-band .rating-badge{background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.35);color:var(--aink)}
 .hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
-.hero-media img{width:100%}
-.hero-media-wide{margin-top:1.8rem}
-.img-note{font-size:.8rem;color:var(--muted);margin-top:.4rem}
-.img-note-hero{max-width:960px;margin:.4rem auto 0;padding:0 1.2rem}
-.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;text-align:center;padding:1.4rem 1.2rem;border-bottom:1px solid rgba(128,128,128,.3)}
-.trust strong{display:block;font-size:1.4rem;color:var(--accent)}
+.hero-center .hero-cta,.hero-band .hero-cta,.hero-copy .hero-cta{justify-content:center}
+/* sections */
+.trust{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;text-align:center;padding:1.6rem 1.2rem;border-bottom:1px solid var(--line)}
+.trust strong{display:block;font-size:1.5rem;color:var(--accent);font-family:var(--head)}
 .trust span{font-size:.85rem;color:var(--muted)}
-.about p{font-size:1.15rem;max-width:40rem}
-.svc-grid{display:grid;grid-template-columns:1fr;gap:1rem}
-.svc{background:var(--card);border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1.2rem}
-.svc h3{margin-bottom:.35rem;font-size:1.15rem}
-.svc p{color:var(--muted);font-size:.98rem}
-.s-num{display:block;font-size:1.6rem;font-weight:800;color:var(--accent);margin-bottom:.3rem}
-.route-grid{display:grid;grid-template-columns:1fr;gap:1rem}
-.route{background:var(--card);border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1.2rem;text-decoration:none;color:var(--ink)}
-.route h3{margin-bottom:.35rem}
-.route p{color:var(--muted);font-size:.98rem}
-.tick-list{list-style:none}
-.tick-list li{padding:.55rem 0 .55rem 1.8rem;position:relative;border-bottom:1px solid rgba(128,128,128,.2)}
-.tick-list li:before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
-.band{font-size:1.3rem;margin-bottom:1rem}
-.band strong{color:var(--accent)}
-.rev-grid{display:grid;grid-template-columns:1fr;gap:1rem}
-.review{background:var(--card);border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:1.2rem}
-.review blockquote{font-size:1.05rem;margin-bottom:.7rem}
-.r-stars{color:#f5b301;letter-spacing:.15em;margin-bottom:.4rem}
+.section-sub{color:var(--muted);max-width:38rem;margin-bottom:.5rem}
+.item-grid{display:grid;grid-template-columns:1fr;gap:1.2rem;margin-top:1.6rem}
+.item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.item img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.item-body{padding:1.1rem 1.2rem 1.3rem}
+.item-body h3{margin-bottom:.3rem}
+.item-body p{color:var(--muted);font-size:.97rem}
+.item-price{color:var(--accent);font-weight:800;font-size:1.1rem;margin-top:.55rem}
+.item-num{font-family:var(--head);font-size:1.6rem;color:var(--accent)}
+.item-list{margin-top:1.6rem;display:grid;gap:1rem}
+.item-row{display:grid;grid-template-columns:96px 1fr;gap:1rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem;align-items:center}
+.item-row img{width:96px;height:96px;object-fit:cover;border-radius:calc(var(--radius) - 4px)}
+.item-row h3{margin-bottom:.2rem}
+.item-row p{color:var(--muted);font-size:.95rem}
+.spot{display:grid;gap:1.4rem;align-items:center;margin-top:2.2rem}
+.spot img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)}
+.spot h3{font-size:1.5rem;margin-bottom:.5rem}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.6rem}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem}
+.tile h3{margin-bottom:.35rem}
+.tile p{color:var(--muted);font-size:.95rem}
+.tile .tile-ico{font-size:1.8rem;display:block;margin-bottom:.5rem}
+.story{display:grid;gap:1.4rem;align-items:center}
+.story img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)}
+.rev-band{background:var(--surface);max-width:none}
+.rev-band .inner{max-width:var(--maxw);margin:0 auto}
+.rev-grid{display:grid;grid-template-columns:1fr;gap:1.1rem;margin-top:1.6rem}
+.review{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.review blockquote{font-family:var(--head);font-style:italic;font-size:1.08rem;line-height:1.55;margin-bottom:.9rem}
+.r-stars{color:#e8a100;letter-spacing:.15em;margin-bottom:.5rem}
 .r-name{font-weight:700}
 .r-src{font-size:.85rem;color:var(--muted)}
-.gallery{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-.g-item img{aspect-ratio:4/3;object-fit:cover;width:100%}
-.g-item figcaption{font-size:.8rem;color:var(--muted);margin-top:.35rem}
-.faq-list details{background:var(--card);border:1px solid rgba(128,128,128,.25);border-radius:10px;padding:1rem 1.2rem;margin-bottom:.7rem}
-.faq-list summary{cursor:pointer;font-weight:700;font-size:1.02rem}
+.gal-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.6rem}
+.gal-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)}
+.gal-grid figure figcaption{font-size:.78rem;color:var(--muted);margin-top:.35rem}
+.gal-strip{display:flex;gap:1rem;overflow-x:auto;margin-top:1.6rem;padding-bottom:.6rem;scroll-snap-type:x mandatory}
+.gal-strip figure{flex:0 0 78%;scroll-snap-align:start}
+.gal-strip img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)}
+.gal-strip figcaption{font-size:.78rem;color:var(--muted);margin-top:.35rem}
+.visit{display:grid;gap:1.4rem}
+.visit-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.visit-card h3{margin-bottom:.5rem}
+.visit-card p{color:var(--muted)}
+.faq-list details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1.2rem;margin-bottom:.7rem}
+.faq-list summary{cursor:pointer;font-weight:700}
 .faq-list p{margin-top:.6rem;color:var(--muted)}
-.cta-band{background:var(--hero-bg);color:var(--hero-ink);max-width:none}
-.cta-band .btn-ghost{color:var(--hero-ink)}
-.cta-band form{max-width:480px;margin-top:1.4rem;display:grid;gap:.4rem}
+.cta-band{background:var(--surface);max-width:none}
+.cta-inner{max-width:680px;margin:0 auto}
+.cta-band form{margin-top:1.4rem;display:grid;gap:.45rem}
 .cta-band label{font-weight:600;font-size:.95rem}
-.cta-band input,.cta-band textarea{width:100%;padding:.75rem;border-radius:8px;border:1px solid rgba(128,128,128,.5);font:inherit;background:#fff;color:#111}
+.cta-band input,.cta-band textarea,.cta-band select{width:100%;padding:.75rem;border-radius:8px;border:1px solid rgba(128,128,128,.5);font:inherit;background:#fff;color:#111}
 .cta-band .btn{margin-top:.6rem;justify-self:start}
-.form-err{color:#ffb4a2;font-weight:600}
-.form-ok{color:#8ee6a0;font-weight:700;margin-top:1rem}
-footer{background:var(--bg);border-top:1px solid rgba(128,128,128,.35);padding:2rem 1.2rem}
-.foot-inner{max-width:960px;margin:0 auto;display:grid;gap:1.2rem}
+.form-err{color:#b3261e;font-weight:600}
+.form-ok{color:#1d7a33;font-weight:700;margin-top:1rem}
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--accent);color:var(--aink);text-align:center;font-weight:800;letter-spacing:.06em;text-decoration:none;padding:1rem;font-size:1.05rem}
+body.has-sticky{padding-bottom:3.4rem}
+.wa-float{position:fixed;right:1rem;bottom:1.2rem;z-index:40;background:#25d366;color:#fff;font-weight:700;text-decoration:none;padding:.8rem 1.2rem;border-radius:999px;box-shadow:0 4px 18px rgba(0,0,0,.3)}
+body.has-sticky .wa-float{bottom:4.6rem}
+footer{border-top:1px solid var(--line);padding:2.2rem 1.2rem 3rem}
+.foot-inner{max-width:var(--maxw);margin:0 auto;display:grid;gap:1.2rem}
 footer h3{margin-bottom:.4rem}
 footer p{color:var(--muted);font-size:.95rem}
-.foot-mark{font-size:.85rem;border-top:1px solid rgba(128,128,128,.3);padding-top:1rem}
+.foot-mark{font-size:.85rem;border-top:1px solid var(--line);padding-top:1rem}
 @media(min-width:640px){
-  .svc-grid{grid-template-columns:repeat(2,1fr)}
-  .rev-grid{grid-template-columns:repeat(2,1fr)}
-  .route-grid{grid-template-columns:repeat(3,1fr)}
-  .hero-split{grid-template-columns:1.1fr .9fr;align-items:center}
-  .gallery{grid-template-columns:repeat(2,1fr)}
-  .foot-inner{grid-template-columns:1fr 1fr}
-}
-@media(min-width:900px){
-  .svc-grid{grid-template-columns:repeat(3,1fr)}
+  .trust{grid-template-columns:repeat(4,1fr)}
+  .item-grid{grid-template-columns:repeat(2,1fr)}
   .rev-grid{grid-template-columns:repeat(3,1fr)}
-  .gallery{grid-template-columns:repeat(4,1fr)}
+  .gal-grid{grid-template-columns:repeat(3,1fr)}
+  .visit{grid-template-columns:1fr 1fr}
+  .foot-inner{grid-template-columns:1fr 1fr}
+  .hero-split{grid-template-columns:1fr 1fr}
+  .spot:nth-child(odd){grid-template-columns:1.1fr 1fr}
+  .spot:nth-child(even){grid-template-columns:1fr 1.1fr}
+  .spot:nth-child(even) img{order:2}
+  .story{grid-template-columns:1fr 1fr}
+  .tiles{grid-template-columns:repeat(3,1fr)}
+  .gal-strip figure{flex-basis:44%}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(min-width:900px){.item-grid.cols3{grid-template-columns:repeat(3,1fr)}}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 </style>
 </head>
-<body>
+<body class="">
 <div class="preview-bar">Preview concept — not the business’s official site</div>
 <header class="site">
   <nav class="nav" aria-label="Main">
     <a class="brand" href="#top">Valueline Furniture</a>
-    <div class="nav-links">
-      <a href="#services">Services</a>
-      <a href="#reviews">Reviews</a>
-      <a href="#faq">FAQ</a>
-      <a href="tel:+2349078384299">+234 907 838 4299</a>
-    </div>
+    <div class="nav-links"><a href="#services">Catalogue</a><a href="#reviews">Reviews</a><a href="#visit">Visit us</a><a href="tel:+2349078384299">+234 907 838 4299</a></div>
     <a class="btn" href="#quote">Visit the showroom</a>
   </nav>
 </header>
 <main id="top">
-<section class="hero hero-photo" style="background-image:url('https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1200&q=80')">
-      <div class="hero-shade">
-        <p class="kicker">Furniture showroom · Ikeja</p>
-        <h1>Furniture that makes a house feel like home.</h1>
-        <p class="lead">Beautiful, well-made furniture on Obafemi Awolowo Way, Ikeja — stylish pieces, delivered as agreed, with a one-year warranty on purchases.</p>
-        <p class="rating-badge"><span class="rb-stars">4.8★</span> 4.8 out of 5 on Google · 54 Google reviews</p>
-        <div class="hero-cta"><a class="btn" href="tel:+2349078384299">Call +234 907 838 4299</a><a class="btn btn-ghost" href="#quote">Visit the showroom</a></div>
-      </div>
-    </section>
-    <p class="img-note img-note-hero">Illustrative image — not the business’s own work</p>
-<section class="trust" aria-label="At a glance">
-      <div><strong>4.8★</strong><span>Google rating</span></div>
-      <div><strong>54</strong><span>Google reviews</span></div>
-      <div><strong>Ikeja</strong><span>Lagos</span></div>
-    </section>
-<section class="about"><p>A furniture showroom in Ikeja with a great selection of beautiful, quality furniture — stylish, well-made pieces that customers highly recommend.</p></section>
-<section id="services"><h2>Browse the collections</h2><div class="svc-grid"><article class="svc"><h3>Living room</h3><p>Sofas, chairs and tables that anchor the room.</p></article><article class="svc"><h3>Bedroom</h3><p>Beds, wardrobes and bedroom sets for restful nights.</p></article><article class="svc"><h3>Dining</h3><p>Dining tables and chairs for family meals and hosting.</p></article><article class="svc"><h3>Office furniture</h3><p>Desks, chairs and storage for home and work spaces.</p></article><article class="svc"><h3>Home decor</h3><p>Finishing pieces that pull a room together.</p></article><article class="svc"><h3>Delivery &amp; setup</h3><p>Delivery as agreed — your furniture arrives when we say it will.</p></article></div></section>
-<section id="gallery"><h2>Take a look</h2><div class="gallery"><figure class="g-item"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1200&q=80" alt="Sofa in a styled living room" loading="lazy"><figcaption>Illustrative image — not the business’s own work</figcaption></figure><figure class="g-item"><img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80" alt="Wooden desk in a bright interior" loading="lazy"><figcaption>Illustrative image — not the business’s own work</figcaption></figure><figure class="g-item"><img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1200&q=80" alt="Armchair in a calm living room" loading="lazy"><figcaption>Illustrative image — not the business’s own work</figcaption></figure><figure class="g-item"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=80" alt="Modern living room with sofa and plants" loading="lazy"><figcaption>Illustrative image — not the business’s own work</figcaption></figure></div></section>
-<section id="reviews"><h2>What customers say on Google</h2><p class="band"><strong>4.8★</strong> from 54 Google reviews</p><div class="rev-grid"><article class="review"><blockquote>“Valueline Furniture Ikeja has a great selection of beautiful and quality furniture. The products are stylish, well-made, and worth the price. Highly recommended!”</blockquote><div class="r-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="r-name">Christian A.</p><p class="r-src">Google review</p></article><article class="review"><blockquote>“I&#x27;m impressed with my purchase and highly recommend them!!!!”</blockquote><div class="r-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="r-name">agbai c.</p><p class="r-src">Google review</p></article><article class="review"><blockquote>“They gave me what I wanted at affordable rate, and was delivered to me as agreed, they give one year warranty on any purchase from them, they are the best so far.”</blockquote><div class="r-stars" aria-label="5 out of 5 stars">★★★★★</div><p class="r-name">Chinasa R.</p><p class="r-src">Google review</p></article></div></section>
-<section id="services"><h2>Browse the collections</h2><div class="svc-grid"><article class="svc"><h3>Living room</h3><p>Sofas, chairs and tables that anchor the room.</p></article><article class="svc"><h3>Bedroom</h3><p>Beds, wardrobes and bedroom sets for restful nights.</p></article><article class="svc"><h3>Dining</h3><p>Dining tables and chairs for family meals and hosting.</p></article><article class="svc"><h3>Office furniture</h3><p>Desks, chairs and storage for home and work spaces.</p></article><article class="svc"><h3>Home decor</h3><p>Finishing pieces that pull a room together.</p></article><article class="svc"><h3>Delivery &amp; setup</h3><p>Delivery as agreed — your furniture arrives when we say it will.</p></article></div></section>
-<section id="faq"><h2>Questions, answered</h2><div class="faq-list"><details><summary>Where is the showroom?</summary><p>We are at 91/93 Obafemi Awolowo Way, Ikeja, Lagos.</p></details><details><summary>Is there a warranty on purchases?</summary><p>Yes — customers tell us there is a one-year warranty on purchases from Valueline.</p></details><details><summary>Do you deliver?</summary><p>Yes. Customers tell us items are delivered as agreed.</p></details><details><summary>Do you have office furniture as well as home furniture?</summary><p>Yes — the showroom carries home and office furniture.</p></details><details><summary>Can I see the furniture in person before buying?</summary><p>Yes, visit the showroom on Obafemi Awolowo Way and browse the selection.</p></details><details><summary>Do you have pieces to suit different homes?</summary><p>Yes — customers praise the wide selection of stylish, well-made furniture.</p></details></div></section>
-<section id="quote" class="cta-band">
-      <h2>Ready when you are</h2>
+<section class="hero-band"><p class="eyebrow" style="color:var(--aink)">Furniture · Ikeja</p><h1>Valueline Furniture</h1>
+<p class="lead">Beautiful, quality, stylish — and worth the price.</p><p class="rating-badge"><span class="rb-stars">★★★★★</span> 4.8 out of 5 · 54 Google reviews</p><div class="hero-cta"><a class="btn" href="#quote">Visit the showroom</a><a class="btn btn-ghost" href="tel:+2349078384299">Call +234 907 838 4299</a></div></section>
+<section style="padding-top:1.4rem"><img src="https://lh3.googleusercontent.com/p/AF1QipNq-UJqxakoup6c-FQA8GpY026UXdEHkl-rn3Uy=s1600-w400" alt="Valueline Furniture" style="width:100%;aspect-ratio:16/8;object-fit:cover;border-radius:var(--radius)" loading="eager"><p class="img-note">Photo from the business’s Google listing</p></section>
+<section id="services"><p class="eyebrow">In the showroom</p>
+<h2>The catalogue</h2><p class="section-sub"></p>
+<div class="item-grid"><article class="item"><img src="https://pub-64ec7128fda44f22b6306d358565f3e1.r2.dev/destinali/9caadd1f-cdda-4a56-86cc-e15d2d77e45d/photo/valueline-furniture-ikeja-lagos-photo-0.webp" alt="Living room sets" loading="lazy"><div class="item-body"><h3>Living room sets</h3><p>Ornate living room sets — the centrepiece of the home.</p><p class="img-note">Photo from the business’s Google listing</p></div></article><article class="item"><div class="item-body"><p class="item-num">02</p><h3>Stylish furniture</h3><p>Stylish, well-made pieces, selected for the home.</p></div></article><article class="item"><div class="item-body"><p class="item-num">03</p><h3>Delivery as agreed</h3><p>Delivered to you as agreed — on time and in one piece.</p></div></article><article class="item"><div class="item-body"><p class="item-num">04</p><h3>One-year warranty</h3><p>A one-year warranty on purchases — ask about the piece you choose.</p></div></article></div></section><section><div class="story"><div>
+<p class="eyebrow">About us</p><h2>Stylish, well-made, worth it</h2>
+<p style="margin-top:.8rem">Valueline Furniture is the Ikeja furniture house with a great selection of beautiful, quality furniture — stylish, well-made, worth the price, delivered as agreed, with a one-year warranty on purchases.</p></div>
+<div><img src="https://pub-64ec7128fda44f22b6306d358565f3e1.r2.dev/destinali/9caadd1f-cdda-4a56-86cc-e15d2d77e45d/photo/valueline-furniture-ikeja-lagos-photo-0.webp" alt="Valueline Furniture" loading="lazy"><p class="img-note">Photo from the business’s Google listing</p></div></div></section><div class="trust"><div><strong>4.8★</strong><span>Google rating</span></div><div><strong>54</strong><span>Google reviews</span></div><div><strong>Ikeja</strong><span>Awolowo Way</span></div><div><strong>1-year</strong><span>Warranty</span></div></div><section><p class="eyebrow">Take a look</p>
+<h2>Valueline, Ikeja</h2><div class="gal-strip"><figure><img src="https://lh3.googleusercontent.com/p/AF1QipNq-UJqxakoup6c-FQA8GpY026UXdEHkl-rn3Uy=s1600-w400" alt="Valueline Furniture" loading="lazy"><figcaption>Photo from the business’s Google listing</figcaption></figure><figure><img src="https://pub-64ec7128fda44f22b6306d358565f3e1.r2.dev/destinali/9caadd1f-cdda-4a56-86cc-e15d2d77e45d/photo/valueline-furniture-ikeja-lagos-photo-0.webp" alt="Valueline Furniture" loading="lazy"><figcaption>Photo from the business’s Google listing</figcaption></figure><figure><img src="https://www.furnitureinfashion.net/blog/wp-content/uploads/2026/04/furniture-sofas-and-couches.jpg" alt="Valueline Furniture" loading="lazy"><figcaption>Illustrative image — not the business&#x27;s own work</figcaption></figure></div></section><section id="reviews"><p class="eyebrow">What people say</p><h2>Reviews from Google</h2>
+<p class="section-sub">Real reviews from Google — 4.8 out of 5 from 54 reviews. Shown exactly as published.</p>
+<div class="rev-grid"><article class="review"><div class="r-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Valueline Furniture Ikeja has a great selection of beautiful and quality furniture. The products are stylish, well-made, and worth the price. Highly recommended!”</blockquote><p class="r-name">Christian A.</p><p class="r-src">Google review</p></article>
+<article class="review"><div class="r-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“I&#x27;m impressed with my purchase and highly recommend them!!!!”</blockquote><p class="r-name">agbai c.</p><p class="r-src">Google review</p></article>
+<article class="review"><div class="r-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“They gave me what I wanted at affordable rate, and was delivered to me as agreed, they give one year warranty on any purchase from them, they are the best so far.”</blockquote><p class="r-name">Chinasa R.</p><p class="r-src">Google review</p></article></div></section><section id="faq"><h2>Questions, answered</h2><div class="faq-list">
+<details><summary>Do you deliver?</summary><p>Yes, delivery is available — ask when you order.</p></details>
+<details><summary>Can I see pieces before buying?</summary><p>Yes — visit the showroom and see everything in person.</p></details>
+<details><summary>Is there a warranty?</summary><p>Ask about the warranty on the piece you choose — terms vary by item.</p></details>
+<details><summary>How do I order?</summary><p>Call +234 907 838 4299 or send a request through the form below.</p></details>
+</div></section><section id="visit"><p class="eyebrow">Visit us</p><h2>Find us in Ikeja</h2>
+<div class="visit"><div class="visit-card"><h3>Address</h3><p>91/93 Obafemi Awolowo Way, Ikeja 101233, Lagos, Nigeria</p><p>Ikeja, Lagos</p></div>
+<div class="visit-card"><h3>Good to know</h3><p>Find us at 91/93 Obafemi Awolowo Way, Ikeja. Ask about the one-year warranty on the piece you choose.</p></div></div></section><section id="quote" class="cta-band"><div class="cta-inner">
+      <h2>Visit the showroom</h2>
       <p>Call us on <a href="tel:+2349078384299">+234 907 838 4299</a> or send a message below and we will get back to you.</p>
       <form id="quote-form" novalidate>
         <label for="q-name">Your name</label>
         <input id="q-name" name="name" type="text" autocomplete="name" required>
         <label for="q-phone">Your phone number</label>
         <input id="q-phone" name="phone" type="tel" autocomplete="tel" required>
+        <label for="q-need">What do you need?</label><select id="q-need" name="need"><option>Living room set</option><option>Sofa</option><option>Delivery</option><option>Warranty enquiry</option></select>
         <label for="q-msg">Your message</label>
         <textarea id="q-msg" name="message" rows="4" required></textarea>
         <p class="form-err" id="form-err" hidden>Please fill in your name, phone number and message.</p>
         <button class="btn" type="submit">Visit the showroom</button>
       </form>
       <p class="form-ok" id="form-ok" hidden>Thank you — your message has been received. We will get back to you soon.</p>
-    </section>
+    </div></section>
 </main>
 <footer>
   <div class="foot-inner">
     <div><h3>Valueline Furniture</h3><p>91/93 Obafemi Awolowo Way, Ikeja 101233, Lagos, Nigeria</p><p>Ikeja, Lagos</p></div>
-    <div><h3>Contact</h3><p>Phone: <a href="tel:+2349078384299">+234 907 838 4299</a></p><p class="ig">Find us on Instagram: <a href="https://www.instagram.com/valuelinefurniture/">@valuelinefurniture</a></p><p>Area: Ikeja, Lagos</p></div>
+    <div><h3>Contact</h3><p>Phone: <a href="tel:+2349078384299">+234 907 838 4299</a></p><p>Instagram: @valuelinefurniture</p></div>
   </div>
   <div class="foot-inner"><p class="foot-mark">Preview concept — not the business’s official site</p></div>
 </footer>
+
 <script>
 (function(){
   var form=document.getElementById('quote-form');
+  if(!form) return;
   form.addEventListener('submit',function(e){
     e.preventDefault();
     var name=document.getElementById('q-name').value.trim();
