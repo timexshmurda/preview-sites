@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dareus Family Enterprise LLC — Fort Pierce, FL</title>
+<meta name="description" content="Dareus Family Enterprise LLC in Fort Pierce, FL. Fort Pierce family trucking — freight handled with care, from a family that answers the phone.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#FBEEEA;color:#331A14;font-family:'Trebuchet MS', Verdana, sans-serif;line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Trebuchet MS', Verdana, sans-serif;line-height:1.12}
+a{color:inherit}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+.previewbar{background:#111;color:#fff;text-align:center;font-size:13px;padding:9px 12px;letter-spacing:.02em}
+.previewbar b{color:#ffd23f}
+header.site{position:sticky;top:0;z-index:50;background:#FFFFFF;border-bottom:1px solid #D8D2C4}
+.head-in{display:flex;align-items:center;gap:16px;justify-content:space-between;padding:12px 20px;max-width:1060px;margin:0 auto;flex-wrap:wrap}
+.wordmark{font-family:'Trebuchet MS', Verdana, sans-serif;font-weight:800;font-size:21px;text-decoration:none}
+.wordmark span{color:#7A1F1F}
+.head-cta{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.phone{font-weight:700;text-decoration:none;font-size:17px}
+.btn{display:inline-block;background:#7A1F1F;color:#fff;font-weight:700;text-decoration:none;padding:12px 22px;border-radius:10px}
+.btn:hover{opacity:.92}
+.hero{padding:64px 0 56px}
+.hero h1{font-size:clamp(34px,5.4vw,58px);margin:14px 0 16px}
+.hero p.lede{font-size:20px;max-width:640px;color:#6B4A42}
+.cred{display:inline-block;background:#7A1F1F;color:#fff;font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px}
+.hero-actions{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
+.btn-ghost{display:inline-block;border:2px solid #7A1F1F;color:#7A1F1F;font-weight:700;text-decoration:none;padding:11px 20px;border-radius:10px;background:transparent}
+.hero-split{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:start}
+.hero-center{text-align:center}
+.hero-center p.lede{margin:0 auto}
+.hero-center .hero-actions{justify-content:center}
+section{padding:52px 0}
+section h2{font-size:30px;margin-bottom:8px}
+.sub{color:#6B4A42;margin-bottom:26px;max-width:640px}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc{background:#FFFFFF;border:1px solid #D8D2C4;border-radius:14px;padding:22px}
+.svc h3{font-size:19px;margin-bottom:8px;color:#7A1F1F}
+.svc p{color:#6B4A42;font-size:16px}
+.trust-band{background:#7A1F1F;color:#fff;border-radius:16px;padding:30px}
+.trust-band h2{color:#fff}
+.trust-band .sub{color:rgba(255,255,255,.85)}
+.trust-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 28px;margin-top:10px}
+.trust-item{border-top:1px solid rgba(255,255,255,.35);padding-top:10px}
+.trust-k{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;opacity:.8}
+.trust-v{display:block;font-weight:700;font-size:16px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{background:#FFFFFF;border:1px solid #D8D2C4;border-radius:14px;padding:22px}
+.step .num{font-family:'Trebuchet MS', Verdana, sans-serif;font-size:30px;font-weight:800;color:#7A1F1F}
+.step h3{margin:8px 0}
+.step p{color:#6B4A42;font-size:16px}
+details{background:#FFFFFF;border:1px solid #D8D2C4;border-radius:12px;padding:16px 20px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer;font-size:17px}
+details p{color:#6B4A42;margin-top:8px}
+.quote-wrap{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+form label{display:block;font-weight:700;font-size:15px;margin-bottom:14px}
+form input,form textarea{width:100%;margin-top:6px;padding:12px;border:1px solid #D8D2C4;border-radius:10px;font:inherit;background:#FFFFFF;color:#331A14}
+form button{background:#7A1F1F;color:#fff;font:inherit;font-weight:700;padding:14px 24px;border:0;border-radius:10px;cursor:pointer;width:100%}
+.form-note{color:#6B4A42;font-size:14px;margin-top:10px}
+.form-success{background:#FFFFFF;border:2px solid #7A1F1F;border-radius:14px;padding:26px}
+.form-success h3{color:#7A1F1F;margin-bottom:8px}
+footer{background:#111;color:#ddd;padding:40px 0 30px;font-size:15px}
+footer a{color:#fff}
+footer .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+footer h3{color:#fff;font-size:17px;margin-bottom:8px}
+footer p{margin-bottom:6px}
+.foot-mark{margin-top:28px;padding-top:16px;border-top:1px solid #333;color:#aaa;font-size:13px;text-align:center}
+.pattern{height:10px;background:repeating-linear-gradient(45deg,#7A1F1F 0 14px,#C9A227 14px 28px);opacity:.85}
+@media (max-width:760px){
+  .hero-split,.quote-wrap{grid-template-columns:1fr}
+  .svc-grid,.steps,.trust-grid,footer .cols{grid-template-columns:1fr}
+  section{padding:38px 0}
+  .hero{padding:44px 0 40px}
+}
+</style>
+</head>
+<body>
+<div class="previewbar"><b>Preview concept</b> — not the business&rsquo;s official site</div>
+<header class="site">
+  <div class="head-in">
+    <a class="wordmark" href="#top">Dareus Family Enterprise<span>.</span></a>
+    <div class="head-cta">
+      <a class="phone" href="tel:+13058345052">Call (305) 834-5052</a>
+      <a class="btn" href="#quote">Get a quote</a>
+    </div>
+  </div>
+</header>
+<div class="pattern" aria-hidden="true"></div>
+<main id="top">
+<section class="hero"><div class="wrap hero-split"><div>
+<span class="cred">USDOT 4257751 · AUTHORIZED for-hire · Family-run</span>
+<h1>Dareus Family Enterprise LLC</h1>
+<p class="lede">Fort Pierce family trucking — freight handled with care, from a family that answers the phone.</p>
+<div class="hero-actions"><a class="btn" href="#quote">Get a quote</a><a class="btn-ghost" href="tel:+13058345052">Call (305) 834-5052</a></div>
+</div><div><form id="quote-form" novalidate>
+<label>Your name<input type="text" name="name" required autocomplete="name" placeholder="Full name"></label>
+<label>Phone<input type="tel" name="phone" required autocomplete="tel" placeholder="(555) 000-0000"></label>
+<label>Email<input type="email" name="email" autocomplete="email" placeholder="you@example.com"></label>
+<label>Pickup town<input type="text" name="pickup" placeholder="Town, FL"></label>
+<label>Delivery town<input type="text" name="delivery" placeholder="Town, FL"></label>
+<label>What are you shipping?<textarea name="details" rows="3" placeholder="Freight type, pallets, date needed…"></textarea></label>
+<button type="submit">Request my quote</button>
+<p class="form-note">No account needed. We reply by phone or email.</p>
+</form>
+<div class="form-success" id="form-success" hidden>
+<h3>Thanks — your request is in.</h3>
+<p>We have your details. Expect a call back to confirm your quote. If it is urgent, call us directly — the number is at the top of this page.</p>
+</div>
+<script>
+document.getElementById('quote-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var f = document.getElementById('quote-form');
+  if (!f.name.value.trim() || !f.phone.value.trim()) {
+    var note = f.querySelector('.form-note');
+    note.textContent = 'Please add your name and phone number so we can call you back.';
+    return;
+  }
+  f.hidden = true;
+  document.getElementById('form-success').hidden = false;
+  document.getElementById('form-success').scrollIntoView({ behavior: 'smooth', block: 'center' });
+});
+</script></div></div></section>
+<section>
+  <div class="wrap">
+    <h2>What we haul</h2>
+    <p class="sub">Straightforward trucking for Florida shippers — no jargon, no runaround.</p>
+    <div class="svc-grid">
+<article class="svc"><h3>General Freight</h3><p>Everyday freight, palletized or loose — picked up and delivered with care.</p></article>
+<article class="svc"><h3>Regional Hauls</h3><p>Regular runs across the region, scheduled around your ship dates.</p></article>
+<article class="svc"><h3>Dedicated Runs</h3><p>A truck reserved for your load, from pickup to delivery, with direct contact throughout.</p></article>
+<article class="svc"><h3>Expedited / Hot Shot</h3><p>When a load cannot wait — fast dispatch for time-sensitive freight.</p></article>
+<article class="svc"><h3>Local Pickup & Delivery</h3><p>Short-haul moves within the local area, booked by phone in minutes.</p></article>
+<article class="svc"><h3>Scheduled Lanes</h3><p>Repeat lanes on a weekly or monthly rhythm, so your freight moves without chasing quotes.</p></article>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="trust-band">
+      <h2>Licensed, registered, on the record</h2>
+      <p class="sub">Every figure below comes from the carrier&rsquo;s public FMCSA / SAFER record or its Florida Sunbiz filing.</p>
+      <div class="trust-grid">
+<div class="trust-item"><span class="trust-k">USDOT number</span><span class="trust-v">4257751</span></div>
+<div class="trust-item"><span class="trust-k">MC number</span><span class="trust-v">1651417 — AUTHORIZED for Motor Carrier of Property</span></div>
+<div class="trust-item"><span class="trust-k">USDOT status</span><span class="trust-v">ACTIVE — FMCSA / SAFER</span></div>
+<div class="trust-item"><span class="trust-k">Latest MCS-150</span><span class="trust-v">January 9, 2026</span></div>
+<div class="trust-item"><span class="trust-k">Florida registration</span><span class="trust-v">Sunbiz ACTIVE — filed 2024</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="sub">Three steps, and your freight is moving.</p>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><h3>Call or send the form</h3><p>Tell us the pickup town, the delivery town, and what you are shipping.</p></div>
+      <div class="step"><div class="num">2</div><h3>We confirm the load</h3><p>We confirm the truck, the date, and the pickup details back by phone.</p></div>
+      <div class="step"><div class="num">3</div><h3>Freight moves</h3><p>Your load is picked up and delivered — with a dispatcher you can reach while it is on the road.</p></div>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Questions, answered</h2>
+    <p class="sub">The things shippers usually ask before the first load.</p>
+<details><summary>What areas do you serve?</summary><p>Dareus Family Enterprise LLC is based in Fort Pierce, Florida, and hauls freight across the region — call with your pickup and delivery towns and we will confirm the lane.</p></details>
+<details><summary>How do I get a quote?</summary><p>Call or send the quote form below with your pickup town, delivery town, and what you are shipping. You will get a straight answer, not a runaround.</p></details>
+<details><summary>What kind of freight do you haul?</summary><p>General freight is the core of the work — palletized goods, boxed freight, and everyday commercial loads. Call to check anything unusual before booking.</p></details>
+<details><summary>How fast can you pick up?</summary><p>It depends on where the trucks are and where your load is. Call and ask — if a truck is nearby, same-day pickup is often possible.</p></details>
+<details><summary>Do you handle regular or repeat loads?</summary><p>Yes. If you ship the same lane every week or every month, we can set up a regular schedule so you are not re-booking every load.</p></details>
+<details><summary>How do I book a load?</summary><p>Call the number at the top of this page or send the quote form. Give us the pickup and delivery addresses, the freight, and the date — we confirm it back by phone.</p></details>
+  </div>
+</section>
+<section id="quote">
+  <div class="wrap">
+    <div class="quote-wrap">
+      <div>
+        <h2>Request a quote</h2>
+        <p class="sub">Tell us about the load. We call you back with a straight answer.</p>
+        <p><strong>Phone:</strong> <a href="tel:+13058345052">(305) 834-5052</a><br>
+        <strong>Email:</strong> <a href="mailto:edlerdareus45@gmail.com">edlerdareus45@gmail.com</a><br>
+        <strong>Based in:</strong> Fort Pierce, FL</p>
+      </div>
+      <div>
+<p style="font-size:17px">Use the quote form at the top of this page — or call us directly at <a href="tel:+13058345052">(305) 834-5052</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><h3>Dareus Family Enterprise LLC</h3><p>4213 Troon Pl, Fort Pierce, FL 34947</p><p><a href="tel:+13058345052">(305) 834-5052</a></p><p><a href="mailto:edlerdareus45@gmail.com">edlerdareus45@gmail.com</a></p></div>
+      <div><h3>Service area</h3><p>Fort Pierce, St. Lucie County, the Treasure Coast, and across Florida.</p></div>
+      <div><h3>Hours</h3><p>Call to confirm availability — dispatch by phone.</p><p>Quotes by phone or through the form on this page.</p></div>
+    </div>
+    <p class="foot-mark">Preview concept — not the business&rsquo;s official site. This page is a design preview made to show what a website for Dareus Family Enterprise LLC could look like.</p>
+  </div>
+</footer>
+</body>
+</html>
